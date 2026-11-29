@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T09:27:33.235Z",
-  "lastFull": "2026-11-29T09:27:33.235Z",
+  "generated": "2026-11-29T18:17:12.239Z",
+  "lastFull": "2026-11-29T18:17:12.239Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "stale": true,
       "history": [
         {
@@ -127,7 +127,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "stale": true,
       "history": [
         {
@@ -177,21 +177,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "Qg1n18bYjOg",
-        "title": "Usut Tuntas Penganiayaan Siswi di Malang hingga Tewas | KOMPAS PETANG",
-        "published": "2026-11-28T13:30:29.000Z",
-        "duration": 5980,
+        "videoId": "DWf7yJYXnoo",
+        "title": "Siswi Tewas Dianiaya Teman di Malang Jatim, Polisi Buru Pelaku lain | KOMPAS PETANG",
+        "published": "2026-11-29T11:44:14.000Z",
+        "duration": 2881,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "stale": true,
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
-        {
-          "v": "iWi65gaedJ0",
-          "lag": 124
-        },
         {
           "v": "aBVWr2jYV0s",
           "lag": 515
@@ -227,6 +222,10 @@
         {
           "v": "Qg1n18bYjOg",
           "lag": 210
+        },
+        {
+          "v": "DWf7yJYXnoo",
+          "lag": 104
         }
       ],
       "delivery": "posted",
@@ -234,20 +233,16 @@
     },
     "tvb": {
       "latest": {
-        "videoId": "b47Rit2HkNc",
-        "title": "無綫TVB六點半新聞報道｜美國空軍雲端運算平台據報遭入侵或可查閱軍機運作狀態　軍方拒絕評論｜美國東岸感恩節假期遇暴風雨多地水浸　無阻民眾對「黑色星期五」購物熱情｜得眾議院過半議席｜TVB NEWS",
-        "published": "2026-11-28T12:00:30.000Z",
-        "duration": 2361,
+        "videoId": "Y8vpXgL8Gd8",
+        "title": "無綫TVB六點半新聞報道｜英國就業及退休保障部遭網絡攻擊｜西班牙保守派人民黨有望上台執政 或與極右呼聲黨籌組政府｜伊朗據報曾用星鏈打擊美軍部隊令馬斯克震怒 星鏈其後要求相關用戶身份驗證｜TVBNews",
+        "published": "2026-11-29T10:51:48.000Z",
+        "duration": 2095,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
-        {
-          "v": "Mqj4vyUvgpI",
-          "lag": 26
-        },
         {
           "v": "POztqUpItMQ",
           "lag": 15
@@ -283,6 +278,10 @@
         {
           "v": "b47Rit2HkNc",
           "lag": 91
+        },
+        {
+          "v": "Y8vpXgL8Gd8",
+          "lag": 22
         }
       ],
       "delivery": "posted",
@@ -290,21 +289,16 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "8qFrnagfxM0",
-        "title": "TV Patrol Playback North America | November 28, 2026",
-        "published": "2026-11-29T01:30:06.000Z",
-        "duration": 2568,
+        "videoId": "nfCaJjxeGus",
+        "title": "TV Patrol Playback Europe | November 29, 2026",
+        "published": "2026-11-29T17:30:03.000Z",
+        "duration": 2882,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "observedLocal": "09:30",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
-        {
-          "v": "AEtpQwkMZPU",
-          "lag": 720
-        },
         {
           "v": "bAvt88DTbXI",
           "lag": 900
@@ -340,6 +334,10 @@
         {
           "v": "kkkk_nJmzJ8",
           "lag": null
+        },
+        {
+          "v": "nfCaJjxeGus",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -355,7 +353,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
         {
           "v": "LK6u-o1fTY4",
@@ -403,21 +401,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "NJgc6-cDxg4",
-        "title": "20261127 公視晚間新聞 完整版（無網路版權內容除外）｜蘆洲護理之家非法超收詐領上億 住民居住空間壅擠、伙食惡劣",
-        "published": "2026-11-27T12:37:41.000Z",
-        "duration": 3419,
+        "videoId": "BB5sjloz2oQ",
+        "title": "20261129 公視晚間新聞 完整版（無網路版權內容除外）｜雲林僅差173票張嘉郡聲請驗票 地院查封票匭擬20日內完成計票",
+        "published": "2026-11-29T12:10:10.000Z",
+        "duration": 1659,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "stale": true,
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
-        {
-          "v": "8hpB1KF2A9A",
-          "lag": 104
-        },
         {
           "v": "F3wy2HMNeUE",
           "lag": 102
@@ -453,33 +446,28 @@
         {
           "v": "NJgc6-cDxg4",
           "lag": 98
+        },
+        {
+          "v": "BB5sjloz2oQ",
+          "lag": 70
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 110
     },
     "thaipbs": {
       "latest": {
-        "videoId": "EiivyQTrA7U",
-        "title": "ข่าวค่ำ | 28 พ.ย. 69",
-        "published": "2026-11-28T11:00:13.000Z",
-        "duration": 8245,
+        "videoId": "bVvvjBriqFg",
+        "title": "ข่าวค่ำ | 29 พ.ย. 69",
+        "published": "2026-11-29T11:01:15.000Z",
+        "duration": 8140,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "bVvvjBriqFg",
-        "title": "🔴 [Live] ข่าวค่ำ | 29 พ.ย. 69",
-        "scheduledStart": "2026-11-29T11:00:00Z"
-      },
-      "checked": "2026-11-29T09:27:33.235Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2026-11-29T18:17:12.239Z",
+      "observedLocal": "18:01",
       "history": [
-        {
-          "v": "OQWrWOMXzSg",
-          "lag": 1
-        },
         {
           "v": "DtxP9xzfpEM",
           "lag": 3
@@ -515,6 +503,10 @@
         {
           "v": "EiivyQTrA7U",
           "lag": 0
+        },
+        {
+          "v": "bVvvjBriqFg",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -522,21 +514,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "_V02g--TkeA",
-        "title": "[풀영상] 뉴스9 : 김정은, G20 앞두고 또 중국행?…국정원 “동향 주시” – 2026년 11월 28일(토) / KBS",
-        "published": "2026-11-28T11:57:31.000Z",
-        "duration": 1154,
+        "videoId": "g89-vYKmo64",
+        "title": "[풀영상] 뉴스9 : 압록강변에 가림막 설치…곳곳 김정은 방중 임박 징후 – 2026년 11월 29일(일) / KBS",
+        "published": "2026-11-29T11:57:35.000Z",
+        "duration": 1286,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "stale": true,
+      "checked": "2026-11-29T18:17:12.239Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "5YVWVGRyeQw",
-          "lag": -3
-        },
         {
           "v": "o7w66ng8OBo",
           "lag": -3
@@ -572,29 +560,28 @@
         {
           "v": "_V02g--TkeA",
           "lag": -2
+        },
+        {
+          "v": "g89-vYKmo64",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "XG7cDLELaI8",
-        "title": "Kenderaan Diparkir Di Tebing Sungai Dihanyut Arus Deras | Buletin Utama, 28 November 2026",
-        "published": "2026-11-28T11:57:04.000Z",
-        "duration": 3579,
+        "videoId": "BZBcBzLRGvk",
+        "title": "Belalang, Burung Eksotik Kesayangan Rentung Dalam Kebakaran | Buletin Utama, 29 November 2026",
+        "published": "2026-11-29T11:56:40.000Z",
+        "duration": 3600,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "observedLocal": "19:57",
+      "checked": "2026-11-29T18:17:12.239Z",
+      "observedLocal": "19:56",
       "history": [
-        {
-          "v": "6kX-pbeD0ac",
-          "lag": -1
-        },
         {
           "v": "K3Pknk_WvzM",
           "lag": -4
@@ -630,6 +617,10 @@
         {
           "v": "XG7cDLELaI8",
           "lag": -3
+        },
+        {
+          "v": "BZBcBzLRGvk",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -637,20 +628,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "7aGhyK4ONdM",
-        "title": "TOLOnews - 6pm News - 28 Nov 2026 | جان‌باختن ۱۰ تن و زخمی‌شدن بیش از ۱۱۰ تن در انفجار کنر",
-        "published": "2026-11-28T14:19:13.000Z",
+        "videoId": "yioHM-Xl2TU",
+        "title": "TOLOnews - 6pm News - 29 Nov 2026 | واکنش‌های گسترده داخلی و خارجی به انفجار خونین در کنر",
+        "published": "2026-11-29T14:27:24.000Z",
         "duration": 1176,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
-        {
-          "v": "eQ4vnRfKKag",
-          "lag": 92
-        },
         {
           "v": "8Waazz9cfq0",
           "lag": 71
@@ -686,28 +673,28 @@
         {
           "v": "7aGhyK4ONdM",
           "lag": 49
+        },
+        {
+          "v": "yioHM-Xl2TU",
+          "lag": 57
         }
       ],
       "delivery": "posted",
-      "readyAfter": 75
+      "readyAfter": 70
     },
     "btv": {
       "latest": {
-        "videoId": "LvEf7Qxg1mY",
-        "title": "রাত ৮টার সংবাদ",
-        "published": "2026-11-28T14:00:16.000Z",
-        "duration": 2185,
+        "videoId": "y7vKVM50fy4",
+        "title": "রাত ৮টার সংবাদ  তারিখ: ২৯ নভেম্বর, ২০২৬",
+        "published": "2026-11-29T13:59:35.000Z",
+        "duration": 1988,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "observedLocal": "20:00",
+      "checked": "2026-11-29T18:17:12.239Z",
+      "observedLocal": "19:59",
       "history": [
-        {
-          "v": "xJlthoqhJi8",
-          "lag": 2
-        },
         {
           "v": "JJl6qteMQ9I",
           "lag": 0
@@ -743,6 +730,10 @@
         {
           "v": "LvEf7Qxg1mY",
           "lag": 0
+        },
+        {
+          "v": "y7vKVM50fy4",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -750,21 +741,16 @@
     },
     "kz24": {
       "latest": {
-        "videoId": "3dl_SXtWvXs",
-        "title": "21 қараша 2026 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2026-11-28T14:45:43.000Z",
-        "duration": 1800,
+        "videoId": "JiNV8FRA4Ls",
+        "title": "29 қараша 2026 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2026-11-29T15:11:25.000Z",
+        "duration": 1671,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "stale": true,
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
-        {
-          "v": "z04hlqld8nI",
-          "lag": 152
-        },
         {
           "v": "hwH0_5j208c",
           "lag": 78
@@ -800,29 +786,28 @@
         {
           "v": "3dl_SXtWvXs",
           "lag": 46
+        },
+        {
+          "v": "JiNV8FRA4Ls",
+          "lag": 71
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 130
+      "readyAfter": 115
     },
     "geo": {
       "latest": {
-        "videoId": "yJed7mDNPmU",
-        "title": "US Releases More Declassified UFO Footage | 9 PM Headlines Geo News (28 Nov 2026)",
-        "published": "2026-11-28T16:48:10.000Z",
-        "duration": 1099,
+        "videoId": "qim36bdiRVQ",
+        "title": "Karachi Firing - Police - Latest Situation !!!! | Geo News 9PM Geo Bulletin 29 November 2026",
+        "published": "2026-11-29T17:08:24.000Z",
+        "duration": 1024,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "stale": true,
+      "checked": "2026-11-29T18:17:12.239Z",
+      "observedLocal": "22:08",
       "history": [
-        {
-          "v": "1v6XCeCqG4g",
-          "lag": 81
-        },
         {
           "v": "_6dJMW21BIg",
           "lag": 60
@@ -858,9 +843,12 @@
         {
           "v": "yJed7mDNPmU",
           "lag": 48
+        },
+        {
+          "v": "qim36bdiRVQ",
+          "lag": 68
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 70
     },
@@ -868,7 +856,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-29T09:27:33.235Z"
+        "checked": "2026-11-29T18:17:12.239Z"
       },
       "history": []
     },
@@ -882,7 +870,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "stale": true,
       "history": [
         {
@@ -932,21 +920,17 @@
     },
     "tvr": {
       "latest": {
-        "videoId": "sHEsbocRMQs",
-        "title": "Telejurnal 19 - Ediția din 28 noiembrie 2026",
-        "published": "2026-11-28T16:59:13.000Z",
-        "duration": 2193,
+        "videoId": "kx0ymzmijMc",
+        "title": "Telejurnal 19 - Ediția din 29 noiembrie 2026",
+        "published": "2026-11-29T16:59:15.000Z",
+        "duration": 2285,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "observedLocal": "18:59",
       "history": [
-        {
-          "v": "FQYaL7bemh8",
-          "lag": 1
-        },
         {
           "v": "0yZMyPRWimc",
           "lag": -1
@@ -982,6 +966,10 @@
         {
           "v": "sHEsbocRMQs",
           "lag": -1
+        },
+        {
+          "v": "kx0ymzmijMc",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -997,7 +985,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
         {
           "v": "mZDDKaJAf5o",
@@ -1047,27 +1035,23 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-29T09:27:33.235Z"
+        "checked": "2026-11-29T18:17:12.239Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "xHlVY6Iy0Xs",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ኅዳር 19/2019 ዓ.ም  ETV | EBC | EBCDOTSTREAM",
-        "published": "2026-11-28T16:59:36.000Z",
-        "duration": 2867,
+        "videoId": "4ZlTufgBbRY",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ኅዳር 20/2019 ዓ.ም  | ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-11-29T17:00:10.000Z",
+        "duration": 2974,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
-      "observedLocal": "19:59",
+      "checked": "2026-11-29T18:17:12.239Z",
+      "observedLocal": "20:00",
       "history": [
-        {
-          "v": "BG45VR9odRI",
-          "lag": 0
-        },
         {
           "v": "fM532XTqnqw",
           "lag": -1
@@ -1103,6 +1087,10 @@
         {
           "v": "xHlVY6Iy0Xs",
           "lag": 0
+        },
+        {
+          "v": "4ZlTufgBbRY",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1110,20 +1098,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "y6wlCG2BdC0",
-        "title": "Iindaba zesiXhosa @19H00 | 28 November 2026",
-        "published": "2026-11-28T18:52:03.000Z",
-        "duration": 1379,
+        "videoId": "35F44qT-sdQ",
+        "title": "Izindaba zesiZulu @19H00 l 29 November 2026",
+        "published": "2026-11-29T17:47:11.000Z",
+        "duration": 1570,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
-        {
-          "v": "693CXBSv7gA",
-          "lag": 57
-        },
         {
           "v": "IbcnYqpqdkk",
           "lag": 42
@@ -1159,6 +1143,10 @@
         {
           "v": "y6wlCG2BdC0",
           "lag": 112
+        },
+        {
+          "v": "35F44qT-sdQ",
+          "lag": 47
         }
       ],
       "delivery": "posted",
@@ -1174,7 +1162,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
         {
           "v": "7clnC9UJlCQ",
@@ -1222,20 +1210,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "K4IChF9mFaM",
-        "title": "Шульман, Быков и Комиссарук — о войне поколений, тревожности зумеров и кризисе отношений",
-        "published": "2026-11-29T06:00:13.000Z",
-        "duration": 3473,
+        "videoId": "7Lduaj8GvAU",
+        "title": "Коммуналка вновь подорожает. Тихановские расстались. Суд над пропагандистами ВГТРК. Выборы в Испании",
+        "published": "2026-11-29T15:00:07.000Z",
+        "duration": 3600,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
+      "observedLocal": "16:00",
       "history": [
-        {
-          "v": "rXh0PG0PsdI",
-          "lag": 1313
-        },
         {
           "v": "_AArmqAeJ4I",
           "lag": 1260
@@ -1271,6 +1256,10 @@
         {
           "v": "K4IChF9mFaM",
           "lag": null
+        },
+        {
+          "v": "7Lduaj8GvAU",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -1286,7 +1275,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1337,7 +1326,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-29T09:27:33.235Z"
+        "checked": "2026-11-29T18:17:12.239Z"
       },
       "history": []
     },
@@ -1350,7 +1339,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1358,9 +1347,9 @@
     },
     "ert": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-11-29T09:27:33.235Z"
+        "checked": "2026-11-29T18:17:12.239Z"
       },
       "history": []
     },
@@ -1374,7 +1363,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
         {
           "v": "LlCRpv2jeXg",
@@ -1434,8 +1423,8 @@
         "title": "Le journal de 20h de France Télévisions - 29 Nov 2026",
         "scheduledStart": "2026-11-29T18:57:00Z"
       },
-      "checked": "2026-11-29T09:27:33.235Z",
-      "observedLocal": "19:57",
+      "checked": "2026-11-29T18:17:12.239Z",
+      "stale": true,
       "history": [
         {
           "v": "znSY-Onp4a0",
@@ -1491,7 +1480,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
         {
           "v": "5MaaTFrQc-I",
@@ -1541,7 +1530,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-29T09:27:33.235Z"
+        "checked": "2026-11-29T18:17:12.239Z"
       },
       "history": []
     },
@@ -1549,7 +1538,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-11-29T09:27:33.235Z"
+        "checked": "2026-11-29T18:17:12.239Z"
       },
       "history": []
     },
@@ -1563,7 +1552,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -1620,7 +1609,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
         {
           "v": "PIyWKJafYNE",
@@ -1676,7 +1665,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "observedLocal": "20:01",
       "history": [
         {
@@ -1733,7 +1722,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "observedLocal": "21:59",
       "history": [
         {
@@ -1790,7 +1779,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1847,7 +1836,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "stale": true,
       "history": [
         {
@@ -1905,7 +1894,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
         {
           "v": "2jGv-4tg9x8",
@@ -1961,7 +1950,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "history": [
         {
           "v": "LLd6dhfGpPA",
@@ -2017,7 +2006,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
+      "stale": true,
       "history": [
         {
           "v": "4SdRz9IruQc",
@@ -2060,6 +2050,7 @@
           "lag": 210
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 215
     },
@@ -2073,7 +2064,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2130,7 +2121,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T09:27:33.235Z",
+      "checked": "2026-11-29T18:17:12.239Z",
       "stale": true,
       "history": [
         {
