@@ -1,23 +1,19 @@
 {
-  "generated": "2026-11-29T01:38:14.073Z",
-  "lastFull": "2026-11-29T01:38:14.073Z",
+  "generated": "2026-11-29T09:27:33.235Z",
+  "lastFull": "2026-11-29T09:27:33.235Z",
   "country": "US",
   "bulletins": {
     "cultura": {
       "latest": {
-        "videoId": "RD7GB_LJ8jE",
-        "title": "JORNAL DA CULTURA | Fumaça das queimadas no Pará encobre cidades do norte do país | 27/11/2026",
-        "published": "2026-11-27T23:55:10.000Z",
-        "duration": 2989,
+        "videoId": "xhmOyUBOX5U",
+        "title": "JORNAL DA CULTURA | Palmeiras conquista o tetra na Libertadores | 28/11/2026",
+        "published": "2026-11-28T23:55:11.000Z",
+        "duration": 3035,
         "embeddable": true
       },
-      "live": {
-        "videoId": "xhmOyUBOX5U",
-        "title": "JORNAL DA CULTURA | 28/11/2026",
-        "start": "2026-11-28T23:55:11Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -74,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "stale": true,
       "history": [
         {
@@ -131,7 +127,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "stale": true,
       "history": [
         {
@@ -189,7 +185,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
+      "stale": true,
       "history": [
         {
           "v": "iWi65gaedJ0",
@@ -245,7 +242,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "Mqj4vyUvgpI",
@@ -293,20 +290,16 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "kkkk_nJmzJ8",
+        "videoId": "8qFrnagfxM0",
         "title": "TV Patrol Playback North America | November 28, 2026",
-        "published": "2026-11-28T22:30:10.000Z",
+        "published": "2026-11-29T01:30:06.000Z",
         "duration": 2568,
         "embeddable": true
       },
-      "live": {
-        "videoId": "8qFrnagfxM0",
-        "title": "TV Patrol Playback North America | November 28, 2026",
-        "start": "2026-11-29T01:30:06Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
-      "observedLocal": "06:30",
+      "checked": "2026-11-29T09:27:33.235Z",
+      "observedLocal": "09:30",
       "history": [
         {
           "v": "AEtpQwkMZPU",
@@ -354,20 +347,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "aED04a_OKhs",
-        "title": "【新思想引领新征程】开放合作推动航天事业造福全人类 | CCTV「新闻联播」20261126",
-        "published": "2026-11-27T02:39:36.000Z",
+        "videoId": "cKeMS1izEnU",
+        "title": "【新思想引领新征程】古韵融新潮 非遗焕发时代光彩 | CCTV「新闻联播」20261128",
+        "published": "2026-11-29T08:36:11.000Z",
         "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
-        {
-          "v": "fICzjy7FQQA",
-          "lag": 940
-        },
         {
           "v": "LK6u-o1fTY4",
           "lag": 945
@@ -403,10 +392,14 @@
         {
           "v": "aED04a_OKhs",
           "lag": 940
+        },
+        {
+          "v": "cKeMS1izEnU",
+          "lag": 1296
         }
       ],
       "delivery": "posted",
-      "readyAfter": 960
+      "readyAfter": 980
     },
     "pts": {
       "latest": {
@@ -418,7 +411,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
+      "stale": true,
       "history": [
         {
           "v": "8hpB1KF2A9A",
@@ -461,6 +455,7 @@
           "lag": 98
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 110
     },
@@ -473,9 +468,13 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
-      "observedLocal": "18:00",
+      "upcoming": {
+        "videoId": "bVvvjBriqFg",
+        "title": "🔴 [Live] ข่าวค่ำ | 29 พ.ย. 69",
+        "scheduledStart": "2026-11-29T11:00:00Z"
+      },
+      "checked": "2026-11-29T09:27:33.235Z",
+      "stale": true,
       "history": [
         {
           "v": "OQWrWOMXzSg",
@@ -531,8 +530,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
-      "observedLocal": "20:57",
+      "checked": "2026-11-29T09:27:33.235Z",
+      "stale": true,
       "history": [
         {
           "v": "5YVWVGRyeQw",
@@ -575,6 +574,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -588,7 +588,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -645,7 +645,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "eQ4vnRfKKag",
@@ -701,7 +701,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -758,7 +758,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
+      "stale": true,
       "history": [
         {
           "v": "z04hlqld8nI",
@@ -801,6 +802,7 @@
           "lag": 46
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 130
     },
@@ -814,8 +816,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
-      "observedLocal": "21:48",
+      "checked": "2026-11-29T09:27:33.235Z",
+      "stale": true,
       "history": [
         {
           "v": "1v6XCeCqG4g",
@@ -858,6 +860,7 @@
           "lag": 48
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 70
     },
@@ -865,7 +868,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-29T01:38:14.073Z"
+        "checked": "2026-11-29T09:27:33.235Z"
       },
       "history": []
     },
@@ -879,7 +882,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "stale": true,
       "history": [
         {
@@ -937,7 +940,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -994,7 +997,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "mZDDKaJAf5o",
@@ -1044,7 +1047,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-29T01:38:14.073Z"
+        "checked": "2026-11-29T09:27:33.235Z"
       },
       "history": []
     },
@@ -1058,7 +1061,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1115,7 +1118,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "693CXBSv7gA",
@@ -1171,7 +1174,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "7clnC9UJlCQ",
@@ -1219,21 +1222,16 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "gJmIESM-ZvY",
-        "title": "Киев грозит добить Крымский мост. В России возвращают стройбаты. Рэпер Макан решил не идти на «СВО»",
-        "published": "2026-11-28T14:59:40.000Z",
-        "duration": 3394,
+        "videoId": "K4IChF9mFaM",
+        "title": "Шульман, Быков и Комиссарук — о войне поколений, тревожности зумеров и кризисе отношений",
+        "published": "2026-11-29T06:00:13.000Z",
+        "duration": 3473,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
-      "observedLocal": "15:59",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
-        {
-          "v": "YePUvtYIdHo",
-          "lag": 1020
-        },
         {
           "v": "rXh0PG0PsdI",
           "lag": 1313
@@ -1269,6 +1267,10 @@
         {
           "v": "gJmIESM-ZvY",
           "lag": 1260
+        },
+        {
+          "v": "K4IChF9mFaM",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -1284,7 +1286,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1335,7 +1337,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-29T01:38:14.073Z"
+        "checked": "2026-11-29T09:27:33.235Z"
       },
       "history": []
     },
@@ -1348,7 +1350,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1356,9 +1358,9 @@
     },
     "ert": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-11-29T01:38:14.073Z"
+        "checked": "2026-11-29T09:27:33.235Z"
       },
       "history": []
     },
@@ -1372,7 +1374,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "LlCRpv2jeXg",
@@ -1427,8 +1429,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "upcoming": {
+        "videoId": "MV7kUC2rRV8",
+        "title": "Le journal de 20h de France Télévisions - 29 Nov 2026",
+        "scheduledStart": "2026-11-29T18:57:00Z"
+      },
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1485,7 +1491,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "5MaaTFrQc-I",
@@ -1535,7 +1541,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-29T01:38:14.073Z"
+        "checked": "2026-11-29T09:27:33.235Z"
       },
       "history": []
     },
@@ -1543,7 +1549,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-11-29T01:38:14.073Z"
+        "checked": "2026-11-29T09:27:33.235Z"
       },
       "history": []
     },
@@ -1557,7 +1563,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -1614,7 +1620,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "PIyWKJafYNE",
@@ -1670,7 +1676,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "20:01",
       "history": [
         {
@@ -1727,7 +1733,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "21:59",
       "history": [
         {
@@ -1776,21 +1782,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "TzsBictQT2k",
-        "title": "Global National: Nov. 27, 2026 | Canada’s top court largely upholds Quebec’s secularism law",
-        "published": "2026-11-28T03:00:18.000Z",
-        "duration": 1332,
+        "videoId": "FxFW4QatSd0",
+        "title": "Global National: Nov. 28, 2026 | Can Alberta’s Smith unite UCP members after fractious referendum?",
+        "published": "2026-11-29T03:00:21.000Z",
+        "duration": 1349,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "mvj5wExDG90",
-          "lag": 270
-        },
         {
           "v": "zDJKLFcAV7s",
           "lag": 270
@@ -1826,6 +1828,10 @@
         {
           "v": "TzsBictQT2k",
           "lag": 270
+        },
+        {
+          "v": "FxFW4QatSd0",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1841,7 +1847,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "stale": true,
       "history": [
         {
@@ -1899,7 +1905,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "2jGv-4tg9x8",
@@ -1947,20 +1953,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "iLZM52t7-SE",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Nov. 27",
-        "published": "2026-11-28T01:13:12.000Z",
-        "duration": 1271,
+        "videoId": "AmjfQ6kJKAs",
+        "title": "NBC Nightly News Full Episode - Nov. 28",
+        "published": "2026-11-29T03:00:32.000Z",
+        "duration": 1157,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
-        {
-          "v": "PVqerL_yMpE",
-          "lag": 206
-        },
         {
           "v": "LLd6dhfGpPA",
           "lag": 199
@@ -1996,6 +1998,10 @@
         {
           "v": "iLZM52t7-SE",
           "lag": 103
+        },
+        {
+          "v": "AmjfQ6kJKAs",
+          "lag": 211
         }
       ],
       "delivery": "posted",
@@ -2011,7 +2017,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "history": [
         {
           "v": "4SdRz9IruQc",
@@ -2067,7 +2073,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
+      "checked": "2026-11-29T09:27:33.235Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2124,8 +2130,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-29T01:38:14.073Z",
-      "observedLocal": "19:59",
+      "checked": "2026-11-29T09:27:33.235Z",
+      "stale": true,
       "history": [
         {
           "v": "kFu1Td2PUqM",
@@ -2168,6 +2174,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
