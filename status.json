@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T10:35:10.479Z",
-  "lastFull": "2026-11-30T10:35:10.479Z",
+  "generated": "2026-11-30T23:41:06.461Z",
+  "lastFull": "2026-11-30T23:41:06.461Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -12,8 +12,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "upcoming": {
+        "videoId": "bX0jXYUeanw",
+        "title": "JORNAL DA CULTURA | 30/11/2026",
+        "scheduledStart": "2026-12-01T00:00:00Z"
+      },
+      "checked": "2026-11-30T23:41:06.461Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +74,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
         {
           "v": "eHOGslQ_7xU",
@@ -126,7 +130,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "stale": true,
       "history": [
         {
@@ -176,21 +180,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "DWf7yJYXnoo",
-        "title": "Siswi Tewas Dianiaya Teman di Malang Jatim, Polisi Buru Pelaku lain | KOMPAS PETANG",
-        "published": "2026-11-29T11:44:14.000Z",
-        "duration": 2881,
+        "videoId": "aUIDIn-O7Wo",
+        "title": "Eks Aspri Jokowi Devid Agus Yunanto Diperiksa Polisi Terkait Dugaan Makar | KOMPAS PETANG",
+        "published": "2026-11-30T12:00:29.000Z",
+        "duration": 4155,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "stale": true,
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "aBVWr2jYV0s",
-          "lag": 515
-        },
         {
           "v": "CtWxqSL-wCI",
           "lag": -60
@@ -226,27 +225,27 @@
         {
           "v": "DWf7yJYXnoo",
           "lag": 104
+        },
+        {
+          "v": "aUIDIn-O7Wo",
+          "lag": 120
         }
       ],
       "delivery": "posted",
-      "readyAfter": 190
+      "readyAfter": 180
     },
     "tvb": {
       "latest": {
-        "videoId": "Y8vpXgL8Gd8",
-        "title": "無綫TVB六點半新聞報道｜英國就業及退休保障部遭網絡攻擊｜西班牙保守派人民黨有望上台執政 或與極右呼聲黨籌組政府｜伊朗據報曾用星鏈打擊美軍部隊令馬斯克震怒 星鏈其後要求相關用戶身份驗證｜TVBNews",
-        "published": "2026-11-29T10:51:48.000Z",
-        "duration": 2095,
+        "videoId": "ffOvl_-2SK8",
+        "title": "無綫TVB六點半新聞報道｜金正恩應習近平邀請將訪華 北京稱兩人會就中朝關係等交換意見｜高市早苗據報將逾570萬日圓儀容打理費報公數｜黃仁勳婚外情｜據報聘精英律師備戰國會聽證會 與特朗普私交或被搬上檯面",
+        "published": "2026-11-30T10:47:15.000Z",
+        "duration": 1732,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "POztqUpItMQ",
-          "lag": 15
-        },
         {
           "v": "sxVx8FV2w1k",
           "lag": 142
@@ -282,6 +281,10 @@
         {
           "v": "Y8vpXgL8Gd8",
           "lag": 22
+        },
+        {
+          "v": "ffOvl_-2SK8",
+          "lag": 17
         }
       ],
       "delivery": "posted",
@@ -289,29 +292,21 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "KEZctJ2f-Oo",
-        "title": "TV Patrol Playback North America | November 29, 2026",
-        "published": "2026-11-30T01:30:09.000Z",
-        "duration": 2882,
+        "videoId": "-m2S5JIS36U",
+        "title": "TV Patrol Playback | November 30, 2026",
+        "published": "2026-11-30T12:50:18.000Z",
+        "duration": 4558,
         "embeddable": true
       },
       "live": {
-        "videoId": "LeJhJyWCep0",
-        "title": "LIVE: TV Patrol Livestream | November 30, 2026 Full Episode",
-        "start": "2026-11-30T10:21:24Z"
+        "videoId": "YxBcKseZaf0",
+        "title": "TV Patrol Playback North America | November 30, 2026",
+        "start": "2026-11-30T22:30:23Z"
       },
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "observedLocal": "09:30",
+      "checked": "2026-11-30T23:41:06.461Z",
+      "observedLocal": "20:50",
       "history": [
-        {
-          "v": "HI4Qu23GmlA",
-          "lag": 720
-        },
-        {
-          "v": "7jR6tEcjdtE",
-          "lag": -10
-        },
         {
           "v": "_ovJwIJ7W98",
           "lag": 120
@@ -343,6 +338,14 @@
         {
           "v": "KEZctJ2f-Oo",
           "lag": null
+        },
+        {
+          "v": "YxBcKseZaf0",
+          "lag": 720
+        },
+        {
+          "v": "-m2S5JIS36U",
+          "lag": 140
         }
       ],
       "delivery": "posted",
@@ -358,7 +361,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
         {
           "v": "4GjQQ0BA3DQ",
@@ -406,20 +409,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "BB5sjloz2oQ",
-        "title": "20261129 公視晚間新聞 完整版（無網路版權內容除外）｜雲林僅差173票張嘉郡聲請驗票 地院查封票匭擬20日內完成計票",
-        "published": "2026-11-29T12:10:10.000Z",
-        "duration": 1659,
+        "videoId": "gqv0h9ul7_Y",
+        "title": "20261130 公視晚間新聞 完整版（無網路版權內容除外）｜全台共12處出現候選人同票 今抽籤決定當選人",
+        "published": "2026-11-30T12:29:56.000Z",
+        "duration": 3420,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "F3wy2HMNeUE",
-          "lag": 102
-        },
         {
           "v": "W4l4qoc_PfA",
           "lag": 103
@@ -455,6 +454,10 @@
         {
           "v": "BB5sjloz2oQ",
           "lag": 70
+        },
+        {
+          "v": "gqv0h9ul7_Y",
+          "lag": 90
         }
       ],
       "delivery": "posted",
@@ -462,25 +465,17 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "bVvvjBriqFg",
-        "title": "ข่าวค่ำ | 29 พ.ย. 69",
-        "published": "2026-11-29T11:01:15.000Z",
-        "duration": 8089,
+        "videoId": "rY4h5pR1vOo",
+        "title": "ข่าวค่ำ | 30 พ.ย. 69",
+        "published": "2026-11-30T11:01:35.000Z",
+        "duration": 8940,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "rY4h5pR1vOo",
-        "title": "🔴[Live] ข่าวค่ำ | 30 พ.ย. 69",
-        "scheduledStart": "2026-11-30T11:00:00Z"
-      },
-      "checked": "2026-11-30T10:35:10.479Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2026-11-30T23:41:06.461Z",
+      "observedLocal": "18:01",
       "history": [
-        {
-          "v": "DtxP9xzfpEM",
-          "lag": 3
-        },
         {
           "v": "cmVggg5dAcE",
           "lag": 0
@@ -516,6 +511,10 @@
         {
           "v": "bVvvjBriqFg",
           "lag": 1
+        },
+        {
+          "v": "rY4h5pR1vOo",
+          "lag": 2
         }
       ],
       "delivery": "live",
@@ -523,21 +522,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "g89-vYKmo64",
-        "title": "[풀영상] 뉴스9 : 압록강변에 가림막 설치…곳곳 김정은 방중 임박 징후 – 2026년 11월 29일(일) / KBS",
-        "published": "2026-11-29T11:57:35.000Z",
-        "duration": 1286,
+        "videoId": "1OawKUbeyGQ",
+        "title": "[풀영상] 뉴스9 : 북중 “김정은, 중국 국빈 방문” 공식화…국정원 “대미 메시지 조율할 듯” – 2026년 11월 30일(월) / KBS",
+        "published": "2026-11-30T11:57:23.000Z",
+        "duration": 2813,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "stale": true,
+      "checked": "2026-11-30T23:41:06.461Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "o7w66ng8OBo",
-          "lag": -3
-        },
         {
           "v": "WJNqyP2g6II",
           "lag": -3
@@ -573,29 +568,28 @@
         {
           "v": "g89-vYKmo64",
           "lag": -2
+        },
+        {
+          "v": "1OawKUbeyGQ",
+          "lag": -3
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "BZBcBzLRGvk",
-        "title": "Belalang, Burung Eksotik Kesayangan Rentung Dalam Kebakaran | Buletin Utama, 29 November 2026",
-        "published": "2026-11-29T11:56:40.000Z",
-        "duration": 3600,
+        "videoId": "xSCNtlYOXxg",
+        "title": "MySiren Tidak Guna Bajet Kerajaan, Dibiayai Melalui Dana USP | Buletin Utama, 30 November 2026",
+        "published": "2026-11-30T11:56:58.000Z",
+        "duration": 3561,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "observedLocal": "19:56",
       "history": [
-        {
-          "v": "K3Pknk_WvzM",
-          "lag": -4
-        },
         {
           "v": "b2vYNWSTdgg",
           "lag": -4
@@ -631,6 +625,10 @@
         {
           "v": "BZBcBzLRGvk",
           "lag": -3
+        },
+        {
+          "v": "xSCNtlYOXxg",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -638,20 +636,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "yioHM-Xl2TU",
-        "title": "TOLOnews - 6pm News - 29 Nov 2026 | واکنش‌های گسترده داخلی و خارجی به انفجار خونین در کنر",
-        "published": "2026-11-29T14:27:24.000Z",
-        "duration": 1176,
+        "videoId": "Sa330XSJPzU",
+        "title": "TOLOnews - 6pm News - 30 Nov 2026 | اظهارات دبیرکل پیمان امنیت جمعی درباره عضویت ناظر افغانستان",
+        "published": "2026-11-30T14:25:18.000Z",
+        "duration": 1066,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "8Waazz9cfq0",
-          "lag": 71
-        },
         {
           "v": "SvetYvlxdD8",
           "lag": 48
@@ -687,28 +681,28 @@
         {
           "v": "yioHM-Xl2TU",
           "lag": 57
+        },
+        {
+          "v": "Sa330XSJPzU",
+          "lag": 55
         }
       ],
       "delivery": "posted",
-      "readyAfter": 70
+      "readyAfter": 60
     },
     "btv": {
       "latest": {
-        "videoId": "y7vKVM50fy4",
-        "title": "রাত ৮টার সংবাদ  তারিখ: ২৯ নভেম্বর, ২০২৬",
-        "published": "2026-11-29T13:59:35.000Z",
-        "duration": 1988,
+        "videoId": "FHnOfETlS94",
+        "title": "রাত ৮টার সংবাদ",
+        "published": "2026-11-30T13:59:38.000Z",
+        "duration": 1738,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "observedLocal": "19:59",
       "history": [
-        {
-          "v": "JJl6qteMQ9I",
-          "lag": 0
-        },
         {
           "v": "IB6EpzoSSDI",
           "lag": 0
@@ -744,6 +738,10 @@
         {
           "v": "y7vKVM50fy4",
           "lag": 0
+        },
+        {
+          "v": "FHnOfETlS94",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -751,21 +749,16 @@
     },
     "kz24": {
       "latest": {
-        "videoId": "JiNV8FRA4Ls",
-        "title": "29 қараша 2026 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2026-11-29T15:11:25.000Z",
-        "duration": 1671,
+        "videoId": "WrNLbbtgnL0",
+        "title": "30 қараша 2026 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2026-11-30T15:48:27.000Z",
+        "duration": 3200,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "stale": true,
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "hwH0_5j208c",
-          "lag": 78
-        },
         {
           "v": "S0m_v1dIZvQ",
           "lag": 153
@@ -801,29 +794,28 @@
         {
           "v": "JiNV8FRA4Ls",
           "lag": 71
+        },
+        {
+          "v": "WrNLbbtgnL0",
+          "lag": 108
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 115
     },
     "geo": {
       "latest": {
-        "videoId": "qim36bdiRVQ",
-        "title": "Karachi Firing - Police - Latest Situation !!!! | Geo News 9PM Geo Bulletin 29 November 2026",
-        "published": "2026-11-29T17:08:24.000Z",
-        "duration": 1024,
+        "videoId": "3dMKF_fnCCo",
+        "title": "PPP Vs PML-N ?? Latest Update | Geo News 9PM Geo Bulletin 30 November 26",
+        "published": "2026-11-30T17:30:11.000Z",
+        "duration": 1091,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "stale": true,
+      "checked": "2026-11-30T23:41:06.461Z",
+      "observedLocal": "22:30",
       "history": [
-        {
-          "v": "_6dJMW21BIg",
-          "lag": 60
-        },
         {
           "v": "BNODX1itHhA",
           "lag": 46
@@ -859,9 +851,12 @@
         {
           "v": "qim36bdiRVQ",
           "lag": 68
+        },
+        {
+          "v": "3dMKF_fnCCo",
+          "lag": 90
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 70
     },
@@ -869,7 +864,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-30T10:35:10.479Z"
+        "checked": "2026-11-30T23:41:06.461Z"
       },
       "history": []
     },
@@ -883,7 +878,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "stale": true,
       "history": [
         {
@@ -933,21 +928,17 @@
     },
     "tvr": {
       "latest": {
-        "videoId": "kx0ymzmijMc",
-        "title": "Telejurnal 19 - Ediția din 29 noiembrie 2026",
-        "published": "2026-11-29T16:59:15.000Z",
-        "duration": 2285,
+        "videoId": "2Q4PglBo3RE",
+        "title": "TeleJURNAL 19  | Ger năprasnic în România. Temperaturi de aproape -20 de grade, noaptea (@TVR1)",
+        "published": "2026-11-30T16:59:13.000Z",
+        "duration": 2206,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "observedLocal": "18:59",
       "history": [
-        {
-          "v": "0yZMyPRWimc",
-          "lag": -1
-        },
         {
           "v": "Tf3vJpJonUg",
           "lag": -1
@@ -983,6 +974,10 @@
         {
           "v": "kx0ymzmijMc",
           "lag": -1
+        },
+        {
+          "v": "2Q4PglBo3RE",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -990,20 +985,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "DLqBaUfgFqo",
-        "title": "DNEVNIK - CELA EMISIJA - 29.11.2026.",
-        "published": "2026-11-30T10:02:00.000Z",
-        "duration": 3298,
+        "videoId": "1KFDu4UsXMY",
+        "title": "DNEVNIK - CELA EMISIJA - 30.11.2026.",
+        "published": "2026-11-30T20:35:22.000Z",
+        "duration": 2665,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "ueoo-bIZfGc",
-          "lag": 199
-        },
         {
           "v": "oiB1o3tX_xg",
           "lag": 179
@@ -1039,36 +1030,36 @@
         {
           "v": "DLqBaUfgFqo",
           "lag": 992
+        },
+        {
+          "v": "1KFDu4UsXMY",
+          "lag": 185
         }
       ],
       "delivery": "posted",
-      "readyAfter": 195
+      "readyAfter": 185
     },
     "kan": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-11-30T10:35:10.479Z"
+        "checked": "2026-11-30T23:41:06.461Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "4ZlTufgBbRY",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ኅዳር 20/2019 ዓ.ም  | ETV | EBC | EBCDOTSTREAM",
-        "published": "2026-11-29T17:00:10.000Z",
-        "duration": 2974,
+        "videoId": "Vj1jQIVcX5c",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ኅዳር 21/2019 ዓ.ም  ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-11-30T16:59:55.000Z",
+        "duration": 2769,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "observedLocal": "20:00",
+      "checked": "2026-11-30T23:41:06.461Z",
+      "observedLocal": "19:59",
       "history": [
-        {
-          "v": "fM532XTqnqw",
-          "lag": -1
-        },
         {
           "v": "wA-7hI1Z4Cg",
           "lag": 1
@@ -1104,6 +1095,10 @@
         {
           "v": "4ZlTufgBbRY",
           "lag": 0
+        },
+        {
+          "v": "Vj1jQIVcX5c",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1111,20 +1106,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "35F44qT-sdQ",
-        "title": "Izindaba zesiZulu @19H00 l 29 November 2026",
-        "published": "2026-11-29T17:47:11.000Z",
-        "duration": 1570,
+        "videoId": "IQ1HLxS17Rs",
+        "title": "Izindaba zesiZulu @19H00 l 30 November 2026",
+        "published": "2026-11-30T18:08:02.000Z",
+        "duration": 1370,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "IbcnYqpqdkk",
-          "lag": 42
-        },
         {
           "v": "hsvzXF_Uvx8",
           "lag": 45
@@ -1160,6 +1151,10 @@
         {
           "v": "35F44qT-sdQ",
           "lag": 47
+        },
+        {
+          "v": "IQ1HLxS17Rs",
+          "lag": 68
         }
       ],
       "delivery": "posted",
@@ -1167,20 +1162,16 @@
     },
     "hrt": {
       "latest": {
-        "videoId": "RXctLgM2QLA",
-        "title": "Dnevnik, 29. 11. 2026.",
-        "published": "2026-11-29T19:42:37.000Z",
-        "duration": 3064,
+        "videoId": "aG_6OH2tKzw",
+        "title": "Dnevnik, 30. 11. 2026.",
+        "published": "2026-11-30T19:46:56.000Z",
+        "duration": 3174,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "8d1Itm8M_I0",
-          "lag": 89
-        },
         {
           "v": "wNmdXRGPd5I",
           "lag": 112
@@ -1216,6 +1207,10 @@
         {
           "v": "RXctLgM2QLA",
           "lag": 103
+        },
+        {
+          "v": "aG_6OH2tKzw",
+          "lag": 107
         }
       ],
       "delivery": "posted",
@@ -1223,25 +1218,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "7Lduaj8GvAU",
-        "title": "Коммуналка вновь подорожает. Тихановские расстались. Суд над пропагандистами ВГТРК. Выборы в Испании",
-        "published": "2026-11-29T15:00:07.000Z",
-        "duration": 3600,
+        "videoId": "_SOVV07g52I",
+        "title": "Печенеги на прямой линии Путина. Убитых военных перевозят с посылками WB. Дерипаска против Грозева",
+        "published": "2026-11-30T15:00:13.000Z",
+        "duration": 4176,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "5Y4fj9Z9oyM",
-        "title": "Россия вывезла 38 тыс. детей из Украины. Сеть Mak.by идет в Россию. У Ирана закончились деньги",
-        "scheduledStart": "2026-11-30T11:00:00Z"
-      },
-      "checked": "2026-11-30T10:35:10.479Z",
+      "upcoming": null,
+      "checked": "2026-11-30T23:41:06.461Z",
       "observedLocal": "16:00",
       "history": [
-        {
-          "v": "_AArmqAeJ4I",
-          "lag": 1260
-        },
         {
           "v": "tyiSQVvNh0s",
           "lag": 719
@@ -1277,6 +1264,10 @@
         {
           "v": "7Lduaj8GvAU",
           "lag": null
+        },
+        {
+          "v": "_SOVV07g52I",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -1284,21 +1275,17 @@
     },
     "tvp": {
       "latest": {
-        "videoId": "IdAyhgzIbZU",
-        "title": "Bogdan Święczkowski zawieszony | 19.30 | 26.11.2026",
-        "published": "2026-11-26T18:19:45.000Z",
+        "videoId": "Q2GxZSdZI98",
+        "title": "Zamordowany ksiądz w Kamerunie | 19.30 | 30.11.2026",
+        "published": "2026-11-30T18:17:20.000Z",
         "duration": 1700,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "observedLocal": "19:19",
+      "checked": "2026-11-30T23:41:06.461Z",
+      "observedLocal": "19:17",
       "history": [
-        {
-          "v": "joJ5V-VLcew",
-          "lag": -14
-        },
         {
           "v": "t_kjYqYfoZ4",
           "lag": -9
@@ -1334,6 +1321,10 @@
         {
           "v": "IdAyhgzIbZU",
           "lag": -10
+        },
+        {
+          "v": "Q2GxZSdZI98",
+          "lag": -13
         }
       ],
       "delivery": "live",
@@ -1343,7 +1334,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-30T10:35:10.479Z"
+        "checked": "2026-11-30T23:41:06.461Z"
       },
       "history": []
     },
@@ -1356,7 +1347,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1366,26 +1357,22 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-30T10:35:10.479Z"
+        "checked": "2026-11-30T23:41:06.461Z"
       },
       "history": []
     },
     "tagesschau": {
       "latest": {
-        "videoId": "SdBoXvGnHIM",
-        "title": "tagesschau 20:00 Uhr, 29.11.2026",
-        "published": "2026-11-29T19:27:01.000Z",
-        "duration": 959,
+        "videoId": "vA2UQ1dICjs",
+        "title": "tagesschau 20:00 Uhr, 30.11.2026",
+        "published": "2026-11-30T19:35:54.000Z",
+        "duration": 981,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "fhL-K8MmIQM",
-          "lag": 30
-        },
         {
           "v": "9tDQ0E1FUEg",
           "lag": 29
@@ -1421,32 +1408,28 @@
         {
           "v": "SdBoXvGnHIM",
           "lag": 27
+        },
+        {
+          "v": "vA2UQ1dICjs",
+          "lag": 36
         }
       ],
       "delivery": "posted",
-      "readyAfter": 35
+      "readyAfter": 40
     },
     "france2": {
       "latest": {
-        "videoId": "MV7kUC2rRV8",
-        "title": "Le journal de 20h de France Télévisions - 29 Nov 2026",
-        "published": "2026-11-29T18:57:20.000Z",
-        "duration": 3678,
+        "videoId": "FUhRzSAcZvc",
+        "title": "Le journal de 20h de France Télévisions - 30 novembre 2026",
+        "published": "2026-11-30T18:57:21.000Z",
+        "duration": 3641,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "FUhRzSAcZvc",
-        "title": "Le journal de 20h de France Télévisions - 30 novembre 2026",
-        "scheduledStart": "2026-11-30T18:57:00Z"
-      },
-      "checked": "2026-11-30T10:35:10.479Z",
+      "upcoming": null,
+      "checked": "2026-11-30T23:41:06.461Z",
       "observedLocal": "19:57",
       "history": [
-        {
-          "v": "o18U0NzPl5o",
-          "lag": -3
-        },
         {
           "v": "NhpWZcaKjgw",
           "lag": -3
@@ -1482,6 +1465,10 @@
         {
           "v": "MV7kUC2rRV8",
           "lag": -3
+        },
+        {
+          "v": "FUhRzSAcZvc",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -1489,20 +1476,16 @@
     },
     "la7": {
       "latest": {
-        "videoId": "NMfpMNxJCss",
-        "title": "Edizione delle ore 20.00 del 29/11/2026",
-        "published": "2026-11-29T20:07:34.000Z",
-        "duration": 1933,
+        "videoId": "-szcwWz1aqc",
+        "title": "Edizione delle ore 20.00 del 30/11/2026",
+        "published": "2026-11-30T20:11:10.000Z",
+        "duration": 2060,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "Ul150h0EBs0",
-          "lag": 72
-        },
         {
           "v": "PWoctpT-CGo",
           "lag": 67
@@ -1538,6 +1521,10 @@
         {
           "v": "NMfpMNxJCss",
           "lag": 68
+        },
+        {
+          "v": "-szcwWz1aqc",
+          "lag": 71
         }
       ],
       "delivery": "posted",
@@ -1547,7 +1534,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-30T10:35:10.479Z"
+        "checked": "2026-11-30T23:41:06.461Z"
       },
       "history": []
     },
@@ -1555,27 +1542,23 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-11-30T10:35:10.479Z"
+        "checked": "2026-11-30T23:41:06.461Z"
       },
       "history": []
     },
     "tv3gh": {
       "latest": {
-        "videoId": "FaepOgUvzmU",
-        "title": "LIVE: News 360 || 29-11-2026",
-        "published": "2026-11-29T19:00:45.000Z",
-        "duration": 3317,
+        "videoId": "cUJx4lRjpII",
+        "title": "LIVE: News360; Customers' Funds Safe Despite Cyberattacks || 30-11-2026",
+        "published": "2026-11-30T19:01:51.000Z",
+        "duration": 3493,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "observedLocal": "19:00",
+      "checked": "2026-11-30T23:41:06.461Z",
+      "observedLocal": "19:01",
       "history": [
-        {
-          "v": "xx9lcmERM_k",
-          "lag": 0
-        },
         {
           "v": "BjqUq9Jxuis",
           "lag": 1
@@ -1611,6 +1594,10 @@
         {
           "v": "FaepOgUvzmU",
           "lag": 1
+        },
+        {
+          "v": "cUJx4lRjpII",
+          "lag": 2
         }
       ],
       "delivery": "live",
@@ -1618,20 +1605,16 @@
     },
     "rti": {
       "latest": {
-        "videoId": "3J1-1pxg_Iw",
-        "title": "Le 20 Heures de RTI 1 du 29 novembre 2026 par Hermann Guivé",
-        "published": "2026-11-29T21:19:10.000Z",
-        "duration": 1889,
+        "videoId": "TqmzcpjjhNQ",
+        "title": "Le 20 Heures de RTI 1 du 30 novembre 2026 par Fatou Fofana",
+        "published": "2026-11-30T21:43:28.000Z",
+        "duration": 1864,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "dkS7DF-CVJk",
-          "lag": 83
-        },
         {
           "v": "XCU9_8ii5PM",
           "lag": 92
@@ -1667,6 +1650,10 @@
         {
           "v": "3J1-1pxg_Iw",
           "lag": 79
+        },
+        {
+          "v": "TqmzcpjjhNQ",
+          "lag": 103
         }
       ],
       "delivery": "posted",
@@ -1674,21 +1661,17 @@
     },
     "rtssn": {
       "latest": {
-        "videoId": "2ImIRlf4bHI",
-        "title": "LE JOURNAL TELEVISE DE 20H -  DIMANCHE 29 NOVEMBRE 2026",
-        "published": "2026-11-29T19:59:35.000Z",
-        "duration": 2751,
+        "videoId": "TDedljG38uQ",
+        "title": "LE JOURNAL TELEVISE DE 20H - LUNDI 30 NOVEMBRE 2026",
+        "published": "2026-11-30T19:59:34.000Z",
+        "duration": 4021,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "observedLocal": "19:59",
       "history": [
-        {
-          "v": "C21TXJyLBuc",
-          "lag": -1
-        },
         {
           "v": "mD3aBZ_9W1k",
           "lag": 0
@@ -1724,6 +1707,10 @@
         {
           "v": "2ImIRlf4bHI",
           "lag": 0
+        },
+        {
+          "v": "TDedljG38uQ",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1731,21 +1718,17 @@
     },
     "channels": {
       "latest": {
-        "videoId": "a-nOy-3I908",
-        "title": "News At 10 | 29/11/2926",
-        "published": "2026-11-29T21:00:27.000Z",
-        "duration": 3208,
+        "videoId": "Y5ZBiYmho6U",
+        "title": "News At 10",
+        "published": "2026-11-30T20:58:59.000Z",
+        "duration": 3726,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
-      "observedLocal": "22:00",
+      "checked": "2026-11-30T23:41:06.461Z",
+      "observedLocal": "21:58",
       "history": [
-        {
-          "v": "oUdtctdolsc",
-          "lag": 0
-        },
         {
           "v": "LWxRvM7CuRo",
           "lag": -1
@@ -1781,6 +1764,10 @@
         {
           "v": "a-nOy-3I908",
           "lag": 0
+        },
+        {
+          "v": "Y5ZBiYmho6U",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -1796,7 +1783,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1852,8 +1839,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "upcoming": {
+        "videoId": "T70AEcOffR4",
+        "title": "LSQ - Le téléjournal 18 h du lundi 30 novembre 2026",
+        "scheduledStart": "2026-11-30T23:00:00Z"
+      },
+      "checked": "2026-11-30T23:41:06.461Z",
       "stale": true,
       "history": [
         {
@@ -1897,7 +1888,6 @@
           "lag": -26
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1909,14 +1899,14 @@
         "duration": 3407,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "zfB7yk2uSJY",
+        "title": "PBS News Hour full episode, Nov. 30, 2026",
+        "start": "2026-11-30T23:00:11Z"
+      },
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
-        {
-          "v": "2jGv-4tg9x8",
-          "lag": 74
-        },
         {
           "v": "r2E6knuBNdk",
           "lag": 87
@@ -1952,6 +1942,10 @@
         {
           "v": "ulzFd0XvWGQ",
           "lag": 84
+        },
+        {
+          "v": "zfB7yk2uSJY",
+          "lag": 0
         }
       ],
       "delivery": "posted",
@@ -1967,7 +1961,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
         {
           "v": "tv6kdVPMDMY",
@@ -2023,7 +2017,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "history": [
         {
           "v": "qbeSWXSMMVY",
@@ -2078,8 +2072,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "upcoming": {
+        "videoId": "wPsYeohtE8E",
+        "title": "EN VIVO: Las noticias de la noche, lunes 30 de noviembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-01T04:00:00Z"
+      },
+      "checked": "2026-11-30T23:41:06.461Z",
       "stale": true,
       "history": [
         {
@@ -2123,7 +2121,6 @@
           "lag": 269
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2135,15 +2132,15 @@
         "duration": 3058,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "5-0RFzRPDK0",
+        "title": "TELENOCHE ¡EN VIVO!",
+        "start": "2026-11-30T22:59:26Z"
+      },
       "upcoming": null,
-      "checked": "2026-11-30T10:35:10.479Z",
+      "checked": "2026-11-30T23:41:06.461Z",
       "stale": true,
       "history": [
-        {
-          "v": "kFu1Td2PUqM",
-          "lag": 0
-        },
         {
           "v": "ubqEDUrA-2s",
           "lag": 0
@@ -2179,9 +2176,12 @@
         {
           "v": "S0FP_HWzWcg",
           "lag": 0
+        },
+        {
+          "v": "5-0RFzRPDK0",
+          "lag": -1
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
