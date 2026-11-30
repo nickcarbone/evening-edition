@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T00:46:35.092Z",
-  "lastFull": "2026-11-30T00:46:35.092Z",
+  "generated": "2026-11-30T10:35:10.479Z",
+  "lastFull": "2026-11-30T10:35:10.479Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -62,21 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "hxwbszhDDlc",
-        "title": "Noticias Caracol | Emisión central fin de semana (22 de noviembre de 2026)",
-        "published": "2026-11-23T02:43:11.000Z",
-        "duration": 3905,
+        "videoId": "MQRrGfx3z7A",
+        "title": "Noticias Caracol | Emisión central fin de semana (29 de noviembre de 2026)",
+        "published": "2026-11-30T02:10:04.000Z",
+        "duration": 3631,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
-      "stale": true,
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
-        {
-          "v": "pPqWNjZIvjA",
-          "lag": 93
-        },
         {
           "v": "eHOGslQ_7xU",
           "lag": 151
@@ -112,6 +107,10 @@
         {
           "v": "hxwbszhDDlc",
           "lag": 163
+        },
+        {
+          "v": "MQRrGfx3z7A",
+          "lag": 130
         }
       ],
       "delivery": "posted",
@@ -127,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "stale": true,
       "history": [
         {
@@ -185,7 +184,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
+      "stale": true,
       "history": [
         {
           "v": "aBVWr2jYV0s",
@@ -241,7 +241,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "POztqUpItMQ",
@@ -289,25 +289,21 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "FbBhys8R5h0",
+        "videoId": "KEZctJ2f-Oo",
         "title": "TV Patrol Playback North America | November 29, 2026",
-        "published": "2026-11-29T22:30:10.000Z",
+        "published": "2026-11-30T01:30:09.000Z",
         "duration": 2882,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "LeJhJyWCep0",
+        "title": "LIVE: TV Patrol Livestream | November 30, 2026 Full Episode",
+        "start": "2026-11-30T10:21:24Z"
+      },
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
-      "observedLocal": "06:30",
+      "checked": "2026-11-30T10:35:10.479Z",
+      "observedLocal": "09:30",
       "history": [
-        {
-          "v": "p_dNaPsPEhA",
-          "lag": 421
-        },
-        {
-          "v": "2qClsDeos68",
-          "lag": 900
-        },
         {
           "v": "HI4Qu23GmlA",
           "lag": 720
@@ -339,27 +335,31 @@
         {
           "v": "FbBhys8R5h0",
           "lag": null
+        },
+        {
+          "v": "LeJhJyWCep0",
+          "lag": -9
+        },
+        {
+          "v": "KEZctJ2f-Oo",
+          "lag": null
         }
       ],
       "delivery": "posted",
-      "readyAfter": 900
+      "readyAfter": 720
     },
     "cctv": {
       "latest": {
-        "videoId": "cKeMS1izEnU",
-        "title": "【新思想引领新征程】古韵融新潮 非遗焕发时代光彩 | CCTV「新闻联播」20261128",
-        "published": "2026-11-29T08:36:11.000Z",
+        "videoId": "z1LrQKv529Y",
+        "title": "【新思想引领新征程】厚植全民法治信仰 筑牢法治中国根基 | CCTV「新闻联播」20261129",
+        "published": "2026-11-30T02:37:45.000Z",
         "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
-        {
-          "v": "LK6u-o1fTY4",
-          "lag": 945
-        },
         {
           "v": "4GjQQ0BA3DQ",
           "lag": 927
@@ -395,6 +395,10 @@
         {
           "v": "cKeMS1izEnU",
           "lag": 1296
+        },
+        {
+          "v": "z1LrQKv529Y",
+          "lag": 938
         }
       ],
       "delivery": "posted",
@@ -410,7 +414,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "F3wy2HMNeUE",
@@ -465,9 +469,13 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
-      "observedLocal": "18:01",
+      "upcoming": {
+        "videoId": "rY4h5pR1vOo",
+        "title": "🔴[Live] ข่าวค่ำ | 30 พ.ย. 69",
+        "scheduledStart": "2026-11-30T11:00:00Z"
+      },
+      "checked": "2026-11-30T10:35:10.479Z",
+      "stale": true,
       "history": [
         {
           "v": "DtxP9xzfpEM",
@@ -523,8 +531,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
-      "observedLocal": "20:57",
+      "checked": "2026-11-30T10:35:10.479Z",
+      "stale": true,
       "history": [
         {
           "v": "o7w66ng8OBo",
@@ -567,6 +575,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -580,7 +589,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "19:56",
       "history": [
         {
@@ -637,7 +646,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "8Waazz9cfq0",
@@ -693,7 +702,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -750,7 +759,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
+      "stale": true,
       "history": [
         {
           "v": "hwH0_5j208c",
@@ -793,6 +803,7 @@
           "lag": 71
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 115
     },
@@ -806,8 +817,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
-      "observedLocal": "22:08",
+      "checked": "2026-11-30T10:35:10.479Z",
+      "stale": true,
       "history": [
         {
           "v": "_6dJMW21BIg",
@@ -850,14 +861,15 @@
           "lag": 68
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 70
     },
     "trt": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-11-30T00:46:35.092Z"
+        "checked": "2026-11-30T10:35:10.479Z"
       },
       "history": []
     },
@@ -871,7 +883,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "stale": true,
       "history": [
         {
@@ -929,7 +941,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -978,20 +990,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "S4QWQwjzH_w",
-        "title": "DNEVNIK - CELA EMISIJA - 28.11.2026.",
-        "published": "2026-11-28T20:33:38.000Z",
-        "duration": 2713,
+        "videoId": "DLqBaUfgFqo",
+        "title": "DNEVNIK - CELA EMISIJA - 29.11.2026.",
+        "published": "2026-11-30T10:02:00.000Z",
+        "duration": 3298,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
-        {
-          "v": "mZDDKaJAf5o",
-          "lag": 177
-        },
         {
           "v": "ueoo-bIZfGc",
           "lag": 199
@@ -1027,16 +1035,20 @@
         {
           "v": "S4QWQwjzH_w",
           "lag": 184
+        },
+        {
+          "v": "DLqBaUfgFqo",
+          "lag": 992
         }
       ],
       "delivery": "posted",
-      "readyAfter": 185
+      "readyAfter": 195
     },
     "kan": {
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-30T00:46:35.092Z"
+        "checked": "2026-11-30T10:35:10.479Z"
       },
       "history": []
     },
@@ -1050,7 +1062,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1107,7 +1119,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "IbcnYqpqdkk",
@@ -1163,7 +1175,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "8d1Itm8M_I0",
@@ -1218,8 +1230,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "upcoming": {
+        "videoId": "5Y4fj9Z9oyM",
+        "title": "Россия вывезла 38 тыс. детей из Украины. Сеть Mak.by идет в Россию. У Ирана закончились деньги",
+        "scheduledStart": "2026-11-30T11:00:00Z"
+      },
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "16:00",
       "history": [
         {
@@ -1276,7 +1292,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1327,7 +1343,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-30T00:46:35.092Z"
+        "checked": "2026-11-30T10:35:10.479Z"
       },
       "history": []
     },
@@ -1340,7 +1356,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1350,7 +1366,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-30T00:46:35.092Z"
+        "checked": "2026-11-30T10:35:10.479Z"
       },
       "history": []
     },
@@ -1364,7 +1380,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "fhL-K8MmIQM",
@@ -1415,12 +1431,16 @@
         "videoId": "MV7kUC2rRV8",
         "title": "Le journal de 20h de France Télévisions - 29 Nov 2026",
         "published": "2026-11-29T18:57:20.000Z",
-        "duration": 3995,
+        "duration": 3678,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "upcoming": {
+        "videoId": "FUhRzSAcZvc",
+        "title": "Le journal de 20h de France Télévisions - 30 novembre 2026",
+        "scheduledStart": "2026-11-30T18:57:00Z"
+      },
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1477,7 +1497,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "Ul150h0EBs0",
@@ -1527,7 +1547,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-11-30T00:46:35.092Z"
+        "checked": "2026-11-30T10:35:10.479Z"
       },
       "history": []
     },
@@ -1535,7 +1555,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-11-30T00:46:35.092Z"
+        "checked": "2026-11-30T10:35:10.479Z"
       },
       "history": []
     },
@@ -1549,7 +1569,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "19:00",
       "history": [
         {
@@ -1606,7 +1626,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "dkS7DF-CVJk",
@@ -1662,7 +1682,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1714,12 +1734,12 @@
         "videoId": "a-nOy-3I908",
         "title": "News At 10 | 29/11/2926",
         "published": "2026-11-29T21:00:27.000Z",
-        "duration": 3651,
+        "duration": 3208,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1768,21 +1788,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "FxFW4QatSd0",
-        "title": "Global National: Nov. 28, 2026 | Can Alberta’s Smith unite UCP members after fractious referendum?",
-        "published": "2026-11-29T03:00:21.000Z",
-        "duration": 1349,
+        "videoId": "mWE8XLiOV4U",
+        "title": "Global National: Nov. 29, 2026 | Netanyahu offers to step down, but is he relinquishing power?",
+        "published": "2026-11-30T03:00:13.000Z",
+        "duration": 1336,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "zDJKLFcAV7s",
-          "lag": 270
-        },
         {
           "v": "g5G4kZkAx5Y",
           "lag": 270
@@ -1818,6 +1834,10 @@
         {
           "v": "FxFW4QatSd0",
           "lag": 270
+        },
+        {
+          "v": "mWE8XLiOV4U",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1833,7 +1853,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "stale": true,
       "history": [
         {
@@ -1891,7 +1911,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "2jGv-4tg9x8",
@@ -1947,7 +1967,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
         {
           "v": "tv6kdVPMDMY",
@@ -1995,21 +2015,16 @@
     },
     "abc": {
       "latest": {
-        "videoId": "PFzL2QIP_Jc",
-        "title": "ABC World News Tonight with David Muir Full Broadcast - Nov. 26, 2026",
-        "published": "2026-11-27T03:00:08.000Z",
-        "duration": 1201,
+        "videoId": "c2y90y_Mzco",
+        "title": "ABC World News Tonight with David Muir Full Broadcast - Nov. 29, 2026",
+        "published": "2026-11-30T03:00:32.000Z",
+        "duration": 1251,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
-      "stale": true,
+      "checked": "2026-11-30T10:35:10.479Z",
       "history": [
-        {
-          "v": "4SdRz9IruQc",
-          "lag": 211
-        },
         {
           "v": "qbeSWXSMMVY",
           "lag": 185
@@ -2045,9 +2060,12 @@
         {
           "v": "PFzL2QIP_Jc",
           "lag": 210
+        },
+        {
+          "v": "c2y90y_Mzco",
+          "lag": 211
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 215
     },
@@ -2061,8 +2079,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
-      "observedLocal": "22:59",
+      "checked": "2026-11-30T10:35:10.479Z",
+      "stale": true,
       "history": [
         {
           "v": "QSwMXAJXLW4",
@@ -2105,6 +2123,7 @@
           "lag": 269
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2118,7 +2137,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-11-30T00:46:35.092Z",
+      "checked": "2026-11-30T10:35:10.479Z",
       "stale": true,
       "history": [
         {
