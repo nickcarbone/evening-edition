@@ -1,25 +1,21 @@
 {
-  "generated": "2026-12-02T14:08:11.270Z",
-  "lastFull": "2026-12-02T14:08:11.270Z",
+  "generated": "2026-12-03T16:51:27.056Z",
+  "lastFull": "2026-12-03T16:51:27.056Z",
   "country": "US",
   "bulletins": {
     "cultura": {
       "latest": {
-        "videoId": "Vr92gHiNrf4",
-        "title": "JORNAL DA CULTURA | Novo ministro da Fazenda reforça compromisso com política fiscal | 01/12/2026",
-        "published": "2026-12-01T23:55:10.000Z",
-        "duration": 3166,
+        "videoId": "hC7AsTpR_hE",
+        "title": "JORNAL DA CULTURA | PIB recua 0,4% no 3º trimestre e acende sinal amarelo no governo | 02/12/2026",
+        "published": "2026-12-02T23:55:11.000Z",
+        "duration": 3153,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "observedLocal": "20:55",
       "history": [
-        {
-          "v": "bZuHDMRP6ac",
-          "lag": -5
-        },
         {
           "v": "nRHZjAfzruk",
           "lag": 1435
@@ -55,6 +51,10 @@
         {
           "v": "Vr92gHiNrf4",
           "lag": -5
+        },
+        {
+          "v": "hC7AsTpR_hE",
+          "lag": -5
         }
       ],
       "delivery": "live",
@@ -62,20 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "A2CHJafRnS4",
-        "title": "Noticias Caracol | Emisión central (1 de diciembre de 2026)",
-        "published": "2026-12-02T02:02:05.000Z",
-        "duration": 2747,
+        "videoId": "-Jcu6WryWFM",
+        "title": "Noticias Caracol | Emisión central (2 de diciembre de 2026)",
+        "published": "2026-12-03T02:08:44.000Z",
+        "duration": 2620,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "no-mlxlzMIM",
-          "lag": 135
-        },
         {
           "v": "AYVAYLuqh60",
           "lag": 163
@@ -111,6 +107,10 @@
         {
           "v": "A2CHJafRnS4",
           "lag": 122
+        },
+        {
+          "v": "-Jcu6WryWFM",
+          "lag": 129
         }
       ],
       "delivery": "posted",
@@ -118,21 +118,17 @@
     },
     "nmas": {
       "latest": {
-        "videoId": "01K7Ib42hRo",
-        "title": "EN VIVO: Ataques con coches bomba en Zacatecas | En Punto con Enrique Acevedo - 1 de Diciembre 2026",
-        "published": "2026-12-02T04:28:20.000Z",
-        "duration": 2266,
+        "videoId": "BERp9HbdCaw",
+        "title": "EN VIVO: Caos por severas inundaciones en Tijuana | En Punto - 2 de Diciembre 2026",
+        "published": "2026-12-03T04:28:26.000Z",
+        "duration": 2237,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "observedLocal": "22:28",
       "history": [
-        {
-          "v": "WHMO0O8ufdA",
-          "lag": -2
-        },
         {
           "v": "4os_BxbO424",
           "lag": -2
@@ -168,6 +164,10 @@
         {
           "v": "01K7Ib42hRo",
           "lag": -2
+        },
+        {
+          "v": "BERp9HbdCaw",
+          "lag": -2
         }
       ],
       "delivery": "live",
@@ -175,20 +175,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "lFRNbIPsddk",
-        "title": "Kasus Makar, Listyo: Saya Bukan Pengkhianat | KOMPAS PETANG",
-        "published": "2026-12-02T12:00:13.000Z",
-        "duration": 4793,
+        "videoId": "Yh-wq-4uqX0",
+        "title": "Teka-teki Tersangka Baru Usai Temukan Bukti Senjata Kasus Makar | KOMPAS PETANG",
+        "published": "2026-12-03T12:00:33.000Z",
+        "duration": 4307,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "5T2d66yBgro",
-          "lag": 116
-        },
         {
           "v": "wfqXEqlF3eU",
           "lag": 177
@@ -224,6 +220,10 @@
         {
           "v": "lFRNbIPsddk",
           "lag": 120
+        },
+        {
+          "v": "Yh-wq-4uqX0",
+          "lag": 121
         }
       ],
       "delivery": "posted",
@@ -231,20 +231,16 @@
     },
     "tvb": {
       "latest": {
-        "videoId": "7gq1xFgfqj8",
-        "title": "無綫TVB六點半新聞報道｜據報騰訊、阿里等內地科企巨頭擬將明年部分採購預算轉投國產晶片｜據報中國於地球軌道測試太空武器　外交部：反對太空軍備競賽及武器化｜澳洲博物館二戰戰機飛行員日誌被盜｜TVB",
-        "published": "2026-12-02T10:50:59.000Z",
-        "duration": 2117,
+        "videoId": "Fk4OHA13mYI",
+        "title": "無綫TVB六點半新聞報道｜中國留學生涉將日本女生推落路軌致死觸發反華情緒｜福特回收80萬架休閒車當局指兩宗死亡個案或涉排氣管安全缺陷｜澳洲有基層公立學校統一基準試表現優異成焦點部分學科成績擊敗私立名校",
+        "published": "2026-12-03T10:57:42.000Z",
+        "duration": 2055,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "C_YjqxRfHkI",
-          "lag": 36
-        },
         {
           "v": "RiiHKh9XqpU",
           "lag": 21
@@ -280,28 +276,28 @@
         {
           "v": "7gq1xFgfqj8",
           "lag": 21
+        },
+        {
+          "v": "Fk4OHA13mYI",
+          "lag": 28
         }
       ],
       "delivery": "posted",
-      "readyAfter": 35
+      "readyAfter": 30
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "5zkY3EeyLjU",
-        "title": "TV Patrol Playback | December 2, 2026",
-        "published": "2026-12-02T12:30:09.000Z",
-        "duration": 4483,
+        "videoId": "mjZaDQkD5x0",
+        "title": "TV Patrol Playback | December 3, 2026",
+        "published": "2026-12-03T13:00:07.000Z",
+        "duration": 4469,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "20:30",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "21:00",
       "history": [
-        {
-          "v": "8qFrnagfxM0",
-          "lag": null
-        },
         {
           "v": "kkkk_nJmzJ8",
           "lag": null
@@ -337,27 +333,27 @@
         {
           "v": "5zkY3EeyLjU",
           "lag": 120
+        },
+        {
+          "v": "mjZaDQkD5x0",
+          "lag": 150
         }
       ],
       "delivery": "posted",
-      "readyAfter": 140
+      "readyAfter": 150
     },
     "cctv": {
       "latest": {
-        "videoId": "w9kQyZiUxE8",
-        "title": "习近平举行仪式欢迎朝鲜劳动党总书记、国务委员长金正恩访华 | CCTV「新闻联播」20261201",
-        "published": "2026-12-02T02:37:42.000Z",
-        "duration": 2099,
+        "videoId": "6novRCEEX9Q",
+        "title": "习近平和彭丽媛同金正恩夫妇茶叙 | CCTV「新闻联播」20261202",
+        "published": "2026-12-03T04:11:19.000Z",
+        "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "SETqOmbq8SM",
-          "lag": 1186
-        },
         {
           "v": "GrzCa6JiYzs",
           "lag": 976
@@ -393,6 +389,10 @@
         {
           "v": "w9kQyZiUxE8",
           "lag": 938
+        },
+        {
+          "v": "6novRCEEX9Q",
+          "lag": 1031
         }
       ],
       "delivery": "posted",
@@ -400,20 +400,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "yECXun5mG2Q",
-        "title": "20261202 公視晚間新聞 完整版｜美議員指黃仁勳改變說詞 坦承知悉有晶片轉運中國",
-        "published": "2026-12-02T12:33:13.000Z",
-        "duration": 3032,
+        "videoId": "TTeyU_ABer4",
+        "title": "20261203 公視晚間新聞 完整版（無網路版權內容除外）｜雲林3袋消失用餘票尋獲2袋 選舉人名冊仍遺失",
+        "published": "2026-12-03T12:35:42.000Z",
+        "duration": 3272,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "8bqEl_DFatY",
-          "lag": 56
-        },
         {
           "v": "i4Xmt1tEWlo",
           "lag": 76
@@ -449,6 +445,10 @@
         {
           "v": "yECXun5mG2Q",
           "lag": 93
+        },
+        {
+          "v": "TTeyU_ABer4",
+          "lag": 96
         }
       ],
       "delivery": "posted",
@@ -456,21 +456,17 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "Ic-jMF_uCh8",
-        "title": "ข่าวค่ำ | 2 ธ.ค. 69",
-        "published": "2026-12-02T11:01:22.000Z",
-        "duration": 9241,
+        "videoId": "7AZqP9hJEZ8",
+        "title": "ข่าวค่ำ | 3 ธ.ค. 69",
+        "published": "2026-12-03T11:02:07.000Z",
+        "duration": 9123,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "18:01",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "18:02",
       "history": [
-        {
-          "v": "27aj8HNp_So",
-          "lag": 0
-        },
         {
           "v": "W9LPf87_Xz0",
           "lag": 0
@@ -506,6 +502,10 @@
         {
           "v": "Ic-jMF_uCh8",
           "lag": 1
+        },
+        {
+          "v": "7AZqP9hJEZ8",
+          "lag": 2
         }
       ],
       "delivery": "live",
@@ -521,8 +521,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "20:56",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "stale": true,
       "history": [
         {
           "v": "j2UI5BfKSBs",
@@ -570,21 +570,17 @@
     },
     "tv3my": {
       "latest": {
-        "videoId": "08cOocd5ZcE",
-        "title": "Penarafan Kredit Malaysia Naik Kepada Positif, Selepas 18 Tahun | Buletin Utama, 2 Disember 2026",
-        "published": "2026-12-02T11:55:57.000Z",
-        "duration": 3602,
+        "videoId": "cGapEwrOZgw",
+        "title": "Calon Perlu Fokus Baki Kertas SPM 2026 - Fadhlina | Buletin Utama, 3 Disember 2026",
+        "published": "2026-12-03T11:58:00.000Z",
+        "duration": 3566,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "19:55",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "19:58",
       "history": [
-        {
-          "v": "1x9SnsVJRCw",
-          "lag": -3
-        },
         {
           "v": "uVVQWh1rYyA",
           "lag": -3
@@ -620,6 +616,10 @@
         {
           "v": "08cOocd5ZcE",
           "lag": -4
+        },
+        {
+          "v": "cGapEwrOZgw",
+          "lag": -2
         }
       ],
       "delivery": "live",
@@ -627,21 +627,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "G_Oty8wUcSo",
-        "title": "TOLOnews - 6pm News - 02 Dec 2026| ورای امنیت هفته آینده نشست سه‌ماهه درباره افغانستان برگزار می‌کند",
-        "published": "2026-12-02T13:30:49.000Z",
-        "duration": 1815,
+        "videoId": "Xz415K0Mt-o",
+        "title": "TOLOnews - 6pm News - 03 Dec 2026| احتمال پذیرفته‌شدن دیپلومات‌های ا.ا از سوی فرانسه",
+        "published": "2026-12-03T14:39:01.000Z",
+        "duration": 1056,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "18:00",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "l6AsoyYBFgc",
-          "lag": 54
-        },
         {
           "v": "srlqi1A7OYw",
           "lag": 51
@@ -677,32 +672,28 @@
         {
           "v": "G_Oty8wUcSo",
           "lag": 1
+        },
+        {
+          "v": "Xz415K0Mt-o",
+          "lag": 69
         }
       ],
       "delivery": "posted",
-      "readyAfter": 60
+      "readyAfter": 70
     },
     "btv": {
       "latest": {
-        "videoId": "kmj9-cyl5wo",
+        "videoId": "0SA8nNhXamU",
         "title": "রাত ৮টার সংবাদ",
-        "published": "2026-12-01T14:52:21.000Z",
-        "duration": 2036,
+        "published": "2026-12-03T13:59:41.000Z",
+        "duration": 2169,
         "embeddable": true
       },
-      "live": {
-        "videoId": "WsJM8M2qO4w",
-        "title": "রাত ৮টার সংবাদ",
-        "start": "2026-12-02T13:59:38Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "20:52",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "19:59",
       "history": [
-        {
-          "v": "c6U8ILPWwec",
-          "lag": 0
-        },
         {
           "v": "NGl3M1tE-PU",
           "lag": 0
@@ -738,6 +729,10 @@
         {
           "v": "WsJM8M2qO4w",
           "lag": 0
+        },
+        {
+          "v": "0SA8nNhXamU",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -745,21 +740,16 @@
     },
     "kz24": {
       "latest": {
-        "videoId": "fMvSHp8IxRQ",
-        "title": "01 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2026-12-01T15:11:47.000Z",
-        "duration": 2821,
+        "videoId": "9uKpS5jSt7E",
+        "title": "03 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2026-12-03T15:46:50.000Z",
+        "duration": 3131,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "stale": true,
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "73u71AFJgGA",
-          "lag": 88
-        },
         {
           "v": "nyU10odgsk8",
           "lag": 81
@@ -795,9 +785,12 @@
         {
           "v": "fMvSHp8IxRQ",
           "lag": 72
+        },
+        {
+          "v": "9uKpS5jSt7E",
+          "lag": 107
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 110
     },
@@ -811,7 +804,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "stale": true,
       "history": [
         {
@@ -863,7 +856,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-02T14:08:11.270Z"
+        "checked": "2026-12-03T16:51:27.056Z"
       },
       "history": []
     },
@@ -877,7 +870,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "stale": true,
       "history": [
         {
@@ -927,21 +920,17 @@
     },
     "tvr": {
       "latest": {
-        "videoId": "P1_DjfK7k5o",
-        "title": "🇷🇴 TeleJURNAL 19 | Președintele Nicușor Dan a deschis recepția de Ziua Națională (@TVR1)",
-        "published": "2026-12-01T17:01:31.000Z",
-        "duration": 2144,
+        "videoId": "S4DNjJnFLao",
+        "title": "TeleJURNAL 19 |  Ger puternic în România - ediția din 2 decembrie 2026 (@TVR1)",
+        "published": "2026-12-02T16:59:14.000Z",
+        "duration": 2251,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "19:01",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "18:59",
       "history": [
-        {
-          "v": "NTzcZIZhAWE",
-          "lag": -1
-        },
         {
           "v": "04Izimd50As",
           "lag": 0
@@ -977,6 +966,10 @@
         {
           "v": "P1_DjfK7k5o",
           "lag": 2
+        },
+        {
+          "v": "S4DNjJnFLao",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -984,20 +977,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "G3vaPBe9vfY",
-        "title": "DNEVNIK - CELA EMISIJA - 01.12.2026.",
-        "published": "2026-12-01T20:12:32.000Z",
-        "duration": 2935,
+        "videoId": "n4hYsDXMITo",
+        "title": "DNEVNIK - CELA EMISIJA - 02.12.2026.",
+        "published": "2026-12-02T20:26:48.000Z",
+        "duration": 3095,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "LU0OdqU2PXI",
-          "lag": 195
-        },
         {
           "v": "dBJAYugVjW4",
           "lag": 182
@@ -1033,6 +1022,10 @@
         {
           "v": "G3vaPBe9vfY",
           "lag": 163
+        },
+        {
+          "v": "n4hYsDXMITo",
+          "lag": 177
         }
       ],
       "delivery": "posted",
@@ -1042,27 +1035,23 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-02T14:08:11.270Z"
+        "checked": "2026-12-03T16:51:27.056Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "hqPtJbXXHCs",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ኅዳር 22/2019 ዓ.ም  |  ETV | EBC | EBCDOTSTREAM",
-        "published": "2026-12-01T16:59:38.000Z",
-        "duration": 3177,
+        "videoId": "_H7fqth_jbI",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ኅዳር 23/2019 ዓ.ም   ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-12-02T17:02:31.000Z",
+        "duration": 3100,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "19:59",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "20:02",
       "history": [
-        {
-          "v": "exLaCYg9OwI",
-          "lag": 5
-        },
         {
           "v": "uwz7u9xyByU",
           "lag": 0
@@ -1098,6 +1087,10 @@
         {
           "v": "hqPtJbXXHCs",
           "lag": 0
+        },
+        {
+          "v": "_H7fqth_jbI",
+          "lag": 3
         }
       ],
       "delivery": "live",
@@ -1105,20 +1098,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "7RJtqc6IzPc",
-        "title": "Iindaba zesiXhosa @19H00 | 01 December 2026",
-        "published": "2026-12-01T17:42:55.000Z",
-        "duration": 1477,
+        "videoId": "ZVidExDTqcs",
+        "title": "Izindaba zesiZulu @19H00 l 02 DECEMBER 2026",
+        "published": "2026-12-02T17:53:16.000Z",
+        "duration": 1340,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "0yqFh2CVkZw",
-          "lag": 70
-        },
         {
           "v": "QySKklnjsYI",
           "lag": 51
@@ -1154,6 +1143,10 @@
         {
           "v": "7RJtqc6IzPc",
           "lag": 43
+        },
+        {
+          "v": "ZVidExDTqcs",
+          "lag": 53
         }
       ],
       "delivery": "posted",
@@ -1161,20 +1154,16 @@
     },
     "hrt": {
       "latest": {
-        "videoId": "9w4JR4udpUg",
-        "title": "Dnevnik, 1. 12. 2026.",
-        "published": "2026-12-01T19:54:13.000Z",
-        "duration": 3234,
+        "videoId": "46sHnaPh0zo",
+        "title": "Dnevnik, 2. 12. 2026.",
+        "published": "2026-12-02T20:26:58.000Z",
+        "duration": 3190,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "qsp_uRObMiw",
-          "lag": 91
-        },
         {
           "v": "ViDEK0XbimY",
           "lag": 128
@@ -1210,28 +1199,28 @@
         {
           "v": "9w4JR4udpUg",
           "lag": 114
+        },
+        {
+          "v": "46sHnaPh0zo",
+          "lag": 147
         }
       ],
       "delivery": "posted",
-      "readyAfter": 120
+      "readyAfter": 130
     },
     "dozhd": {
       "latest": {
-        "videoId": "OF1vk8u7hNU",
-        "title": "За данные о прилетах будут сажать. Липсиц — о рекордном бюджете на войну. Регионы вновь без бензина",
-        "published": "2026-12-01T15:00:26.000Z",
-        "duration": 3381,
+        "videoId": "2f7k6_eaRO8",
+        "title": "Кремль: Европа нападет на Калининград. Россиянам перестанут давать визы? 165 раненых в Киеве",
+        "published": "2026-12-03T14:59:39.000Z",
+        "duration": 3262,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "16:00",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "15:59",
       "history": [
-        {
-          "v": "L7791PnqDbU",
-          "lag": 1260
-        },
         {
           "v": "LlOrdms1RzM",
           "lag": 1020
@@ -1267,6 +1256,10 @@
         {
           "v": "OF1vk8u7hNU",
           "lag": 1260
+        },
+        {
+          "v": "2f7k6_eaRO8",
+          "lag": 1260
         }
       ],
       "delivery": "posted",
@@ -1274,21 +1267,17 @@
     },
     "tvp": {
       "latest": {
-        "videoId": "Q2GxZSdZI98",
-        "title": "Zamordowany ksiądz w Kamerunie | 19.30 | 30.11.2026",
-        "published": "2026-11-30T18:17:20.000Z",
-        "duration": 1700,
+        "videoId": "ANPOrb_WSdk",
+        "title": "Nowe kulisy Pegasusa | 19.30 | 2.12.2026",
+        "published": "2026-12-02T18:17:24.000Z",
+        "duration": 1667,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "observedLocal": "19:17",
       "history": [
-        {
-          "v": "t_kjYqYfoZ4",
-          "lag": -9
-        },
         {
           "v": "jtx1nkU58aw",
           "lag": -10
@@ -1324,6 +1313,10 @@
         {
           "v": "Q2GxZSdZI98",
           "lag": -13
+        },
+        {
+          "v": "ANPOrb_WSdk",
+          "lag": -13
         }
       ],
       "delivery": "live",
@@ -1333,7 +1326,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-02T14:08:11.270Z"
+        "checked": "2026-12-03T16:51:27.056Z"
       },
       "history": []
     },
@@ -1346,7 +1339,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1356,26 +1349,22 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-02T14:08:11.270Z"
+        "checked": "2026-12-03T16:51:27.056Z"
       },
       "history": []
     },
     "tagesschau": {
       "latest": {
-        "videoId": "DnzYP6JHXWg",
-        "title": "tagesschau 20:00 Uhr, 01.12.2026",
-        "published": "2026-12-01T19:29:31.000Z",
-        "duration": 967,
+        "videoId": "59s43bXkeNQ",
+        "title": "tagesschau 20:00 Uhr, 02.12.2026",
+        "published": "2026-12-02T19:47:08.000Z",
+        "duration": 957,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "oFyHoBdpYj8",
-          "lag": 64
-        },
         {
           "v": "vWf_o5t8Vgw",
           "lag": 46
@@ -1411,6 +1400,10 @@
         {
           "v": "DnzYP6JHXWg",
           "lag": 30
+        },
+        {
+          "v": "59s43bXkeNQ",
+          "lag": 47
         }
       ],
       "delivery": "posted",
@@ -1426,7 +1419,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "stale": true,
       "history": [
         {
@@ -1476,20 +1469,16 @@
     },
     "la7": {
       "latest": {
-        "videoId": "qvjjcPEHP-c",
-        "title": "Edizione delle ore 20.00 del 01/12/2026",
-        "published": "2026-12-01T19:57:27.000Z",
-        "duration": 1848,
+        "videoId": "p6xO7GduIYo",
+        "title": "Edizione delle ore 20.00 del 02/12/2026",
+        "published": "2026-12-02T20:02:36.000Z",
+        "duration": 1824,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "EqRUgcBuDhc",
-          "lag": 70
-        },
         {
           "v": "jh6YIpVavjs",
           "lag": 66
@@ -1525,6 +1514,10 @@
         {
           "v": "qvjjcPEHP-c",
           "lag": 57
+        },
+        {
+          "v": "p6xO7GduIYo",
+          "lag": 63
         }
       ],
       "delivery": "posted",
@@ -1534,7 +1527,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-02T14:08:11.270Z"
+        "checked": "2026-12-03T16:51:27.056Z"
       },
       "history": []
     },
@@ -1542,27 +1535,23 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-02T14:08:11.270Z"
+        "checked": "2026-12-03T16:51:27.056Z"
       },
       "history": []
     },
     "tv3gh": {
       "latest": {
-        "videoId": "k3suEu_SGDE",
-        "title": "LIVE: News360; BOG Urges Careful Handling Of Heritage Banknote || 01-12-2026",
-        "published": "2026-12-01T19:02:02.000Z",
-        "duration": 3521,
+        "videoId": "3Af9gHRA9QM",
+        "title": "LIVE: News360; Crackdown On Teacher Misconduct || 02-12-2026",
+        "published": "2026-12-02T19:00:46.000Z",
+        "duration": 3625,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "19:02",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "19:00",
       "history": [
-        {
-          "v": "3t-YRbRZ8xY",
-          "lag": 0
-        },
         {
           "v": "TRc9nAkL4iA",
           "lag": 2
@@ -1598,6 +1587,10 @@
         {
           "v": "k3suEu_SGDE",
           "lag": 2
+        },
+        {
+          "v": "3Af9gHRA9QM",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -1605,20 +1598,16 @@
     },
     "rti": {
       "latest": {
-        "videoId": "gN712zSqsY8",
-        "title": "Le 20 Heures de RTI 1 du 01 décembre 2026 par Marie Laure N'goran",
-        "published": "2026-12-01T21:15:19.000Z",
-        "duration": 1847,
+        "videoId": "m_Kc2mK9zfU",
+        "title": "Le 20 Heures de RTI 1 du 02 décembre 2026 par Marie  Laure N'Goran",
+        "published": "2026-12-02T21:26:54.000Z",
+        "duration": 1853,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "thLqBFGs6ug",
-          "lag": 155
-        },
         {
           "v": "Ofu8wn9o4JY",
           "lag": 108
@@ -1654,28 +1643,28 @@
         {
           "v": "gN712zSqsY8",
           "lag": 75
+        },
+        {
+          "v": "m_Kc2mK9zfU",
+          "lag": 87
         }
       ],
       "delivery": "posted",
-      "readyAfter": 120
+      "readyAfter": 110
     },
     "rtssn": {
       "latest": {
-        "videoId": "a8Trl5dLzUY",
-        "title": "LE JOURNAL TELEVISE DE 20H - MARDI 01 DÉCEMBRE 2026",
-        "published": "2026-12-01T19:59:38.000Z",
-        "duration": 3506,
+        "videoId": "By4KePKek7U",
+        "title": "LE JOURNAL TELEVISE DE 20H - MERCREDI 02 DÉCEMBRE 2026",
+        "published": "2026-12-02T19:59:20.000Z",
+        "duration": 4330,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "observedLocal": "19:59",
       "history": [
-        {
-          "v": "CBimxmsanNo",
-          "lag": 0
-        },
         {
           "v": "x8rqnS6OHos",
           "lag": 0
@@ -1711,6 +1700,10 @@
         {
           "v": "a8Trl5dLzUY",
           "lag": 0
+        },
+        {
+          "v": "By4KePKek7U",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -1718,21 +1711,17 @@
     },
     "channels": {
       "latest": {
-        "videoId": "Y5ZBiYmho6U",
-        "title": "News At 10",
-        "published": "2026-11-30T20:58:59.000Z",
-        "duration": 3726,
+        "videoId": "oN5WCFYI5bU",
+        "title": "News At 10 | 3/12/2026",
+        "published": "2026-12-02T20:55:45.000Z",
+        "duration": 3612,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "stale": true,
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "21:55",
       "history": [
-        {
-          "v": "LWxRvM7CuRo",
-          "lag": -1
-        },
         {
           "v": "bhoHpwhahtE",
           "lag": 0
@@ -1768,29 +1757,28 @@
         {
           "v": "Y5ZBiYmho6U",
           "lag": -1
+        },
+        {
+          "v": "oN5WCFYI5bU",
+          "lag": -4
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "global": {
       "latest": {
-        "videoId": "FoCEnxvKDRg",
-        "title": "Global National: Dec. 1, 2026 | Cyberattack hits Canadian government websites",
-        "published": "2026-12-02T03:00:06.000Z",
-        "duration": 1503,
+        "videoId": "GFMiS2mzY40",
+        "title": "Global National: Dec. 2, 2026 | 10 arrested in connection with Toronto area crime-for-hire network",
+        "published": "2026-12-03T03:00:08.000Z",
+        "duration": 1334,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "BkqO85ANUVg",
-          "lag": 270
-        },
         {
           "v": "Y64TVJdG8i8",
           "lag": 270
@@ -1826,6 +1814,10 @@
         {
           "v": "FoCEnxvKDRg",
           "lag": 270
+        },
+        {
+          "v": "GFMiS2mzY40",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1833,21 +1825,17 @@
     },
     "rcan": {
       "latest": {
-        "videoId": "mP2oZ3fJsCY",
-        "title": "LSQ - Le téléjournal 18 h du jeudi 26 novembre 2026",
-        "published": "2026-11-26T22:34:02.000Z",
-        "duration": 2561,
+        "videoId": "InQui2hwJeM",
+        "title": "LSQ - Le téléjournal 18 h du mercredi 2 décembre 2026",
+        "published": "2026-12-02T22:50:19.000Z",
+        "duration": 2401,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "stale": true,
+      "checked": "2026-12-03T16:51:27.056Z",
+      "observedLocal": "17:50",
       "history": [
-        {
-          "v": "SFXejAOdunU",
-          "lag": -22
-        },
         {
           "v": "VqFTuFaLl3w",
           "lag": -21
@@ -1883,28 +1871,27 @@
         {
           "v": "mP2oZ3fJsCY",
           "lag": -26
+        },
+        {
+          "v": "InQui2hwJeM",
+          "lag": -10
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "pbs": {
       "latest": {
-        "videoId": "jLrc_U1Il6c",
-        "title": "PBS News Hour full episode, Dec. 1, 2026",
-        "published": "2026-12-02T00:11:05.000Z",
+        "videoId": "fuU6e8jWpzQ",
+        "title": "PBS News Hour full episode, Dec. 2, 2026",
+        "published": "2026-12-03T00:15:49.000Z",
         "duration": 3407,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "56GuOAuCpMU",
-          "lag": 79
-        },
         {
           "v": "bcxbRdcUeFo",
           "lag": 79
@@ -1940,6 +1927,10 @@
         {
           "v": "jLrc_U1Il6c",
           "lag": 71
+        },
+        {
+          "v": "fuU6e8jWpzQ",
+          "lag": 76
         }
       ],
       "delivery": "posted",
@@ -1947,20 +1938,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "710HUNuI-Ik",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 1",
-        "published": "2026-12-02T04:35:45.000Z",
-        "duration": 1150,
+        "videoId": "kT_KjhahB28",
+        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 2",
+        "published": "2026-12-03T04:07:57.000Z",
+        "duration": 1286,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "history": [
-        {
-          "v": "Kghu8a7-Mak",
-          "lag": 68
-        },
         {
           "v": "KvzQzXk93nE",
           "lag": 203
@@ -1996,10 +1983,14 @@
         {
           "v": "710HUNuI-Ik",
           "lag": 306
+        },
+        {
+          "v": "kT_KjhahB28",
+          "lag": 278
         }
       ],
       "delivery": "posted",
-      "readyAfter": 215
+      "readyAfter": 270
     },
     "abc": {
       "latest": {
@@ -2011,7 +2002,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "stale": true,
       "history": [
         {
           "v": "Kqgy7QJ01-w",
@@ -2054,30 +2046,27 @@
           "lag": 240
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 215
     },
     "telemundo": {
       "latest": {
-        "videoId": "8ifCBhmMSD8",
-        "title": "Las noticias de la noche, martes 1 de diciembre de 2026 | Noticias Telemundo",
-        "published": "2026-12-02T03:59:13.000Z",
-        "duration": 1558,
+        "videoId": "Ae00x6QDPLI",
+        "title": "Las noticias de la noche, miércoles 2 de diciembre de 2026 | Noticias Telemundo",
+        "published": "2026-12-03T03:59:20.000Z",
+        "duration": 1554,
         "embeddable": true
       },
       "live": null,
       "upcoming": {
-        "videoId": "Ae00x6QDPLI",
-        "title": "EN VIVO: Las noticias de la noche, miércoles 2 de diciembre de 2026 | Noticias Telemundo",
-        "scheduledStart": "2026-12-03T04:00:00Z"
+        "videoId": "0GhwGKaXstU",
+        "title": "EN VIVO: Las noticias de la noche, jueves 3 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-04T04:00:00Z"
       },
-      "checked": "2026-12-02T14:08:11.270Z",
+      "checked": "2026-12-03T16:51:27.056Z",
       "observedLocal": "22:59",
       "history": [
-        {
-          "v": "pmPdvliF_T4",
-          "lag": 269
-        },
         {
           "v": "3Ima6hYY-jw",
           "lag": 269
@@ -2113,6 +2102,10 @@
         {
           "v": "8ifCBhmMSD8",
           "lag": 269
+        },
+        {
+          "v": "Ae00x6QDPLI",
+          "lag": 269
         }
       ],
       "delivery": "posted",
@@ -2128,8 +2121,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-02T14:08:11.270Z",
-      "observedLocal": "19:58",
+      "checked": "2026-12-03T16:51:27.056Z",
+      "stale": true,
       "history": [
         {
           "v": "JL4jewXi_T4",
@@ -2172,6 +2165,7 @@
           "lag": -1
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
