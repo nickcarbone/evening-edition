@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T01:21:06.533Z",
-  "lastFull": "2026-12-05T01:21:06.533Z",
+  "generated": "2026-12-05T09:46:24.775Z",
+  "lastFull": "2026-12-05T09:46:24.775Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -62,21 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "-t7awkmYAF0",
-        "title": "Noticias Caracol | Emisión central (3 de diciembre de 2026)",
-        "published": "2026-12-04T02:11:14.000Z",
-        "duration": 1925,
+        "videoId": "3_GjNNghbDs",
+        "title": "Noticias Caracol | Emisión central (4 de diciembre de 2026)",
+        "published": "2026-12-05T02:11:08.000Z",
+        "duration": 2819,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
-      "stale": true,
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
-        {
-          "v": "Rhyq8uvD3eo",
-          "lag": 165
-        },
         {
           "v": "jsWl3tKHsdU",
           "lag": 216
@@ -112,29 +107,28 @@
         {
           "v": "-t7awkmYAF0",
           "lag": 131
+        },
+        {
+          "v": "3_GjNNghbDs",
+          "lag": 131
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 220
     },
     "nmas": {
       "latest": {
-        "videoId": "r_qRIDcx1tA",
-        "title": "EN VIVO: Detienen a 4 alcaldes y 8 funcionarios en Edomex | En Punto - 3 de Diciembre 2026",
-        "published": "2026-12-04T04:28:20.000Z",
-        "duration": 2251,
+        "videoId": "JuM1qSG4nuw",
+        "title": "EN VIVO: Levantan contingencia ambiental en el Valle de México | En Punto - 4 de Diciembre 2026",
+        "published": "2026-12-05T04:29:07.000Z",
+        "duration": 2220,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
-      "stale": true,
+      "checked": "2026-12-05T09:46:24.775Z",
+      "observedLocal": "22:29",
       "history": [
-        {
-          "v": "6H-GdUhF4Cg",
-          "lag": -2
-        },
         {
           "v": "l3yn2aUm3Y0",
           "lag": -2
@@ -170,9 +164,12 @@
         {
           "v": "r_qRIDcx1tA",
           "lag": -2
+        },
+        {
+          "v": "JuM1qSG4nuw",
+          "lag": -1
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -186,7 +183,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
+      "stale": true,
       "history": [
         {
           "v": "mKIUIgYs6tg",
@@ -229,6 +227,7 @@
           "lag": 106
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 150
     },
@@ -242,7 +241,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "X2mEym9xYto",
@@ -290,25 +289,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "cmHADNkONuo",
+        "videoId": "PVBzjQhnZ4E",
         "title": "TV Patrol Playback North America | December 4, 2026",
-        "published": "2026-12-04T22:30:10.000Z",
+        "published": "2026-12-05T01:30:08.000Z",
         "duration": 4178,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "PVBzjQhnZ4E",
-        "title": "TV Patrol Playback North America | December 4, 2026",
-        "scheduledStart": "2026-12-05T01:30:00Z"
-      },
-      "checked": "2026-12-05T01:21:06.533Z",
-      "observedLocal": "06:30",
+      "upcoming": null,
+      "checked": "2026-12-05T09:46:24.775Z",
+      "observedLocal": "09:30",
       "history": [
-        {
-          "v": "FbBhys8R5h0",
-          "lag": null
-        },
         {
           "v": "LeJhJyWCep0",
           "lag": -9
@@ -344,6 +335,10 @@
         {
           "v": "cmHADNkONuo",
           "lag": 720
+        },
+        {
+          "v": "PVBzjQhnZ4E",
+          "lag": 900
         }
       ],
       "delivery": "posted",
@@ -359,7 +354,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "JTgNf-YlX84",
@@ -407,21 +402,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "TTeyU_ABer4",
-        "title": "20261203 公視晚間新聞 完整版（無網路版權內容除外）｜雲林3袋消失用餘票尋獲2袋 選舉人名冊仍遺失",
-        "published": "2026-12-03T12:35:42.000Z",
-        "duration": 3272,
+        "videoId": "hGHL6CGmpgQ",
+        "title": "20261204 公視晚間新聞 完整版（無網路版權內容除外）｜台東地檢偵辦農路拓寬案 吳秀華列被告訊後請回",
+        "published": "2026-12-05T05:35:07.000Z",
+        "duration": 3415,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
-      "stale": true,
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
-        {
-          "v": "i4Xmt1tEWlo",
-          "lag": 76
-        },
         {
           "v": "W7ZLFlKPuNU",
           "lag": 155
@@ -457,11 +447,14 @@
         {
           "v": "TTeyU_ABer4",
           "lag": 96
+        },
+        {
+          "v": "hGHL6CGmpgQ",
+          "lag": 1115
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 110
+      "readyAfter": 140
     },
     "thaipbs": {
       "latest": {
@@ -473,7 +466,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "18:02",
       "history": [
         {
@@ -530,8 +523,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
-      "observedLocal": "20:57",
+      "checked": "2026-12-05T09:46:24.775Z",
+      "stale": true,
       "history": [
         {
           "v": "BXBZaC2Axos",
@@ -574,6 +567,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -587,7 +581,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -644,7 +638,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "j6FOhRn5dwQ",
@@ -700,7 +694,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "stale": true,
       "history": [
         {
@@ -758,7 +752,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
+      "stale": true,
       "history": [
         {
           "v": "O78MzTMiDek",
@@ -801,6 +796,7 @@
           "lag": 109
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 110
     },
@@ -814,8 +810,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
-      "observedLocal": "22:10",
+      "checked": "2026-12-05T09:46:24.775Z",
+      "stale": true,
       "history": [
         {
           "v": "8otiFfh_iso",
@@ -858,6 +854,7 @@
           "lag": 71
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 75
     },
@@ -865,7 +862,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-05T01:21:06.533Z"
+        "checked": "2026-12-05T09:46:24.775Z"
       },
       "history": []
     },
@@ -879,7 +876,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "stale": true,
       "history": [
         {
@@ -937,7 +934,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -994,7 +991,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "A36OjpIJCpE",
@@ -1042,9 +1039,9 @@
     },
     "kan": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-05T01:21:06.533Z"
+        "checked": "2026-12-05T09:46:24.775Z"
       },
       "history": []
     },
@@ -1058,7 +1055,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1115,7 +1112,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "EITaCkmPoMw",
@@ -1171,7 +1168,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "WIDvRPHUhII",
@@ -1219,10 +1216,10 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "73WxUckZ9i8",
-        "title": "Путин ищет повод: фейк о войне с Европой. Наверху поняли: победы не будет. Обострение на Балтике",
-        "published": "2026-12-04T14:59:57.000Z",
-        "duration": 5131,
+        "videoId": "O4VYhPfFDTM",
+        "title": "Ответ Тихановскому. Отмена Джарахова и Сардарова. Сорокин высмеял Марголис. КВНщики на войне",
+        "published": "2026-12-05T04:00:22.000Z",
+        "duration": 5795,
         "embeddable": true
       },
       "live": null,
@@ -1231,13 +1228,8 @@
         "title": "Лучший подарок — Дождь. Новогодний марафон. Ратникова, Бурмистров, Шевелев",
         "scheduledStart": "2026-12-05T11:30:00Z"
       },
-      "checked": "2026-12-05T01:21:06.533Z",
-      "observedLocal": "15:59",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
-        {
-          "v": "uhVYnXvxMw8",
-          "lag": 1260
-        },
         {
           "v": "55l-ZiuYso8",
           "lag": 1020
@@ -1273,6 +1265,10 @@
         {
           "v": "73WxUckZ9i8",
           "lag": 1260
+        },
+        {
+          "v": "O4VYhPfFDTM",
+          "lag": 600
         }
       ],
       "delivery": "posted",
@@ -1288,7 +1284,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1339,7 +1335,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-05T01:21:06.533Z"
+        "checked": "2026-12-05T09:46:24.775Z"
       },
       "history": []
     },
@@ -1352,7 +1348,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1362,7 +1358,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-05T01:21:06.533Z"
+        "checked": "2026-12-05T09:46:24.775Z"
       },
       "history": []
     },
@@ -1376,7 +1372,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "xRsgqF-0LHk",
@@ -1431,8 +1427,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "upcoming": {
+        "videoId": "xoiW4fqTbhg",
+        "title": "Le journal de 20h de France Télévisions - 05 Dec 2026",
+        "scheduledStart": "2026-12-05T18:57:00Z"
+      },
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1489,7 +1489,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "EV9T-4tmPu0",
@@ -1539,7 +1539,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-05T01:21:06.533Z"
+        "checked": "2026-12-05T09:46:24.775Z"
       },
       "history": []
     },
@@ -1547,7 +1547,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-05T01:21:06.533Z"
+        "checked": "2026-12-05T09:46:24.775Z"
       },
       "history": []
     },
@@ -1561,7 +1561,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "19:00",
       "history": [
         {
@@ -1618,7 +1618,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "_LBfm6vs5I0",
@@ -1674,7 +1674,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1731,7 +1731,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "21:59",
       "history": [
         {
@@ -1780,21 +1780,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "wB9nfU-elnY",
-        "title": "Global National: Dec 3, 2026 | Nvidia CEO faces intense questioning in Washington",
-        "published": "2026-12-04T03:00:08.000Z",
-        "duration": 1351,
+        "videoId": "t8Ik0V9_ULM",
+        "title": "Global National: Dec. 4, 2026 | Unemployment fell to 6.4% in November, 24K jobs added",
+        "published": "2026-12-05T03:00:07.000Z",
+        "duration": 1357,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "H3SyeIES6rE",
-          "lag": 270
-        },
         {
           "v": "Hn8yCnFBYOw",
           "lag": 270
@@ -1830,6 +1826,10 @@
         {
           "v": "wB9nfU-elnY",
           "lag": 270
+        },
+        {
+          "v": "t8Ik0V9_ULM",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1845,7 +1845,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "stale": true,
       "history": [
         {
@@ -1903,7 +1903,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
         {
           "v": "D4h35g_yrKk",
@@ -1951,21 +1951,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "ZsVq1wTfEOU",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 3",
-        "published": "2026-12-04T02:53:59.000Z",
-        "duration": 1258,
+        "videoId": "Qf7qCEgQKk0",
+        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 4",
+        "published": "2026-12-05T03:17:45.000Z",
+        "duration": 1054,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
-      "stale": true,
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
-        {
-          "v": "B2au-nv6dUU",
-          "lag": 204
-        },
         {
           "v": "541dfpI-xkM",
           "lag": 215
@@ -2001,29 +1996,27 @@
         {
           "v": "ZsVq1wTfEOU",
           "lag": 204
+        },
+        {
+          "v": "Qf7qCEgQKk0",
+          "lag": 228
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
     "abc": {
       "latest": {
-        "videoId": "oAFuc_4b-MM",
-        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 3, 2026",
-        "published": "2026-12-04T03:00:36.000Z",
-        "duration": 1223,
+        "videoId": "AHT0jQDH8nM",
+        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 4, 2026",
+        "published": "2026-12-05T02:00:26.000Z",
+        "duration": 1240,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
-      "stale": true,
+      "checked": "2026-12-05T09:46:24.775Z",
       "history": [
-        {
-          "v": "y3DJc15tzsQ",
-          "lag": 210
-        },
         {
           "v": "w_s5SQWkn-4",
           "lag": 210
@@ -2059,29 +2052,28 @@
         {
           "v": "oAFuc_4b-MM",
           "lag": 211
+        },
+        {
+          "v": "AHT0jQDH8nM",
+          "lag": 150
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 215
     },
     "telemundo": {
       "latest": {
-        "videoId": "0GhwGKaXstU",
-        "title": "Las noticias de la noche, jueves 3 de diciembre de 2026 | Noticias Telemundo",
-        "published": "2026-12-04T03:59:10.000Z",
-        "duration": 1552,
+        "videoId": "SIUm_PeP1RM",
+        "title": "Las noticias de la noche, viernes 4 de diciembre de 2026 | Noticias Telemundo",
+        "published": "2026-12-05T03:59:17.000Z",
+        "duration": 1553,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
-      "stale": true,
+      "checked": "2026-12-05T09:46:24.775Z",
+      "observedLocal": "22:59",
       "history": [
-        {
-          "v": "jnnHsqpLQtQ",
-          "lag": 269
-        },
         {
           "v": "nUUa3pvB6Sk",
           "lag": 269
@@ -2117,9 +2109,12 @@
         {
           "v": "0GhwGKaXstU",
           "lag": 269
+        },
+        {
+          "v": "SIUm_PeP1RM",
+          "lag": 269
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2133,7 +2128,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-05T01:21:06.533Z",
+      "checked": "2026-12-05T09:46:24.775Z",
       "observedLocal": "19:59",
       "history": [
         {
