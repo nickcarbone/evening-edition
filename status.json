@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T01:14:16.961Z",
-  "lastFull": "2026-12-06T01:14:16.961Z",
+  "generated": "2026-12-06T09:28:00.086Z",
+  "lastFull": "2026-12-06T09:28:00.086Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -62,20 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "3_GjNNghbDs",
-        "title": "Noticias Caracol | Emisión central (4 de diciembre de 2026)",
-        "published": "2026-12-05T02:11:08.000Z",
-        "duration": 2819,
+        "videoId": "5_bhZz9LJ8s",
+        "title": "Noticias Caracol | Emisión central fin de semana (5 de diciembre de 2026)",
+        "published": "2026-12-06T01:31:05.000Z",
+        "duration": 1802,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
-        {
-          "v": "jsWl3tKHsdU",
-          "lag": 216
-        },
         {
           "v": "qIsTKD05VHI",
           "lag": 221
@@ -111,10 +107,14 @@
         {
           "v": "3_GjNNghbDs",
           "lag": 131
+        },
+        {
+          "v": "5_bhZz9LJ8s",
+          "lag": 91
         }
       ],
       "delivery": "posted",
-      "readyAfter": 220
+      "readyAfter": 175
     },
     "nmas": {
       "latest": {
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "22:29",
       "history": [
         {
@@ -183,7 +183,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
+      "stale": true,
       "history": [
         {
           "v": "zQYWSNROEI8",
@@ -226,6 +227,7 @@
           "lag": 184
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 165
     },
@@ -239,7 +241,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "NHRGZH3PS2s",
@@ -287,24 +289,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "1Zi1fy6fwpo",
+        "videoId": "MhNnPTxwaT4",
         "title": "TV Patrol Playback North America | December 5, 2026",
-        "published": "2026-12-05T22:30:18.000Z",
+        "published": "2026-12-06T01:30:08.000Z",
         "duration": 2980,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "MhNnPTxwaT4",
-        "title": "TV Patrol Playback North America | December 5, 2026",
-        "scheduledStart": "2026-12-06T01:30:00Z"
-      },
-      "checked": "2026-12-06T01:14:16.961Z",
+      "upcoming": null,
+      "checked": "2026-12-06T09:28:00.086Z",
+      "observedLocal": "09:30",
       "history": [
-        {
-          "v": "KEZctJ2f-Oo",
-          "lag": null
-        },
         {
           "v": "YxBcKseZaf0",
           "lag": 720
@@ -340,6 +335,10 @@
         {
           "v": "1Zi1fy6fwpo",
           "lag": null
+        },
+        {
+          "v": "MhNnPTxwaT4",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -347,20 +346,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "8JKicBOvfpk",
-        "title": "【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势 |  CCTV「新闻联播」20261203",
-        "published": "2026-12-04T03:55:12.000Z",
+        "videoId": "VGPAHNzqMuM",
+        "title": "【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进 | CCTV「新闻联播」20261205",
+        "published": "2026-12-06T07:57:04.000Z",
         "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
-        {
-          "v": "JTgNf-YlX84",
-          "lag": 925
-        },
         {
           "v": "wmgc-9ezUG0",
           "lag": 958
@@ -396,10 +391,14 @@
         {
           "v": "8JKicBOvfpk",
           "lag": 1015
+        },
+        {
+          "v": "VGPAHNzqMuM",
+          "lag": 1257
         }
       ],
       "delivery": "posted",
-      "readyAfter": 1015
+      "readyAfter": 1035
     },
     "pts": {
       "latest": {
@@ -411,7 +410,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "WisRXSqbJ5o",
@@ -467,7 +466,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "18:00",
       "history": [
         {
@@ -524,8 +523,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
-      "observedLocal": "20:57",
+      "checked": "2026-12-06T09:28:00.086Z",
+      "stale": true,
       "history": [
         {
           "v": "XdZw5TZq1Z8",
@@ -568,6 +567,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -581,7 +581,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -638,7 +638,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "9grKLjK1J4s",
@@ -694,7 +694,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -751,7 +751,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
+      "stale": true,
       "history": [
         {
           "v": "ZqOSrKuOJNs",
@@ -794,6 +795,7 @@
           "lag": 63
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 110
     },
@@ -807,8 +809,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
-      "observedLocal": "21:46",
+      "checked": "2026-12-06T09:28:00.086Z",
+      "stale": true,
       "history": [
         {
           "v": "mpwG_OCD7q0",
@@ -851,6 +853,7 @@
           "lag": 46
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 70
     },
@@ -858,7 +861,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-06T01:14:16.961Z"
+        "checked": "2026-12-06T09:28:00.086Z"
       },
       "history": []
     },
@@ -872,7 +875,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "stale": true,
       "history": [
         {
@@ -930,7 +933,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -987,7 +990,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "lr4XLAJx2w8",
@@ -1037,7 +1040,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-06T01:14:16.961Z"
+        "checked": "2026-12-06T09:28:00.086Z"
       },
       "history": []
     },
@@ -1051,7 +1054,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1108,7 +1111,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "dJRQwNTGwaI",
@@ -1164,7 +1167,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "Q1iJEmcFrZw",
@@ -1212,21 +1215,16 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "pWJK_60YFY4",
-        "title": "Дзядко, Синдеева, Фишман, Drama Queens. Лучший подарок — Дождь. Новогодний марафон",
-        "published": "2026-12-05T15:59:42.000Z",
-        "duration": 21796,
+        "videoId": "baG8cDv_KUk",
+        "title": "Вернулся без глаза и ноги. Как жёны и матери российских военных расплачиваются за войну",
+        "published": "2026-12-06T07:00:30.000Z",
+        "duration": 1564,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
-      "observedLocal": "16:59",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
-        {
-          "v": "K4IChF9mFaM",
-          "lag": null
-        },
         {
           "v": "7Lduaj8GvAU",
           "lag": null
@@ -1262,6 +1260,10 @@
         {
           "v": "E9unNSVLKjg",
           "lag": 1260
+        },
+        {
+          "v": "baG8cDv_KUk",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -1277,7 +1279,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1328,7 +1330,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-06T01:14:16.961Z"
+        "checked": "2026-12-06T09:28:00.086Z"
       },
       "history": []
     },
@@ -1341,7 +1343,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1351,7 +1353,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-06T01:14:16.961Z"
+        "checked": "2026-12-06T09:28:00.086Z"
       },
       "history": []
     },
@@ -1365,7 +1367,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "XgD4FXBoVko",
@@ -1416,12 +1418,16 @@
         "videoId": "xoiW4fqTbhg",
         "title": "Le journal de 20h de France Télévisions - 5 décembre 2026",
         "published": "2026-12-05T18:57:18.000Z",
-        "duration": 4668,
+        "duration": 3185,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "upcoming": {
+        "videoId": "eQxYV8emhKo",
+        "title": "Le journal de 20h de France Télévisions - 6 décembre 2026",
+        "scheduledStart": "2026-12-06T18:57:00Z"
+      },
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1478,7 +1484,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "rFK6GA_VRQg",
@@ -1528,7 +1534,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-06T01:14:16.961Z"
+        "checked": "2026-12-06T09:28:00.086Z"
       },
       "history": []
     },
@@ -1536,7 +1542,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-06T01:14:16.961Z"
+        "checked": "2026-12-06T09:28:00.086Z"
       },
       "history": []
     },
@@ -1550,7 +1556,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1607,7 +1613,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "cc9cKyYCZXk",
@@ -1663,7 +1669,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1720,7 +1726,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1769,21 +1775,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "t8Ik0V9_ULM",
-        "title": "Global National: Dec. 4, 2026 | Unemployment fell to 6.4% in November, 24K jobs added",
-        "published": "2026-12-05T03:00:07.000Z",
-        "duration": 1357,
+        "videoId": "PwaD_fpgezM",
+        "title": "Global National: Dec. 5, 2026 | Several dead after hostage-taking at Canadian-owned mine in Pakistan",
+        "published": "2026-12-06T03:00:41.000Z",
+        "duration": 1300,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "Hn8yCnFBYOw",
-          "lag": 270
-        },
         {
           "v": "6yB7u9FIdn8",
           "lag": 270
@@ -1819,6 +1821,10 @@
         {
           "v": "t8Ik0V9_ULM",
           "lag": 270
+        },
+        {
+          "v": "PwaD_fpgezM",
+          "lag": 271
         }
       ],
       "delivery": "posted",
@@ -1834,7 +1840,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "stale": true,
       "history": [
         {
@@ -1892,7 +1898,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "D4h35g_yrKk",
@@ -1940,20 +1946,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "Qf7qCEgQKk0",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 4",
-        "published": "2026-12-05T03:17:45.000Z",
-        "duration": 1054,
+        "videoId": "d1w5o8mBGDU",
+        "title": "NBC Nightly News Full Episode - Dec. 5",
+        "published": "2026-12-06T02:51:59.000Z",
+        "duration": 1307,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
-        {
-          "v": "541dfpI-xkM",
-          "lag": 215
-        },
         {
           "v": "3Wh14SNzOOE",
           "lag": 134
@@ -1989,6 +1991,10 @@
         {
           "v": "Qf7qCEgQKk0",
           "lag": 228
+        },
+        {
+          "v": "d1w5o8mBGDU",
+          "lag": 202
         }
       ],
       "delivery": "posted",
@@ -2004,7 +2010,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "history": [
         {
           "v": "w_s5SQWkn-4",
@@ -2060,7 +2066,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
+      "checked": "2026-12-06T09:28:00.086Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2117,8 +2123,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-06T01:14:16.961Z",
-      "observedLocal": "19:59",
+      "checked": "2026-12-06T09:28:00.086Z",
+      "stale": true,
       "history": [
         {
           "v": "tKiaSBuJH44",
@@ -2161,6 +2167,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
