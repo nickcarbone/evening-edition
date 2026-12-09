@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T06:08:35.552Z",
-  "lastFull": "2026-12-09T06:08:35.552Z",
+  "generated": "2026-12-09T21:41:52.922Z",
+  "lastFull": "2026-12-09T21:41:52.922Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -8,12 +8,12 @@
         "videoId": "KBfG15C03bQ",
         "title": "JORNAL DA CULTURA | Presidente da Câmara anuncia relatores das medidas fiscais | 08/12/2026",
         "published": "2026-12-08T23:55:11.000Z",
-        "duration": 4029,
+        "duration": 2973,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "stale": true,
       "history": [
         {
           "v": "hxwbszhDDlc",
@@ -113,6 +114,7 @@
           "lag": 115
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 145
     },
@@ -126,7 +128,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "observedLocal": "22:27",
       "history": [
         {
@@ -183,7 +185,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "stale": true,
       "history": [
         {
@@ -233,20 +235,16 @@
     },
     "tvb": {
       "latest": {
-        "videoId": "MGKfr560HiM",
-        "title": "無綫TVB六點半新聞報道｜德國兩大型車廠分別要求員工無償加班或裁員減薪｜悉尼警方拘捕40歲男子 指涉嫌為中國情報機關蒐集香港民主派人士資訊｜比利時44歲女囚犯趁女兒探監期間互換衣服成功越獄｜TVB",
-        "published": "2026-12-08T10:59:32.000Z",
-        "duration": 2084,
+        "videoId": "vXBRTLTyn8Y",
+        "title": "無綫TVB六點半新聞報道｜機場系統故障｜國泰：因第三方系統技術問題影響登機手續及服務｜日航、全日空等五間航空公司系統故障 日本多個機場登機服務受阻｜中國駐日使館回應61歲中國女子橫濱遇襲受傷｜TVB",
+        "published": "2026-12-09T10:52:28.000Z",
+        "duration": 2034,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "Y8vpXgL8Gd8",
-          "lag": 22
-        },
         {
           "v": "ffOvl_-2SK8",
           "lag": 17
@@ -282,6 +280,10 @@
         {
           "v": "MGKfr560HiM",
           "lag": 30
+        },
+        {
+          "v": "vXBRTLTyn8Y",
+          "lag": 22
         }
       ],
       "delivery": "posted",
@@ -289,21 +291,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "QeAclT39LVQ",
-        "title": "TV Patrol Playback North America | December 8, 2026",
-        "published": "2026-12-09T01:30:08.000Z",
-        "duration": 3757,
+        "videoId": "E9hEfjGxbHo",
+        "title": "TV Patrol Playback Europe | December 9, 2026",
+        "published": "2026-12-09T17:30:08.000Z",
+        "duration": 3568,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "observedLocal": "01:30",
       "history": [
-        {
-          "v": "cmHADNkONuo",
-          "lag": 720
-        },
         {
           "v": "PVBzjQhnZ4E",
           "lag": 900
@@ -339,6 +337,10 @@
         {
           "v": "QeAclT39LVQ",
           "lag": 900
+        },
+        {
+          "v": "E9hEfjGxbHo",
+          "lag": 420
         }
       ],
       "delivery": "posted",
@@ -354,7 +356,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
         {
           "v": "cKeMS1izEnU",
@@ -402,20 +404,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "Tsx42Xj_bIk",
-        "title": "20261208 公視晚間新聞 完整版（無網路版權內容除外）｜蛋商公會認產量不足 農業部稱蛋價仍合理不考慮進口",
-        "published": "2026-12-08T12:43:53.000Z",
-        "duration": 3252,
+        "videoId": "00q6yBmodKQ",
+        "title": "20261209 公視晚間新聞 完整版｜金管會擬刷卡消費、壽險業 均納入OTP驗證檢討",
+        "published": "2026-12-09T12:37:19.000Z",
+        "duration": 2942,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "BB5sjloz2oQ",
-          "lag": 70
-        },
         {
           "v": "gqv0h9ul7_Y",
           "lag": 90
@@ -451,6 +449,10 @@
         {
           "v": "Tsx42Xj_bIk",
           "lag": 104
+        },
+        {
+          "v": "00q6yBmodKQ",
+          "lag": 97
         }
       ],
       "delivery": "posted",
@@ -458,21 +460,17 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "eaKZBpGTlYI",
-        "title": "ข่าวค่ำ | 8 ธ.ค. 69",
-        "published": "2026-12-08T11:02:10.000Z",
-        "duration": 9093,
+        "videoId": "SqjgUWoMeUE",
+        "title": "ข่าวค่ำ | 9 ธ.ค. 69",
+        "published": "2026-12-09T11:00:43.000Z",
+        "duration": 8655,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "18:02",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "observedLocal": "18:00",
       "history": [
-        {
-          "v": "bVvvjBriqFg",
-          "lag": 1
-        },
         {
           "v": "rY4h5pR1vOo",
           "lag": 2
@@ -508,6 +506,10 @@
         {
           "v": "eaKZBpGTlYI",
           "lag": 2
+        },
+        {
+          "v": "SqjgUWoMeUE",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -515,21 +517,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "lVMpNMWglOk",
-        "title": "[풀영상] 뉴스9 : 촉법소년 13세 미만으로…약 70년 만에 기준 연령 낮춰 – 2026년 12월 8일(화) / KBS",
-        "published": "2026-12-08T11:57:41.000Z",
-        "duration": 2890,
+        "videoId": "W-Vza6TeSkc",
+        "title": "[풀영상] 뉴스9 : 민주당 등 범여권 조희대 대법원장 탄핵안 발의…이르면 내일 표결 – 2026년 12월 9일(수) / KBS",
+        "published": "2026-12-09T11:57:18.000Z",
+        "duration": 2733,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "stale": true,
+      "checked": "2026-12-09T21:41:52.922Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "_V02g--TkeA",
-          "lag": -2
-        },
         {
           "v": "g89-vYKmo64",
           "lag": -2
@@ -565,29 +563,28 @@
         {
           "v": "lVMpNMWglOk",
           "lag": -2
+        },
+        {
+          "v": "W-Vza6TeSkc",
+          "lag": -3
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "7_qM1YsBpo4",
-        "title": "Isu Mossad: Malaysia-Thailand Perkukuh Keselamatan Rentas Sempadan | Buletin Utama, 8 Disember 2026",
-        "published": "2026-12-08T11:55:51.000Z",
-        "duration": 3610,
+        "videoId": "LAalw-OZxCo",
+        "title": "Ceroboh Sempadan, ESSCOM Dalam Siap Siaga Tertinggi | Buletin Utama, 9 Disember 2026",
+        "published": "2026-12-09T11:56:19.000Z",
+        "duration": 3606,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "19:55",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "observedLocal": "19:56",
       "history": [
-        {
-          "v": "BZBcBzLRGvk",
-          "lag": -3
-        },
         {
           "v": "xSCNtlYOXxg",
           "lag": -3
@@ -623,6 +620,10 @@
         {
           "v": "7_qM1YsBpo4",
           "lag": -4
+        },
+        {
+          "v": "LAalw-OZxCo",
+          "lag": -4
         }
       ],
       "delivery": "live",
@@ -630,20 +631,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "5VQGXWS1Wvg",
-        "title": "TOLOnews - 6pm News - 08 Dec 2026 | ندیم: پاکستان با حمله‌هایش در پی پنهان کردن ناکامی‌های خود است",
-        "published": "2026-12-08T14:23:03.000Z",
-        "duration": 1166,
+        "videoId": "wp93_5wgVMM",
+        "title": "TOLOnews - 6pm News - 09 Dec 2026 | وزارت دفاع: مرکز استخبارات پاکستان را در بلوچستان هدف قرار دادیم",
+        "published": "2026-12-09T14:20:30.000Z",
+        "duration": 1066,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "yioHM-Xl2TU",
-          "lag": 57
-        },
         {
           "v": "Sa330XSJPzU",
           "lag": 55
@@ -679,6 +676,10 @@
         {
           "v": "5VQGXWS1Wvg",
           "lag": 53
+        },
+        {
+          "v": "wp93_5wgVMM",
+          "lag": 51
         }
       ],
       "delivery": "posted",
@@ -694,7 +695,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "stale": true,
       "history": [
         {
@@ -752,7 +753,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "stale": true,
       "history": [
         {
@@ -802,21 +803,17 @@
     },
     "geo": {
       "latest": {
-        "videoId": "kgujQ2TrCec",
-        "title": "New US sanctions on Iran | Economy Crisis In Iran ??? | Geo News 9PM Geo Bulletin",
-        "published": "2026-12-08T17:22:19.000Z",
-        "duration": 1149,
+        "videoId": "8lSiT3s5zz4",
+        "title": "FIA Action: Fake Hockey Players Stopped From Travelling to US | Geo News 9PM Geo Bulletin",
+        "published": "2026-12-09T17:26:28.000Z",
+        "duration": 834,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "stale": true,
+      "checked": "2026-12-09T21:41:52.922Z",
+      "observedLocal": "22:26",
       "history": [
-        {
-          "v": "dD32Zw-ykss",
-          "lag": 58
-        },
         {
           "v": "9cY2CJmsjUA",
           "lag": 62
@@ -852,17 +849,20 @@
         {
           "v": "kgujQ2TrCec",
           "lag": 82
+        },
+        {
+          "v": "8lSiT3s5zz4",
+          "lag": 86
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 85
+      "readyAfter": 90
     },
     "trt": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-09T06:08:35.552Z"
+        "checked": "2026-12-09T21:41:52.922Z"
       },
       "history": []
     },
@@ -876,7 +876,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "stale": true,
       "history": [
         {
@@ -934,7 +934,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -983,20 +983,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "Rnli9yv4m60",
-        "title": "DNEVNIK - CELA EMISIJA - 08.12.2026.",
-        "published": "2026-12-08T20:28:45.000Z",
-        "duration": 2978,
+        "videoId": "Nv6aQS2Ab5U",
+        "title": "DNEVNIK - CELA EMISIJA - 09.12.2026.",
+        "published": "2026-12-09T20:52:01.000Z",
+        "duration": 2857,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "DLqBaUfgFqo",
-          "lag": 992
-        },
         {
           "v": "1KFDu4UsXMY",
           "lag": 185
@@ -1032,6 +1028,10 @@
         {
           "v": "Rnli9yv4m60",
           "lag": 179
+        },
+        {
+          "v": "Nv6aQS2Ab5U",
+          "lag": 202
         }
       ],
       "delivery": "posted",
@@ -1039,29 +1039,25 @@
     },
     "kan": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-09T06:08:35.552Z"
+        "checked": "2026-12-09T21:41:52.922Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "MbRKY7nXa-4",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ኅዳር 29/2019 ዓ.ም  |  ETV | EBC | EBCDOTSTREAM",
-        "published": "2026-12-08T16:59:55.000Z",
-        "duration": 3505,
+        "videoId": "_V2BM7ePXOI",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ኅዳር 30/2019 ዓ.ም  |  ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-12-09T16:59:32.000Z",
+        "duration": 3320,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "observedLocal": "19:59",
       "history": [
-        {
-          "v": "xHlVY6Iy0Xs",
-          "lag": 0
-        },
         {
           "v": "4ZlTufgBbRY",
           "lag": 0
@@ -1097,6 +1093,10 @@
         {
           "v": "MbRKY7nXa-4",
           "lag": 0
+        },
+        {
+          "v": "_V2BM7ePXOI",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1104,20 +1104,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "Fy_zHgmfiGU",
-        "title": "Iindaba zesiXhosa @19H00 | 08 December 2026",
-        "published": "2026-12-08T18:04:57.000Z",
-        "duration": 1341,
+        "videoId": "Vu8e2f23Txw",
+        "title": "Izindaba zesiZulu @19H00 l 09 December 2026",
+        "published": "2026-12-09T17:47:23.000Z",
+        "duration": 1422,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "35F44qT-sdQ",
-          "lag": 47
-        },
         {
           "v": "IQ1HLxS17Rs",
           "lag": 68
@@ -1153,6 +1149,10 @@
         {
           "v": "Fy_zHgmfiGU",
           "lag": 65
+        },
+        {
+          "v": "Vu8e2f23Txw",
+          "lag": 47
         }
       ],
       "delivery": "posted",
@@ -1160,20 +1160,16 @@
     },
     "hrt": {
       "latest": {
-        "videoId": "dYktlFD0ZUE",
-        "title": "Dnevnik, 8. 12. 2026.",
-        "published": "2026-12-08T20:07:45.000Z",
-        "duration": 3164,
+        "videoId": "O-it2I3O4AM",
+        "title": "Dnevnik, 9. 12. 2026.",
+        "published": "2026-12-09T19:46:05.000Z",
+        "duration": 3124,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "RXctLgM2QLA",
-          "lag": 103
-        },
         {
           "v": "aG_6OH2tKzw",
           "lag": 107
@@ -1209,6 +1205,10 @@
         {
           "v": "dYktlFD0ZUE",
           "lag": 128
+        },
+        {
+          "v": "O-it2I3O4AM",
+          "lag": 106
         }
       ],
       "delivery": "posted",
@@ -1216,25 +1216,21 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "A93Bsbsz-Hg",
-        "title": "Загадочные полеты американцев в Москву. Новый удар по карманам россиян. Кадыров разозлил мусульман",
-        "published": "2026-12-08T14:59:45.000Z",
-        "duration": 4030,
+        "videoId": "bl6aQEd5eWg",
+        "title": "Россияне без интернета из-за прямой линии Путина. Мощная атака на Таганрог. Отмена комика Щербакова",
+        "published": "2026-12-09T15:00:06.000Z",
+        "duration": 3811,
         "embeddable": true
       },
-      "live": {
-        "videoId": "jTTBk6uTijc",
-        "title": "Вопросы для Путина о конце войны. Банкротам спишут долги за контракт. Рейтинги сериала про Сталина",
-        "start": "2026-12-09T05:59:37Z"
+      "live": null,
+      "upcoming": {
+        "videoId": "S-wnt2x-OKo",
+        "title": "Утро на Дожде в 9:00 мск",
+        "scheduledStart": "2026-12-10T06:00:00Z"
       },
-      "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "15:59",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "observedLocal": "16:00",
       "history": [
-        {
-          "v": "O4VYhPfFDTM",
-          "lag": 600
-        },
         {
           "v": "pWJK_60YFY4",
           "lag": 1320
@@ -1270,6 +1266,10 @@
         {
           "v": "jTTBk6uTijc",
           "lag": 720
+        },
+        {
+          "v": "bl6aQEd5eWg",
+          "lag": 1260
         }
       ],
       "delivery": "posted",
@@ -1277,21 +1277,17 @@
     },
     "tvp": {
       "latest": {
-        "videoId": "BmIX9_bhsIw",
-        "title": "Nowe fakty ws. Pegasusa | 19.30 | 6.12.2026",
-        "published": "2026-12-06T18:17:53.000Z",
-        "duration": 1805,
+        "videoId": "XGIcc5zK-NA",
+        "title": "Polska bez bazy USA? | 19.30 | 9.12.2026",
+        "published": "2026-12-09T18:22:23.000Z",
+        "duration": 1741,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "19:17",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "observedLocal": "19:22",
       "history": [
-        {
-          "v": "pnmQJz4KCBM",
-          "lag": -9
-        },
         {
           "v": "vdGuWQiN-u4",
           "lag": -11
@@ -1327,6 +1323,10 @@
         {
           "v": "BmIX9_bhsIw",
           "lag": -12
+        },
+        {
+          "v": "XGIcc5zK-NA",
+          "lag": -8
         }
       ],
       "delivery": "live",
@@ -1336,7 +1336,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-09T06:08:35.552Z"
+        "checked": "2026-12-09T21:41:52.922Z"
       },
       "history": []
     },
@@ -1349,7 +1349,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1359,26 +1359,22 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-09T06:08:35.552Z"
+        "checked": "2026-12-09T21:41:52.922Z"
       },
       "history": []
     },
     "tagesschau": {
       "latest": {
-        "videoId": "0WVZK2ttBcQ",
-        "title": "tagesschau 20:00 Uhr, 08.12.2026",
-        "published": "2026-12-08T19:33:48.000Z",
-        "duration": 965,
+        "videoId": "yN79Rk88WHI",
+        "title": "tagesschau 20:00 Uhr, 09.12.2026",
+        "published": "2026-12-09T19:47:39.000Z",
+        "duration": 974,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "SdBoXvGnHIM",
-          "lag": 27
-        },
         {
           "v": "vA2UQ1dICjs",
           "lag": 36
@@ -1414,6 +1410,10 @@
         {
           "v": "0WVZK2ttBcQ",
           "lag": 34
+        },
+        {
+          "v": "yN79Rk88WHI",
+          "lag": 48
         }
       ],
       "delivery": "posted",
@@ -1421,21 +1421,17 @@
     },
     "france2": {
       "latest": {
-        "videoId": "XGpz7ZXjDCA",
-        "title": "Le journal de 20h de France Télévisions - 8 décembre 2026",
-        "published": "2026-12-08T18:57:20.000Z",
-        "duration": 3555,
+        "videoId": "6x2b15SGE-A",
+        "title": "Le journal de 20h de France Télévisions - 09 décembre 2026",
+        "published": "2026-12-09T18:57:19.000Z",
+        "duration": 3593,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "observedLocal": "19:57",
       "history": [
-        {
-          "v": "4e7jky4rHws",
-          "lag": -2
-        },
         {
           "v": "IekuIYRip_s",
           "lag": -3
@@ -1471,6 +1467,10 @@
         {
           "v": "XGpz7ZXjDCA",
           "lag": -3
+        },
+        {
+          "v": "6x2b15SGE-A",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -1478,20 +1478,16 @@
     },
     "la7": {
       "latest": {
-        "videoId": "gSNsdfVMats",
-        "title": "Edizione delle ore 20.00 del 08/12/2026",
-        "published": "2026-12-08T20:08:05.000Z",
-        "duration": 1877,
+        "videoId": "cW3btOyoK2U",
+        "title": "Edizione delle ore 20.00 del 09/12/2026",
+        "published": "2026-12-09T20:01:52.000Z",
+        "duration": 1816,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "NMfpMNxJCss",
-          "lag": 68
-        },
         {
           "v": "-szcwWz1aqc",
           "lag": 71
@@ -1527,6 +1523,10 @@
         {
           "v": "gSNsdfVMats",
           "lag": 68
+        },
+        {
+          "v": "cW3btOyoK2U",
+          "lag": 62
         }
       ],
       "delivery": "posted",
@@ -1536,35 +1536,31 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-09T06:08:35.552Z"
+        "checked": "2026-12-09T21:41:52.922Z"
       },
       "history": []
     },
     "dr": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-09T06:08:35.552Z"
+        "checked": "2026-12-09T21:41:52.922Z"
       },
       "history": []
     },
     "tv3gh": {
       "latest": {
-        "videoId": "QK8fS0xpAig",
-        "title": "LIVE: News360; Sir Sam Jonah Heads Presidential Airline Task Force || 07-12-2026",
-        "published": "2026-12-07T19:00:54.000Z",
-        "duration": 3589,
+        "videoId": "LrRrwZfXgwU",
+        "title": "LIVE: News360; Accra Road Medians Get Makeover || 09-12-2026",
+        "published": "2026-12-09T19:01:20.000Z",
+        "duration": 3516,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "19:00",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "observedLocal": "19:01",
       "history": [
-        {
-          "v": "pkiGHb1CPhY",
-          "lag": 0
-        },
         {
           "v": "FaepOgUvzmU",
           "lag": 1
@@ -1600,6 +1596,10 @@
         {
           "v": "QK8fS0xpAig",
           "lag": 1
+        },
+        {
+          "v": "LrRrwZfXgwU",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -1607,20 +1607,16 @@
     },
     "rti": {
       "latest": {
-        "videoId": "gVavNGMzet8",
-        "title": "Le 20 Heures de RTI 1 du 08 décembre 2026 par Marie Laure N'Goran",
-        "published": "2026-12-08T22:41:02.000Z",
-        "duration": 1803,
+        "videoId": "KK9pYCn2mOk",
+        "title": "Le 20 Heures de RTI 1 du 09 décembre 2026 par Marie Laure N'goran",
+        "published": "2026-12-09T21:20:37.000Z",
+        "duration": 1784,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
-        {
-          "v": "YvQFDhmLFkg",
-          "lag": 143
-        },
         {
           "v": "3J1-1pxg_Iw",
           "lag": 79
@@ -1656,28 +1652,28 @@
         {
           "v": "gVavNGMzet8",
           "lag": 161
+        },
+        {
+          "v": "KK9pYCn2mOk",
+          "lag": 81
         }
       ],
       "delivery": "posted",
-      "readyAfter": 110
+      "readyAfter": 105
     },
     "rtssn": {
       "latest": {
-        "videoId": "CUPhnt9EDME",
-        "title": "LE JOURNAL TELEVISE DE 20H - MARDI 08 DÉCEMBRE 2026",
-        "published": "2026-12-08T20:00:12.000Z",
-        "duration": 3655,
+        "videoId": "zdTa9iitf54",
+        "title": "JOURNAL TELEVISE DE 20H -  MERCREDI 09 DECEMBRE 2026",
+        "published": "2026-12-09T20:00:25.000Z",
+        "duration": 3436,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "observedLocal": "20:00",
       "history": [
-        {
-          "v": "P-oWyRN5d8A",
-          "lag": 2
-        },
         {
           "v": "2ImIRlf4bHI",
           "lag": 0
@@ -1713,6 +1709,10 @@
         {
           "v": "CUPhnt9EDME",
           "lag": 0
+        },
+        {
+          "v": "zdTa9iitf54",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1726,15 +1726,15 @@
         "duration": 3665,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "JeDalMe18Hg",
+        "title": "News At 10",
+        "start": "2026-12-09T21:00:10Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "22:00",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "stale": true,
       "history": [
-        {
-          "v": "SpWvCurdoNY",
-          "lag": -1
-        },
         {
           "v": "a-nOy-3I908",
           "lag": 0
@@ -1770,6 +1770,10 @@
         {
           "v": "CoglrGHJxa8",
           "lag": 1
+        },
+        {
+          "v": "JeDalMe18Hg",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1785,7 +1789,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1841,8 +1845,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "upcoming": {
+        "videoId": "OD6wsO3CGw4",
+        "title": "LSQ - Le téléjournal 18 h du mercredi 9 décembre 2026",
+        "scheduledStart": "2026-12-09T23:00:00Z"
+      },
+      "checked": "2026-12-09T21:41:52.922Z",
       "observedLocal": "17:56",
       "history": [
         {
@@ -1899,7 +1907,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
         {
           "v": "wJL1wUDX-tE",
@@ -1955,7 +1963,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
       "history": [
         {
           "v": "ivqcAqcBZvQ",
@@ -2011,7 +2019,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
+      "checked": "2026-12-09T21:41:52.922Z",
+      "stale": true,
       "history": [
         {
           "v": "J0oPaYsbdA4",
@@ -2054,6 +2063,7 @@
           "lag": 210
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 240
     },
@@ -2066,9 +2076,13 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "22:59",
+      "upcoming": {
+        "videoId": "JZ-gn2PF-5s",
+        "title": "EN VIVO: Las noticias de la noche, miércoles 9 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-10T04:00:00Z"
+      },
+      "checked": "2026-12-09T21:41:52.922Z",
+      "stale": true,
       "history": [
         {
           "v": "JaP3ABKGBWw",
@@ -2123,13 +2137,9 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "tUaXITE0mFU",
-        "title": "TELENOCHE ¡EN VIVO!",
-        "scheduledStart": "2026-12-09T23:00:00Z"
-      },
-      "checked": "2026-12-09T06:08:35.552Z",
-      "observedLocal": "19:58",
+      "upcoming": null,
+      "checked": "2026-12-09T21:41:52.922Z",
+      "stale": true,
       "history": [
         {
           "v": "Sf6VFHH7Yt8",
@@ -2172,6 +2182,7 @@
           "lag": -1
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
