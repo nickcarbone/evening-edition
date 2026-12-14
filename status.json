@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T20:20:46.304Z",
-  "lastFull": "2026-12-13T20:20:46.304Z",
+  "generated": "2026-12-14T09:09:25.620Z",
+  "lastFull": "2026-12-14T09:09:25.620Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -62,20 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "mSMvwYwdsdw",
-        "title": "Noticias Caracol | Emisión central fin de semana (12 de diciembre de 2026)",
-        "published": "2026-12-12T21:04:09.000Z",
-        "duration": 4904,
+        "videoId": "78NvTGXaKF0",
+        "title": "Noticias Caracol | Emisión central fin de semana (13 de diciembre de 2026)",
+        "published": "2026-12-14T02:51:14.000Z",
+        "duration": 3525,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
-        {
-          "v": "-Jcu6WryWFM",
-          "lag": 129
-        },
         {
           "v": "-t7awkmYAF0",
           "lag": 131
@@ -111,6 +107,10 @@
         {
           "v": "mSMvwYwdsdw",
           "lag": 1264
+        },
+        {
+          "v": "78NvTGXaKF0",
+          "lag": 171
         }
       ],
       "delivery": "posted",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [
         {
@@ -182,14 +182,15 @@
         "duration": 2943,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "UPoDkKsSYBE",
+        "title": "🔴LIVE - Raffi Ahmad Jelaskan Proyek Kementerian Rp14 M: Tak Ada Niat Rugikan Negara | KOMPAS PETANG",
+        "start": "2026-12-14T09:00:00Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
+      "stale": true,
       "history": [
-        {
-          "v": "4QMn3Rj5dsE",
-          "lag": 90
-        },
         {
           "v": "lFRNbIPsddk",
           "lag": 120
@@ -225,6 +226,10 @@
         {
           "v": "42yaXQYF47E",
           "lag": 85
+        },
+        {
+          "v": "UPoDkKsSYBE",
+          "lag": -60
         }
       ],
       "delivery": "posted",
@@ -240,7 +245,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "r3aGkZhpP9A",
@@ -288,21 +293,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "df7EYSioDJw",
-        "title": "TV Patrol Playback Europe | December 13, 2026",
-        "published": "2026-12-13T17:30:11.000Z",
+        "videoId": "2JyGv-WUetQ",
+        "title": "TV Patrol Playback North America | December 13, 2026",
+        "published": "2026-12-14T01:30:08.000Z",
         "duration": 2830,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
-      "observedLocal": "01:30",
+      "checked": "2026-12-14T09:09:25.620Z",
+      "observedLocal": "09:30",
       "history": [
-        {
-          "v": "0Wfnih-c_bs",
-          "lag": 120
-        },
         {
           "v": "26ikzKx24yk",
           "lag": 420
@@ -338,6 +339,10 @@
         {
           "v": "df7EYSioDJw",
           "lag": null
+        },
+        {
+          "v": "2JyGv-WUetQ",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -345,20 +350,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "_bqjo4h0x54",
-        "title": "凝心聚力 真抓实干 不断续写“两大奇迹”新篇章——中央经济工作会议精神引发热烈反响 | CCTV「新闻联播」20261212",
-        "published": "2026-12-13T06:35:07.000Z",
+        "videoId": "eM2aqImjwsQ",
+        "title": "【新思想引领新征程】笃行多边主义 建设共同发展的公正世界 | CCTV「新闻联播」20261213",
+        "published": "2026-12-14T02:57:30.000Z",
         "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
-        {
-          "v": "w9kQyZiUxE8",
-          "lag": 938
-        },
         {
           "v": "6novRCEEX9Q",
           "lag": 1031
@@ -394,6 +395,10 @@
         {
           "v": "_bqjo4h0x54",
           "lag": 1175
+        },
+        {
+          "v": "eM2aqImjwsQ",
+          "lag": 958
         }
       ],
       "delivery": "posted",
@@ -409,7 +414,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "hGHL6CGmpgQ",
@@ -465,8 +470,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
-      "observedLocal": "18:00",
+      "checked": "2026-12-14T09:09:25.620Z",
+      "stale": true,
       "history": [
         {
           "v": "L_GbU2ubYN0",
@@ -509,6 +514,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -522,8 +528,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
-      "observedLocal": "20:57",
+      "checked": "2026-12-14T09:09:25.620Z",
+      "stale": true,
       "history": [
         {
           "v": "LZNRJKeofeI",
@@ -566,6 +572,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -579,7 +586,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -636,7 +643,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "OqpoWK5-sBE",
@@ -692,7 +699,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [
         {
@@ -749,7 +756,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
+      "stale": true,
       "history": [
         {
           "v": "WrNLbbtgnL0",
@@ -792,6 +800,7 @@
           "lag": 56
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 110
     },
@@ -805,7 +814,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [
         {
@@ -857,7 +866,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-13T20:20:46.304Z"
+        "checked": "2026-12-14T09:09:25.620Z"
       },
       "history": []
     },
@@ -871,7 +880,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [
         {
@@ -929,7 +938,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [
         {
@@ -987,7 +996,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "Ea9leXV_dyQ",
@@ -1037,7 +1046,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-13T20:20:46.304Z"
+        "checked": "2026-12-14T09:09:25.620Z"
       },
       "history": []
     },
@@ -1051,7 +1060,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1108,7 +1117,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "wUTBJnX8nkA",
@@ -1164,7 +1173,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "32MWDqbXmrw",
@@ -1220,7 +1229,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "observedLocal": "16:00",
       "history": [
         {
@@ -1277,7 +1286,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "observedLocal": "19:21",
       "history": [
         {
@@ -1328,7 +1337,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-13T20:20:46.304Z"
+        "checked": "2026-12-14T09:09:25.620Z"
       },
       "history": []
     },
@@ -1341,7 +1350,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1349,9 +1358,9 @@
     },
     "ert": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-13T20:20:46.304Z"
+        "checked": "2026-12-14T09:09:25.620Z"
       },
       "history": []
     },
@@ -1365,7 +1374,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "ab4cigSqzac",
@@ -1421,11 +1430,11 @@
       },
       "live": null,
       "upcoming": {
-        "videoId": "I0QvYAVA--Q",
-        "title": "Le journal de 20h de France Télévisions - 13 décembre 2026",
-        "scheduledStart": "2026-12-13T18:57:00Z"
+        "videoId": "eO26M0hsPW4",
+        "title": "Le journal de 20h de France Télévisions - 14 décembre 2026",
+        "scheduledStart": "2026-12-14T18:57:00Z"
       },
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [
         {
@@ -1482,7 +1491,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "8icld2CoTx0",
@@ -1532,7 +1541,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-13T20:20:46.304Z"
+        "checked": "2026-12-14T09:09:25.620Z"
       },
       "history": []
     },
@@ -1540,7 +1549,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-13T20:20:46.304Z"
+        "checked": "2026-12-14T09:09:25.620Z"
       },
       "history": []
     },
@@ -1554,7 +1563,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1603,20 +1612,16 @@
     },
     "rti": {
       "latest": {
-        "videoId": "K2jleXvhCR0",
-        "title": "Le 20 Heures de RTI 1 du 12 décembre 2026 par Kolo Coulibaly",
-        "published": "2026-12-12T21:40:00.000Z",
-        "duration": 2429,
+        "videoId": "Cu9ovmx09oc",
+        "title": "Le 20 Heures de RTI 1 du 13 décembre 2026 par Hermann Guivé",
+        "published": "2026-12-13T23:14:59.000Z",
+        "duration": 1924,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
-        {
-          "v": "gN712zSqsY8",
-          "lag": 75
-        },
         {
           "v": "m_Kc2mK9zfU",
           "lag": 87
@@ -1652,27 +1657,27 @@
         {
           "v": "K2jleXvhCR0",
           "lag": 100
+        },
+        {
+          "v": "Cu9ovmx09oc",
+          "lag": 195
         }
       ],
       "delivery": "posted",
-      "readyAfter": 100
+      "readyAfter": 110
     },
     "rtssn": {
       "latest": {
-        "videoId": "y5W8Q3TtjuI",
-        "title": "LE JOURNAL TELEVISE DE 20H - SAMEDI 12 DECEMBRE 2026",
-        "published": "2026-12-12T20:00:01.000Z",
-        "duration": 2633,
-        "embeddable": true
-      },
-      "live": {
         "videoId": "Pw1puFlqpvQ",
         "title": "LE JOURNAL TELEVISE DE 20H - DIMANCHE 13 DECEMBRE 2026",
-        "start": "2026-12-13T19:59:31Z"
+        "published": "2026-12-13T19:59:31.000Z",
+        "duration": 3116,
+        "embeddable": true
       },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
-      "observedLocal": "20:00",
+      "checked": "2026-12-14T09:09:25.620Z",
+      "observedLocal": "19:59",
       "history": [
         {
           "v": "6xzajLAYKQw",
@@ -1720,21 +1725,17 @@
     },
     "channels": {
       "latest": {
-        "videoId": "B-V0cEocoH8",
-        "title": "News At 10 | 12/12/2026",
-        "published": "2026-12-12T21:00:31.000Z",
-        "duration": 3197,
+        "videoId": "-K2DVTUMpYM",
+        "title": "News At 10",
+        "published": "2026-12-13T20:59:04.000Z",
+        "duration": 3745,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
-      "observedLocal": "22:00",
+      "checked": "2026-12-14T09:09:25.620Z",
+      "observedLocal": "21:59",
       "history": [
-        {
-          "v": "-ItVlxU4zcE",
-          "lag": -1
-        },
         {
           "v": "lFr_g_L0pPM",
           "lag": 0
@@ -1770,6 +1771,10 @@
         {
           "v": "B-V0cEocoH8",
           "lag": 1
+        },
+        {
+          "v": "-K2DVTUMpYM",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -1777,21 +1782,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "NOq0lSmttds",
-        "title": "Global National: Dec. 12, 2026 | Canada, India conclude free trade negotiations",
-        "published": "2026-12-13T03:00:08.000Z",
-        "duration": 1318,
+        "videoId": "8JVPgfDPSDI",
+        "title": "Global National: Dec. 13, 2026 | Former prime minister Paul Martin dead at 88",
+        "published": "2026-12-14T03:00:11.000Z",
+        "duration": 1331,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "wB9nfU-elnY",
-          "lag": 270
-        },
         {
           "v": "t8Ik0V9_ULM",
           "lag": 270
@@ -1827,6 +1828,10 @@
         {
           "v": "NOq0lSmttds",
           "lag": 270
+        },
+        {
+          "v": "8JVPgfDPSDI",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1842,7 +1847,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [
         {
@@ -1900,7 +1905,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
         {
           "v": "BOHllN188lI",
@@ -1948,20 +1953,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "pHKF_DDSiF4",
-        "title": "NBC Nightly News Full Episode - Dec. 12",
-        "published": "2026-12-13T03:03:49.000Z",
-        "duration": 1155,
+        "videoId": "pnMFFvxrxmI",
+        "title": "NBC Nightly News Full Episode - Dec. 13",
+        "published": "2026-12-14T00:43:37.000Z",
+        "duration": 1209,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
-        {
-          "v": "ZsVq1wTfEOU",
-          "lag": 204
-        },
         {
           "v": "Qf7qCEgQKk0",
           "lag": 228
@@ -1997,6 +1998,10 @@
         {
           "v": "pHKF_DDSiF4",
           "lag": 214
+        },
+        {
+          "v": "pnMFFvxrxmI",
+          "lag": 74
         }
       ],
       "delivery": "posted",
@@ -2004,21 +2009,16 @@
     },
     "abc": {
       "latest": {
-        "videoId": "MYXGqHZHm_A",
-        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 11, 2026",
-        "published": "2026-12-12T03:30:17.000Z",
-        "duration": 1187,
+        "videoId": "H1c7Qd46Sng",
+        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 13, 2026",
+        "published": "2026-12-14T03:00:24.000Z",
+        "duration": 1245,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
-      "stale": true,
+      "checked": "2026-12-14T09:09:25.620Z",
       "history": [
-        {
-          "v": "c2y90y_Mzco",
-          "lag": 211
-        },
         {
           "v": "OHbMZnR9FKE",
           "lag": 211
@@ -2054,9 +2054,12 @@
         {
           "v": "MYXGqHZHm_A",
           "lag": 240
+        },
+        {
+          "v": "H1c7Qd46Sng",
+          "lag": 210
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 240
     },
@@ -2070,8 +2073,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
-      "observedLocal": "22:59",
+      "checked": "2026-12-14T09:09:25.620Z",
+      "stale": true,
       "history": [
         {
           "v": "wPsYeohtE8E",
@@ -2114,6 +2117,7 @@
           "lag": 269
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2127,7 +2131,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-13T20:20:46.304Z",
+      "checked": "2026-12-14T09:09:25.620Z",
       "stale": true,
       "history": [
         {
