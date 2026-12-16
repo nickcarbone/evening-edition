@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T03:11:23.413Z",
-  "lastFull": "2026-12-16T03:11:23.413Z",
+  "generated": "2026-12-16T14:50:55.252Z",
+  "lastFull": "2026-12-16T14:50:55.252Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -8,12 +8,12 @@
         "videoId": "uDHOhAvw-JM",
         "title": "JORNAL DA CULTURA | Ibaneis Rocha, ex-governador do DF, é alvo de operação da PF | 15/12/2026",
         "published": "2026-12-15T23:55:11.000Z",
-        "duration": 3981,
+        "duration": 3193,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -62,21 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "78NvTGXaKF0",
-        "title": "Noticias Caracol | Emisión central fin de semana (13 de diciembre de 2026)",
-        "published": "2026-12-14T02:51:14.000Z",
-        "duration": 3525,
+        "videoId": "-tkvP1gGprk",
+        "title": "Noticias Caracol | Emisión central (15 de diciembre de 2026)",
+        "published": "2026-12-16T03:47:02.000Z",
+        "duration": 2914,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "stale": true,
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
-        {
-          "v": "-t7awkmYAF0",
-          "lag": 131
-        },
         {
           "v": "3_GjNNghbDs",
           "lag": 131
@@ -112,28 +107,28 @@
         {
           "v": "78NvTGXaKF0",
           "lag": 171
+        },
+        {
+          "v": "-tkvP1gGprk",
+          "lag": 227
         }
       ],
       "delivery": "posted",
-      "readyAfter": 175
+      "readyAfter": 190
     },
     "nmas": {
       "latest": {
-        "videoId": "ve6tJLo2LgA",
-        "title": "EN VIVO: Levantan contingencia ambiental en el Valle de México | En Punto - 9 de Diciembre 2026",
-        "published": "2026-12-10T04:28:23.000Z",
-        "duration": 2253,
+        "videoId": "le9GcElIzmo",
+        "title": "EN VIVO: Desacuerdos globales marcan el final del G-20 | En Punto - 15 de Diciembre 2026",
+        "published": "2026-12-16T04:28:15.000Z",
+        "duration": 2244,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "stale": true,
+      "checked": "2026-12-16T14:50:55.252Z",
+      "observedLocal": "22:28",
       "history": [
-        {
-          "v": "o3Ll0eroajo",
-          "lag": -1
-        },
         {
           "v": "nnRyJt8bBjc",
           "lag": -2
@@ -169,29 +164,27 @@
         {
           "v": "ve6tJLo2LgA",
           "lag": -2
+        },
+        {
+          "v": "le9GcElIzmo",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "kompas": {
       "latest": {
-        "videoId": "42yaXQYF47E",
-        "title": "Helikopter TNI AD Jatuh di Bandung, 2 Orang Meninggal | KOMPAS PETANG",
-        "published": "2026-12-13T11:24:33.000Z",
-        "duration": 2943,
+        "videoId": "5GxtKFap5zE",
+        "title": "Kasus Makar Listyo Cs, Polisi Ungkap Grup WA 'Garda Melati' | KOMPAS PETANG",
+        "published": "2026-12-16T12:00:38.000Z",
+        "duration": 4307,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "stale": true,
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
-        {
-          "v": "lFRNbIPsddk",
-          "lag": 120
-        },
         {
           "v": "Yh-wq-4uqX0",
           "lag": 121
@@ -227,6 +220,10 @@
         {
           "v": "UPoDkKsSYBE",
           "lag": -60
+        },
+        {
+          "v": "5GxtKFap5zE",
+          "lag": 121
         }
       ],
       "delivery": "posted",
@@ -234,20 +231,16 @@
     },
     "tvb": {
       "latest": {
-        "videoId": "yiGp-I8-TgE",
-        "title": "無綫TVB六點半新聞報道｜G20峰會｜習近平指應對貿易失衡應擴大合作 非實施保護主義｜華裔廚師遇襲亡｜17歲被告否認謀殺　檢方指三名被告所為「極端漠視人命」｜澳洲超市巨頭遭網絡攻擊令供應鏈與訂單受阻",
-        "published": "2026-12-15T10:43:42.000Z",
-        "duration": 1952,
+        "videoId": "hyP-eT9CY_g",
+        "title": "無綫TVB六點半新聞報道｜G20峰會｜美國發表《多拉爾宣言》沒直接談俄烏戰事　特朗普拒過度規管AI｜特朗普承認輝達對美國經濟造成損害　大行對美股前景轉趨審慎｜中國日本領導人一年多以來最長公開交談｜",
+        "published": "2026-12-16T10:46:46.000Z",
+        "duration": 1959,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
-        {
-          "v": "wVY_y_12Z3A",
-          "lag": 17
-        },
         {
           "v": "3CDuFz6yQms",
           "lag": 22
@@ -283,6 +276,10 @@
         {
           "v": "yiGp-I8-TgE",
           "lag": 14
+        },
+        {
+          "v": "hyP-eT9CY_g",
+          "lag": 17
         }
       ],
       "delivery": "posted",
@@ -290,21 +287,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "mzHafpdrFk8",
-        "title": "TV Patrol Playback North America | December 15, 2026",
-        "published": "2026-12-16T01:30:11.000Z",
-        "duration": 3100,
+        "videoId": "FpvvYzl_Kjc",
+        "title": "TV Patrol Playback | December 16, 2026",
+        "published": "2026-12-16T12:59:46.000Z",
+        "duration": 3748,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-16T14:50:55.252Z",
+      "observedLocal": "20:59",
       "history": [
-        {
-          "v": "E9hEfjGxbHo",
-          "lag": 420
-        },
         {
           "v": "zOii0-RUaiI",
           "lag": -9
@@ -340,6 +333,10 @@
         {
           "v": "mzHafpdrFk8",
           "lag": 900
+        },
+        {
+          "v": "FpvvYzl_Kjc",
+          "lag": 150
         }
       ],
       "delivery": "posted",
@@ -355,7 +352,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "VGPAHNzqMuM",
@@ -403,20 +400,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "lww9T1CFYe0",
-        "title": "20261215 公視晚間新聞 完整版（無網路版權內容除外）｜G20聚焦關稅、AI風險 「川習四會」本週三登場",
-        "published": "2026-12-15T12:38:49.000Z",
-        "duration": 3420,
+        "videoId": "bXvFRzJrB3w",
+        "title": "20261216 公視晚間新聞 完整版｜G20峰會落幕 川習四會晚宴會談2.5小時",
+        "published": "2026-12-16T12:39:56.000Z",
+        "duration": 3084,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
-        {
-          "v": "SmfgeAwGLFk",
-          "lag": 56
-        },
         {
           "v": "GtDQXf5Dom0",
           "lag": 107
@@ -452,6 +445,10 @@
         {
           "v": "lww9T1CFYe0",
           "lag": 99
+        },
+        {
+          "v": "bXvFRzJrB3w",
+          "lag": 100
         }
       ],
       "delivery": "posted",
@@ -467,7 +464,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "stale": true,
       "history": [
         {
@@ -516,21 +513,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "nam1WsU3b6c",
-        "title": "[풀영상] 뉴스9 : 여 “위헌·위법 반복…탄핵 불가피”·야 “민주화운동 세력이 시국선언 대상 전락”…헌재, 내일 첫 전체 회의 - 2026년 12월 13일(일) / KBS",
-        "published": "2026-12-13T11:57:31.000Z",
-        "duration": 1160,
+        "videoId": "Gkl8xBv5Ru8",
+        "title": "[풀영상] 뉴스9 : ‘조희대 탄핵’ 법원장 첫 ‘사의’…헌재, 내일 첫 평의 – 2026년 12월 16일(수) / KBS",
+        "published": "2026-12-16T11:57:47.000Z",
+        "duration": 3660,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "stale": true,
+      "checked": "2026-12-16T14:50:55.252Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "LZNRJKeofeI",
-          "lag": -3
-        },
         {
           "v": "_gMHtWbwevU",
           "lag": -2
@@ -566,29 +559,28 @@
         {
           "v": "nam1WsU3b6c",
           "lag": -2
+        },
+        {
+          "v": "Gkl8xBv5Ru8",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "KNxIZylxBxI",
-        "title": "Ibu Putera Adam Dakwa Doktor Akui Silap Bagi Ubat | Buletin Utama, 15 Disember 2026",
-        "published": "2026-12-15T11:55:33.000Z",
-        "duration": 3471,
+        "videoId": "Cr_RJ_Ke808",
+        "title": "Penahanan Devid Bongkar Sindiket Dadah Rentas Sempadan | Buletin Utama, 16 Disember 2026",
+        "published": "2026-12-16T11:56:12.000Z",
+        "duration": 3599,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "observedLocal": "19:55",
+      "checked": "2026-12-16T14:50:55.252Z",
+      "observedLocal": "19:56",
       "history": [
-        {
-          "v": "f9As3t1exrQ",
-          "lag": -3
-        },
         {
           "v": "BpiqLfseb7E",
           "lag": -2
@@ -624,6 +616,10 @@
         {
           "v": "KNxIZylxBxI",
           "lag": -4
+        },
+        {
+          "v": "Cr_RJ_Ke808",
+          "lag": -4
         }
       ],
       "delivery": "live",
@@ -631,20 +627,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "TH01_wal3R8",
-        "title": "TOLOnews - 6pm News - 15 Dec 2026 | گفت‌وگوی یوناما با قطر و سازمان همکاری اسلامی در مورد افغانستان",
-        "published": "2026-12-15T14:18:48.000Z",
-        "duration": 1179,
+        "videoId": "KvS6ckzPfVc",
+        "title": "TOLOnews - 6pm News - 16 Dec 2026 | سفیر ایتالیا بر بازگشت افغانستان به جامعه‌ی جهانی تاکید کرد",
+        "published": "2026-12-16T14:18:53.000Z",
+        "duration": 1205,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
-        {
-          "v": "W6AMH1eQj1s",
-          "lag": 57
-        },
         {
           "v": "nUG1OL-aOBg",
           "lag": 52
@@ -680,6 +672,10 @@
         {
           "v": "TH01_wal3R8",
           "lag": 49
+        },
+        {
+          "v": "KvS6ckzPfVc",
+          "lag": 49
         }
       ],
       "delivery": "posted",
@@ -695,7 +691,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "stale": true,
       "history": [
         {
@@ -753,7 +749,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "stale": true,
       "history": [
         {
@@ -811,8 +807,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "observedLocal": "21:55",
+      "checked": "2026-12-16T14:50:55.252Z",
+      "stale": true,
       "history": [
         {
           "v": "3dMKF_fnCCo",
@@ -855,6 +851,7 @@
           "lag": 55
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 90
     },
@@ -862,7 +859,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-16T03:11:23.413Z"
+        "checked": "2026-12-16T14:50:55.252Z"
       },
       "history": []
     },
@@ -876,7 +873,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "stale": true,
       "history": [
         {
@@ -934,7 +931,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -991,7 +988,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "CFimqHCrlbg",
@@ -1039,9 +1036,9 @@
     },
     "kan": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-16T03:11:23.413Z"
+        "checked": "2026-12-16T14:50:55.252Z"
       },
       "history": []
     },
@@ -1055,7 +1052,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1112,7 +1109,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "FpedmD3JlNs",
@@ -1168,7 +1165,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "swAYT6gUrcc",
@@ -1216,21 +1213,21 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "5LA7IBFFwO4",
-        "title": "Путина критикуют на G20. Россия наращивает войска в Калининграде? Дочь Путина охраняет система ПВО",
-        "published": "2026-12-15T15:00:22.000Z",
-        "duration": 3651,
+        "videoId": "5hGWAP8453Y",
+        "title": "Трамп требует выборов от Зеленского. Ответ ЕС на диверсии России. Встреча России, Украины и США",
+        "published": "2026-12-16T10:59:42.000Z",
+        "duration": 1517,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "observedLocal": "16:00",
+      "upcoming": {
+        "videoId": "2Gm8a3A5kAA",
+        "title": "Путин оправдывается за забытый гимн. Трамп критикует Зеленского. Продавцы уходят с маркетплейсов",
+        "scheduledStart": "2026-12-16T15:00:00Z"
+      },
+      "checked": "2026-12-16T14:50:55.252Z",
+      "observedLocal": "11:59",
       "history": [
-        {
-          "v": "bl6aQEd5eWg",
-          "lag": 1260
-        },
         {
           "v": "WUXT9OCejvw",
           "lag": 840
@@ -1266,6 +1263,10 @@
         {
           "v": "5LA7IBFFwO4",
           "lag": 1260
+        },
+        {
+          "v": "5hGWAP8453Y",
+          "lag": 1020
         }
       ],
       "delivery": "posted",
@@ -1281,7 +1282,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1332,7 +1333,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-16T03:11:23.413Z"
+        "checked": "2026-12-16T14:50:55.252Z"
       },
       "history": []
     },
@@ -1345,7 +1346,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1353,9 +1354,9 @@
     },
     "ert": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-16T03:11:23.413Z"
+        "checked": "2026-12-16T14:50:55.252Z"
       },
       "history": []
     },
@@ -1369,7 +1370,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "-Jgt0RQxxkI",
@@ -1424,9 +1425,13 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "observedLocal": "19:57",
+      "upcoming": {
+        "videoId": "7t7jhbq1PH8",
+        "title": "Le journal de 20h de France Télévisions - 16 décembre 2026",
+        "scheduledStart": "2026-12-16T18:57:00Z"
+      },
+      "checked": "2026-12-16T14:50:55.252Z",
+      "stale": true,
       "history": [
         {
           "v": "5g-OJvcPylk",
@@ -1482,7 +1487,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "hEKtVP9xE-g",
@@ -1532,7 +1537,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-16T03:11:23.413Z"
+        "checked": "2026-12-16T14:50:55.252Z"
       },
       "history": []
     },
@@ -1540,7 +1545,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-16T03:11:23.413Z"
+        "checked": "2026-12-16T14:50:55.252Z"
       },
       "history": []
     },
@@ -1554,7 +1559,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1611,7 +1616,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "5wd7J3lY7Kk",
@@ -1667,7 +1672,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1724,7 +1729,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1773,19 +1778,15 @@
     },
     "global": {
       "latest": {
-        "videoId": "RymsZVc5eXo",
-        "title": "Global National: Dec. 14, 2026 | Trump invites Putin, not Zelenskyy, to G20 meeting",
-        "published": "2026-12-15T03:00:08.000Z",
-        "duration": 1306,
-        "embeddable": true
-      },
-      "live": {
         "videoId": "SkhiJTHEw_k",
         "title": "Global National: Dec. 15, 2026 | How to prepare for mass digital disruptions",
-        "start": "2026-12-16T03:00:07Z"
+        "published": "2026-12-16T03:00:07.000Z",
+        "duration": 1343,
+        "embeddable": true
       },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1842,7 +1843,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "17:39",
       "history": [
         {
@@ -1899,7 +1900,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "fuU6e8jWpzQ",
@@ -1955,7 +1956,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "5ojWi-2G6MY",
@@ -2011,7 +2012,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "history": [
         {
           "v": "oAFuc_4b-MM",
@@ -2059,21 +2060,21 @@
     },
     "telemundo": {
       "latest": {
-        "videoId": "Y3G_D6G4wOk",
-        "title": "Las noticias de la noche, lunes 14 de diciembre de 2026 | Noticias Telemundo",
-        "published": "2026-12-15T03:59:14.000Z",
-        "duration": 1557,
+        "videoId": "rPslaPBogy4",
+        "title": "Las noticias de la noche, martes 15 de diciembre de 2026 | Noticias Telemundo",
+        "published": "2026-12-16T03:59:16.000Z",
+        "duration": 1558,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-16T03:11:23.413Z",
-      "stale": true,
+      "upcoming": {
+        "videoId": "JUNvx_Drag8",
+        "title": "EN VIVO: Las noticias de la noche, miércoles 16 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-17T04:00:00Z"
+      },
+      "checked": "2026-12-16T14:50:55.252Z",
+      "observedLocal": "22:59",
       "history": [
-        {
-          "v": "8ifCBhmMSD8",
-          "lag": 269
-        },
         {
           "v": "Ae00x6QDPLI",
           "lag": 269
@@ -2109,9 +2110,12 @@
         {
           "v": "Y3G_D6G4wOk",
           "lag": 269
+        },
+        {
+          "v": "rPslaPBogy4",
+          "lag": 269
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2129,7 +2133,7 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-16T23:00:00Z"
       },
-      "checked": "2026-12-16T03:11:23.413Z",
+      "checked": "2026-12-16T14:50:55.252Z",
       "observedLocal": "19:59",
       "history": [
         {
