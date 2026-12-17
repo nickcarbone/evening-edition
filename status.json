@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T10:31:05.769Z",
-  "lastFull": "2026-12-17T10:31:05.769Z",
+  "generated": "2026-12-17T16:55:55.427Z",
+  "lastFull": "2026-12-17T16:55:55.427Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -8,12 +8,12 @@
         "videoId": "7T1WzC1OHjk",
         "title": "JORNAL DA CULTURA | Chuva forte e alagamentos travam capital paulista | 16/12/2026",
         "published": "2026-12-16T23:55:11.000Z",
-        "duration": 4016,
+        "duration": 3145,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "5_bhZz9LJ8s",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -175,21 +175,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "5GxtKFap5zE",
-        "title": "Kasus Makar Listyo Cs, Polisi Ungkap Grup WA 'Garda Melati' | KOMPAS PETANG",
-        "published": "2026-12-16T12:00:38.000Z",
-        "duration": 4307,
+        "videoId": "znXQCZeEh8E",
+        "title": "Kasus Suket Gibran, 3 Kader PDI-P Diperiksa Soal Pilkada Solo 2020 | KOMPAS PETANG",
+        "published": "2026-12-17T12:15:36.000Z",
+        "duration": 4324,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
-      "stale": true,
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
-        {
-          "v": "Yh-wq-4uqX0",
-          "lag": 121
-        },
         {
           "v": "De1aM3PW2JM",
           "lag": 106
@@ -225,27 +220,27 @@
         {
           "v": "5GxtKFap5zE",
           "lag": 121
+        },
+        {
+          "v": "znXQCZeEh8E",
+          "lag": 136
         }
       ],
       "delivery": "posted",
-      "readyAfter": 135
+      "readyAfter": 140
     },
     "tvb": {
       "latest": {
-        "videoId": "hyP-eT9CY_g",
-        "title": "無綫TVB六點半新聞報道｜G20峰會｜美國發表《多拉爾宣言》沒直接談俄烏戰事　特朗普拒過度規管AI｜特朗普承認輝達對美國經濟造成損害　大行對美股前景轉趨審慎｜中國日本領導人一年多以來最長公開交談｜",
-        "published": "2026-12-16T10:46:46.000Z",
-        "duration": 1959,
+        "videoId": "SOTWoYuH96Q",
+        "title": "無綫TVB六點半新聞報道｜菲律賓參議院表決通過彈劾案 副總統薩拉被定罪免職無法參選下屆總統｜日本安保三文件料周五內閣會議通過 文件新設條目寫入中國俄羅斯朝鮮核武動向｜美國國會通過法案加快對台灣軍售流程",
+        "published": "2026-12-17T11:19:19.000Z",
+        "duration": 1882,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
-        {
-          "v": "3CDuFz6yQms",
-          "lag": 22
-        },
         {
           "v": "MGKfr560HiM",
           "lag": 30
@@ -281,32 +276,28 @@
         {
           "v": "hyP-eT9CY_g",
           "lag": 17
+        },
+        {
+          "v": "SOTWoYuH96Q",
+          "lag": 49
         }
       ],
       "delivery": "posted",
-      "readyAfter": 30
+      "readyAfter": 35
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "p8Sj674fhWs",
-        "title": "TV Patrol Playback North America | December 16, 2026",
-        "published": "2026-12-17T01:30:06.000Z",
-        "duration": 3748,
+        "videoId": "h278YAqGCwU",
+        "title": "TV Patrol Playback | December 17, 2026",
+        "published": "2026-12-17T12:44:32.000Z",
+        "duration": 4288,
         "embeddable": true
       },
-      "live": {
-        "videoId": "CPhTOXPbL_o",
-        "title": "LIVE: TV Patrol Livestream | December 17, 2026 Full Episode",
-        "start": "2026-12-17T10:18:35Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
-      "stale": true,
+      "checked": "2026-12-17T16:55:55.427Z",
+      "observedLocal": "20:44",
       "history": [
-        {
-          "v": "3KZEb2DpTtY",
-          "lag": 900
-        },
         {
           "v": "IILR5_SVld8",
           "lag": null
@@ -342,6 +333,10 @@
         {
           "v": "CPhTOXPbL_o",
           "lag": -11
+        },
+        {
+          "v": "h278YAqGCwU",
+          "lag": 135
         }
       ],
       "delivery": "posted",
@@ -357,7 +352,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "N9Ifc6OPvTo",
@@ -405,20 +400,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "bXvFRzJrB3w",
-        "title": "20261216 公視晚間新聞 完整版｜G20峰會落幕 川習四會晚宴會談2.5小時",
-        "published": "2026-12-16T12:39:56.000Z",
-        "duration": 3084,
+        "videoId": "QmWThGmz9S8",
+        "title": "20261217 公視晚間新聞 完整版（無網路版權內容除外）｜央行宣布明起升息半碼 終結自2024年以來「連10凍」",
+        "published": "2026-12-17T12:42:34.000Z",
+        "duration": 3420,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
-        {
-          "v": "GtDQXf5Dom0",
-          "lag": 107
-        },
         {
           "v": "Tsx42Xj_bIk",
           "lag": 104
@@ -454,6 +445,10 @@
         {
           "v": "bXvFRzJrB3w",
           "lag": 100
+        },
+        {
+          "v": "QmWThGmz9S8",
+          "lag": 103
         }
       ],
       "delivery": "posted",
@@ -461,25 +456,17 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "WHIAIni9xZA",
-        "title": "ข่าวค่ำ | 14 ธ.ค. 69",
-        "published": "2026-12-14T10:59:57.000Z",
-        "duration": 8876,
+        "videoId": "bolKUc27Wx4",
+        "title": "ข่าวค่ำ | 17 ธ.ค. 69",
+        "published": "2026-12-17T10:59:57.000Z",
+        "duration": 10237,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "bolKUc27Wx4",
-        "title": "🔴 [Live] ข่าวค่ำ | 17 ธ.ค. 69",
-        "scheduledStart": "2026-12-17T11:00:00Z"
-      },
-      "checked": "2026-12-17T10:31:05.769Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2026-12-17T16:55:55.427Z",
+      "observedLocal": "17:59",
       "history": [
-        {
-          "v": "6n5XAJGByqw",
-          "lag": 0
-        },
         {
           "v": "6pw74gl4kww",
           "lag": 1
@@ -515,6 +502,10 @@
         {
           "v": "WHIAIni9xZA",
           "lag": 0
+        },
+        {
+          "v": "bolKUc27Wx4",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -522,21 +513,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "Gkl8xBv5Ru8",
-        "title": "[풀영상] 뉴스9 : ‘조희대 탄핵’ 법원장 첫 ‘사의’…헌재, 내일 첫 평의 – 2026년 12월 16일(수) / KBS",
-        "published": "2026-12-16T11:57:47.000Z",
-        "duration": 2658,
+        "videoId": "B0pk7NMk7rU",
+        "title": "[풀영상] 뉴스9 : ‘권한대행 직무 범위’ 논의…부장판사도 ‘탄핵 항의’ 사표 – 2026년 12월 17일(목) / KBS",
+        "published": "2026-12-17T11:58:25.000Z",
+        "duration": 2783,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
-      "stale": true,
+      "checked": "2026-12-17T16:55:55.427Z",
+      "observedLocal": "20:58",
       "history": [
-        {
-          "v": "_gMHtWbwevU",
-          "lag": -2
-        },
         {
           "v": "7x4zGuwsx6Q",
           "lag": -2
@@ -572,29 +559,28 @@
         {
           "v": "Gkl8xBv5Ru8",
           "lag": -2
+        },
+        {
+          "v": "B0pk7NMk7rU",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "Cr_RJ_Ke808",
-        "title": "Penahanan Devid Bongkar Sindiket Dadah Rentas Sempadan | Buletin Utama, 16 Disember 2026",
-        "published": "2026-12-16T11:56:12.000Z",
-        "duration": 3599,
+        "videoId": "XP1mkiHA1pw",
+        "title": "Perdana Menteri Sahkan Ada Cubaan Tebuk Atap Jatuhkan Kerajaan | Buletin Utama, 17 Disember 2026",
+        "published": "2026-12-17T11:57:10.000Z",
+        "duration": 3622,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
-      "observedLocal": "19:56",
+      "checked": "2026-12-17T16:55:55.427Z",
+      "observedLocal": "19:57",
       "history": [
-        {
-          "v": "BpiqLfseb7E",
-          "lag": -2
-        },
         {
           "v": "7_qM1YsBpo4",
           "lag": -4
@@ -630,6 +616,10 @@
         {
           "v": "Cr_RJ_Ke808",
           "lag": -4
+        },
+        {
+          "v": "XP1mkiHA1pw",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -637,20 +627,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "KvS6ckzPfVc",
-        "title": "TOLOnews - 6pm News - 16 Dec 2026 | سفیر ایتالیا بر بازگشت افغانستان به جامعه‌ی جهانی تاکید کرد",
-        "published": "2026-12-16T14:18:53.000Z",
-        "duration": 1205,
+        "videoId": "54tJF8asQ04",
+        "title": "TOLOnews - 6pm News - 17 Dec 2026 | انتقاد انتونیو گوترش از بمباران پاکستان بر افغانستان",
+        "published": "2026-12-17T14:47:32.000Z",
+        "duration": 1102,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
-        {
-          "v": "nUG1OL-aOBg",
-          "lag": 52
-        },
         {
           "v": "5VQGXWS1Wvg",
           "lag": 53
@@ -686,10 +672,14 @@
         {
           "v": "KvS6ckzPfVc",
           "lag": 49
+        },
+        {
+          "v": "54tJF8asQ04",
+          "lag": 78
         }
       ],
       "delivery": "posted",
-      "readyAfter": 60
+      "readyAfter": 65
     },
     "btv": {
       "latest": {
@@ -701,7 +691,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "stale": true,
       "history": [
         {
@@ -751,21 +741,16 @@
     },
     "kz24": {
       "latest": {
-        "videoId": "dO_vnR31CxU",
-        "title": "16 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2026-12-16T15:04:02.000Z",
-        "duration": 1785,
+        "videoId": "ENOQVbQF8HY",
+        "title": "17 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2026-12-17T16:03:24.000Z",
+        "duration": 2867,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
-      "stale": true,
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
-        {
-          "v": "fMvSHp8IxRQ",
-          "lag": 72
-        },
         {
           "v": "9uKpS5jSt7E",
           "lag": 107
@@ -801,11 +786,14 @@
         {
           "v": "dO_vnR31CxU",
           "lag": 64
+        },
+        {
+          "v": "ENOQVbQF8HY",
+          "lag": 123
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 110
+      "readyAfter": 125
     },
     "geo": {
       "latest": {
@@ -815,15 +803,15 @@
         "duration": 1304,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "A8i0d5tfH9I",
+        "title": "Great News regarding Petrol Subsidy | 9PM Headlines Geo News (17 Dec 2026)",
+        "start": "2026-12-17T16:54:45Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "stale": true,
       "history": [
-        {
-          "v": "3dMKF_fnCCo",
-          "lag": 90
-        },
         {
           "v": "hEcRyQ1DALw",
           "lag": 71
@@ -859,17 +847,20 @@
         {
           "v": "AcDHa-9VqS8",
           "lag": 55
+        },
+        {
+          "v": "A8i0d5tfH9I",
+          "lag": 55
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 90
+      "readyAfter": 85
     },
     "trt": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-17T10:31:05.769Z"
+        "checked": "2026-12-17T16:55:55.427Z"
       },
       "history": []
     },
@@ -883,7 +874,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "stale": true,
       "history": [
         {
@@ -941,7 +932,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -998,7 +989,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "JImQrTAmItU",
@@ -1048,7 +1039,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-17T10:31:05.769Z"
+        "checked": "2026-12-17T16:55:55.427Z"
       },
       "history": []
     },
@@ -1062,7 +1053,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1119,7 +1110,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "_eQsZVjpgDU",
@@ -1175,7 +1166,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "GWlkvnML7kA",
@@ -1223,21 +1214,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "2Gm8a3A5kAA",
-        "title": "Путин оправдывается за забытый гимн. Трамп критикует Зеленского. Продавцы уходят с маркетплейсов",
-        "published": "2026-12-16T15:00:42.000Z",
-        "duration": 3781,
+        "videoId": "gnlQpPA9feA",
+        "title": "Лукашенко об «Орешнике»: Я нажму. Путин выступил перед Минобороны. Тайный джет Абрамовича",
+        "published": "2026-12-17T15:00:37.000Z",
+        "duration": 3600,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "16:00",
       "history": [
-        {
-          "v": "h57ovcG0wG0",
-          "lag": 780
-        },
         {
           "v": "ziob-XMpVY4",
           "lag": 1260
@@ -1273,6 +1260,10 @@
         {
           "v": "2Gm8a3A5kAA",
           "lag": 1261
+        },
+        {
+          "v": "gnlQpPA9feA",
+          "lag": 1261
         }
       ],
       "delivery": "posted",
@@ -1288,7 +1279,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1339,7 +1330,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-17T10:31:05.769Z"
+        "checked": "2026-12-17T16:55:55.427Z"
       },
       "history": []
     },
@@ -1352,7 +1343,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1362,7 +1353,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-17T10:31:05.769Z"
+        "checked": "2026-12-17T16:55:55.427Z"
       },
       "history": []
     },
@@ -1376,7 +1367,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "G_aOTCE3R3g",
@@ -1431,12 +1422,8 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "8iS1TMyAGnY",
-        "title": "Le journal de 20h de France Télévisions - 17 Dec 2026",
-        "scheduledStart": "2026-12-17T18:57:00Z"
-      },
-      "checked": "2026-12-17T10:31:05.769Z",
+      "upcoming": null,
+      "checked": "2026-12-17T16:55:55.427Z",
       "stale": true,
       "history": [
         {
@@ -1480,6 +1467,7 @@
           "lag": -3
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1493,7 +1481,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "fssYKRDP8dI",
@@ -1543,7 +1531,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-17T10:31:05.769Z"
+        "checked": "2026-12-17T16:55:55.427Z"
       },
       "history": []
     },
@@ -1551,7 +1539,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-17T10:31:05.769Z"
+        "checked": "2026-12-17T16:55:55.427Z"
       },
       "history": []
     },
@@ -1565,7 +1553,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "19:00",
       "history": [
         {
@@ -1622,7 +1610,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "lM7VSGjWwG8",
@@ -1678,7 +1666,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1735,7 +1723,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "21:59",
       "history": [
         {
@@ -1792,7 +1780,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1849,7 +1837,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "17:37",
       "history": [
         {
@@ -1906,7 +1894,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "eMrvezMOoX4",
@@ -1962,7 +1950,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "sJ7CudLTwcU",
@@ -2018,7 +2006,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "checked": "2026-12-17T16:55:55.427Z",
       "history": [
         {
           "v": "AHT0jQDH8nM",
@@ -2073,8 +2061,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-17T10:31:05.769Z",
+      "upcoming": {
+        "videoId": "7-HM-l1k-Ek",
+        "title": "EN VIVO: Las noticias de la noche, jueves 17 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-18T04:00:00Z"
+      },
+      "checked": "2026-12-17T16:55:55.427Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2130,13 +2122,9 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "cwHXkf1ogpM",
-        "title": "TELENOCHE ¡EN VIVO!",
-        "scheduledStart": "2026-12-17T23:00:00Z"
-      },
-      "checked": "2026-12-17T10:31:05.769Z",
-      "observedLocal": "19:59",
+      "upcoming": null,
+      "checked": "2026-12-17T16:55:55.427Z",
+      "stale": true,
       "history": [
         {
           "v": "jp7Ui3xGswY",
@@ -2179,6 +2167,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
