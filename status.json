@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T14:23:02.859Z",
-  "lastFull": "2026-12-18T14:23:02.859Z",
+  "generated": "2026-12-18T19:15:27.102Z",
+  "lastFull": "2026-12-18T19:15:27.102Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -12,8 +12,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "upcoming": {
+        "videoId": "j4wYf5SbfBA",
+        "title": "JORNAL DA CULTURA | 18/12/2026",
+        "scheduledStart": "2026-12-19T00:00:00Z"
+      },
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +74,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "FS_JhMcyVfs",
@@ -126,7 +130,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -183,7 +187,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "stale": true,
       "history": [
         {
@@ -240,7 +244,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "vXBRTLTyn8Y",
@@ -296,7 +300,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "20:30",
       "history": [
         {
@@ -353,7 +357,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "o7lHeKGvGoY",
@@ -409,7 +413,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "00q6yBmodKQ",
@@ -465,7 +469,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "19:18",
       "history": [
         {
@@ -522,7 +526,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "20:57",
       "history": [
         {
@@ -579,7 +583,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -628,21 +632,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "qQWO3mBd-JA",
+        "videoId": "0cHMc-xrfI4",
         "title": "TOLOnews - 6pm News - 18 Dec 2026 | ایران: به‌رسمیت‌شناختن ا.ا نیازمند طی مراحل سیاسی و حقوقی است",
-        "published": "2026-12-18T13:30:34.000Z",
-        "duration": 1821,
+        "published": "2026-12-18T14:27:59.000Z",
+        "duration": 1113,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
-      "observedLocal": "18:00",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
-        {
-          "v": "wp93_5wgVMM",
-          "lag": 51
-        },
         {
           "v": "z0yaCz4eSHs",
           "lag": 53
@@ -678,6 +677,10 @@
         {
           "v": "qQWO3mBd-JA",
           "lag": 1
+        },
+        {
+          "v": "0cHMc-xrfI4",
+          "lag": 58
         }
       ],
       "delivery": "posted",
@@ -693,7 +696,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "stale": true,
       "history": [
         {
@@ -751,7 +754,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "stale": true,
       "history": [
         {
@@ -801,21 +804,17 @@
     },
     "geo": {
       "latest": {
-        "videoId": "A8i0d5tfH9I",
-        "title": "Great News regarding Petrol Subsidy | 9PM Headlines Geo News (17 Dec 2026)",
-        "published": "2026-12-17T16:54:45.000Z",
-        "duration": 1266,
+        "videoId": "tW93kpkyd7Q",
+        "title": "Iranian FM Abbas Araghchi's Statement..!! | 9PM Headlines Geo News (18 Dec 2026)",
+        "published": "2026-12-18T16:48:14.000Z",
+        "duration": 1228,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
-      "stale": true,
+      "checked": "2026-12-18T19:15:27.102Z",
+      "observedLocal": "21:48",
       "history": [
-        {
-          "v": "hEcRyQ1DALw",
-          "lag": 71
-        },
         {
           "v": "2ZYcE9FVjmE",
           "lag": 46
@@ -851,9 +850,12 @@
         {
           "v": "A8i0d5tfH9I",
           "lag": 55
+        },
+        {
+          "v": "tW93kpkyd7Q",
+          "lag": 48
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 85
     },
@@ -861,7 +863,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-18T14:23:02.859Z"
+        "checked": "2026-12-18T19:15:27.102Z"
       },
       "history": []
     },
@@ -875,7 +877,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "stale": true,
       "history": [
         {
@@ -925,21 +927,17 @@
     },
     "tvr": {
       "latest": {
-        "videoId": "hKVKNLrsRuY",
-        "title": "TeleJURNAL 19 | România a dejucat mai multe tentative de sabotaj, coordonate din Rusia",
-        "published": "2026-12-17T16:59:09.000Z",
-        "duration": 2273,
+        "videoId": "k-CIXFxZMqw",
+        "title": "TeleJURNAL 19 | Creșterea salariului minim brut la 4.600 de lei, de la 1 iulie 2027",
+        "published": "2026-12-18T16:59:16.000Z",
+        "duration": 2203,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "18:59",
       "history": [
-        {
-          "v": "YFTODQGZNOI",
-          "lag": -1
-        },
         {
           "v": "8saSodTk6U8",
           "lag": -1
@@ -975,6 +973,10 @@
         {
           "v": "hKVKNLrsRuY",
           "lag": -1
+        },
+        {
+          "v": "k-CIXFxZMqw",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -990,7 +992,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "X3iov4FB-yc",
@@ -1040,27 +1042,23 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-18T14:23:02.859Z"
+        "checked": "2026-12-18T19:15:27.102Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "OTxJE8KPSwg",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ታኅሣሥ 08/2019 ዓ.ም",
-        "published": "2026-12-17T16:59:58.000Z",
-        "duration": 3087,
+        "videoId": "rQVwyBq8ZCA",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ታኅሣሥ 09/2019 ዓ.ም  ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-12-18T16:59:47.000Z",
+        "duration": 3425,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "19:59",
       "history": [
-        {
-          "v": "MbRKY7nXa-4",
-          "lag": 0
-        },
         {
           "v": "_V2BM7ePXOI",
           "lag": 0
@@ -1096,6 +1094,10 @@
         {
           "v": "OTxJE8KPSwg",
           "lag": 0
+        },
+        {
+          "v": "rQVwyBq8ZCA",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1103,20 +1105,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "_VFtJwEPbUs",
-        "title": "Iindaba zesiXhosa @19H00 | 17 December 2026",
-        "published": "2026-12-17T17:55:45.000Z",
-        "duration": 1303,
+        "videoId": "cP8V-0dh1Pg",
+        "title": "Izindaba zesiZulu @19H00 l 18 December 2026",
+        "published": "2026-12-18T17:49:43.000Z",
+        "duration": 1273,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
-        {
-          "v": "Fy_zHgmfiGU",
-          "lag": 65
-        },
         {
           "v": "Vu8e2f23Txw",
           "lag": 47
@@ -1152,6 +1150,10 @@
         {
           "v": "_VFtJwEPbUs",
           "lag": 56
+        },
+        {
+          "v": "cP8V-0dh1Pg",
+          "lag": 50
         }
       ],
       "delivery": "posted",
@@ -1167,7 +1169,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "dYktlFD0ZUE",
@@ -1215,25 +1217,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "nP5K7jgq6r8",
-        "title": "Белоусов завысил успехи армии в 75 раз. Тимберлейк подвергся насилию в детстве. Скрытая безработица",
-        "published": "2026-12-18T10:59:24.000Z",
-        "duration": 1715,
+        "videoId": "46jglRs_qB4",
+        "title": "Путин злится из-за конфуза. Стыд на G20: Кремль топит Трампа. Интернет будут добивать",
+        "published": "2026-12-18T14:59:42.000Z",
+        "duration": 5579,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "46jglRs_qB4",
-        "title": "Путина спасают от конфуза. Стыд на G20: Кремль топит Трампа. Интернет будут добивать",
-        "scheduledStart": "2026-12-18T15:00:00Z"
-      },
-      "checked": "2026-12-18T14:23:02.859Z",
-      "observedLocal": "11:59",
+      "upcoming": null,
+      "checked": "2026-12-18T19:15:27.102Z",
+      "observedLocal": "15:59",
       "history": [
-        {
-          "v": "LZ72RseodSE",
-          "lag": 1020
-        },
         {
           "v": "argcTUsW2ww",
           "lag": 1260
@@ -1269,6 +1263,10 @@
         {
           "v": "nP5K7jgq6r8",
           "lag": 1019
+        },
+        {
+          "v": "46jglRs_qB4",
+          "lag": 1260
         }
       ],
       "delivery": "posted",
@@ -1284,7 +1282,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "19:27",
       "history": [
         {
@@ -1335,7 +1333,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-18T14:23:02.859Z"
+        "checked": "2026-12-18T19:15:27.102Z"
       },
       "history": []
     },
@@ -1348,7 +1346,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1358,7 +1356,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-18T14:23:02.859Z"
+        "checked": "2026-12-18T19:15:27.102Z"
       },
       "history": []
     },
@@ -1372,7 +1370,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "0WVZK2ttBcQ",
@@ -1426,15 +1424,15 @@
         "duration": 3688,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "tBy8tsGKvbo",
+        "title": "Le journal de 20h de France Télévisions - 18 décembre 2026",
+        "start": "2026-12-18T18:57:22Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "stale": true,
       "history": [
-        {
-          "v": "eQxYV8emhKo",
-          "lag": -3
-        },
         {
           "v": "F-Djsm02_qQ",
           "lag": -3
@@ -1470,9 +1468,12 @@
         {
           "v": "8iS1TMyAGnY",
           "lag": -3
+        },
+        {
+          "v": "tBy8tsGKvbo",
+          "lag": -3
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1486,7 +1487,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "gSNsdfVMats",
@@ -1536,7 +1537,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-18T14:23:02.859Z"
+        "checked": "2026-12-18T19:15:27.102Z"
       },
       "history": []
     },
@@ -1544,7 +1545,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-18T14:23:02.859Z"
+        "checked": "2026-12-18T19:15:27.102Z"
       },
       "history": []
     },
@@ -1556,15 +1557,15 @@
         "duration": 3530,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "OQszN9bsgC4",
+        "title": "LIVE: News360; Accra Sports Stadium Prepares To Host NDC Delegates || 18-12-2026",
+        "start": "2026-12-18T19:01:21Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "19:01",
       "history": [
-        {
-          "v": "jT3KSNCYD5c",
-          "lag": 1
-        },
         {
           "v": "QN_iwIWnKTc",
           "lag": 11
@@ -1600,6 +1601,10 @@
         {
           "v": "-P_MI7ftAlk",
           "lag": 1
+        },
+        {
+          "v": "OQszN9bsgC4",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -1615,7 +1620,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "DAfJ00lPuFk",
@@ -1671,7 +1676,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "13:00",
       "history": [
         {
@@ -1728,8 +1733,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
-      "observedLocal": "21:54",
+      "checked": "2026-12-18T19:15:27.102Z",
+      "stale": true,
       "history": [
         {
           "v": "CoglrGHJxa8",
@@ -1772,6 +1777,7 @@
           "lag": -5
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1785,7 +1791,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1842,7 +1848,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "observedLocal": "17:33",
       "history": [
         {
@@ -1899,7 +1905,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "JLH7FSxCaGI",
@@ -1955,7 +1961,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "MjLQ_XZ1UqI",
@@ -2006,12 +2012,12 @@
         "videoId": "y69ErDKUrR8",
         "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 17, 2026",
         "published": "2026-12-18T03:00:27.000Z",
-        "duration": 1239,
+        "duration": 1222,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-18T14:23:02.859Z",
+      "checked": "2026-12-18T19:15:27.102Z",
       "history": [
         {
           "v": "dq_ke72z72s",
@@ -2066,13 +2072,9 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "2MZwjLQVpFQ",
-        "title": "EN VIVO: Las noticias de la noche, viernes 18 de diciembre de 2026 | Noticias Telemundo",
-        "scheduledStart": "2026-12-19T04:00:00Z"
-      },
-      "checked": "2026-12-18T14:23:02.859Z",
-      "observedLocal": "22:59",
+      "upcoming": null,
+      "checked": "2026-12-18T19:15:27.102Z",
+      "stale": true,
       "history": [
         {
           "v": "SIUm_PeP1RM",
@@ -2115,6 +2117,7 @@
           "lag": 269
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2127,13 +2130,9 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "Z6h-vcYfKHw",
-        "title": "TELENOCHE ¡EN VIVO!",
-        "scheduledStart": "2026-12-18T23:00:00Z"
-      },
-      "checked": "2026-12-18T14:23:02.859Z",
-      "observedLocal": "20:00",
+      "upcoming": null,
+      "checked": "2026-12-18T19:15:27.102Z",
+      "stale": true,
       "history": [
         {
           "v": "l_RA8P5tXB4",
@@ -2176,6 +2175,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
