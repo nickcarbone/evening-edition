@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T14:37:40.180Z",
-  "lastFull": "2026-12-19T14:37:40.180Z",
+  "generated": "2026-12-19T18:50:03.773Z",
+  "lastFull": "2026-12-19T18:50:03.773Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -17,7 +17,7 @@
         "title": "JORNAL DA CULTURA | Especial: Desafios para o próximo governo | 19/12/2026",
         "scheduledStart": "2026-12-20T00:00:00Z"
       },
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -74,7 +74,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "PJNBBXgaMRA",
@@ -130,7 +130,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -187,7 +187,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "GjCjIDQyZCs",
@@ -243,7 +243,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "nehJQX41y3A",
@@ -299,7 +299,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "stale": true,
       "history": [
         {
@@ -343,7 +343,6 @@
           "lag": 900
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 900
     },
@@ -357,7 +356,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "o7lHeKGvGoY",
@@ -413,7 +412,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "xGIwS24uGE0",
@@ -461,20 +460,16 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "ecSJ9srPxEw",
-        "title": "ข่าวค่ำ | 18 ธ.ค. 69",
-        "published": "2026-12-18T12:18:02.000Z",
-        "duration": 4570,
+        "videoId": "jCAODryRML0",
+        "title": "ข่าวค่ำ | 19 ธ.ค. 69",
+        "published": "2026-12-19T12:33:01.000Z",
+        "duration": 4330,
         "embeddable": true
       },
-      "live": {
-        "videoId": "jCAODryRML0",
-        "title": "🔴 [Live] ข่าวค่ำ | 19 ธ.ค. 69",
-        "start": "2026-12-19T12:33:01Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
-      "observedLocal": "19:18",
+      "checked": "2026-12-19T18:50:03.773Z",
+      "observedLocal": "19:33",
       "history": [
         {
           "v": "eaKZBpGTlYI",
@@ -530,7 +525,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "20:57",
       "history": [
         {
@@ -587,7 +582,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -644,7 +639,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "tsy9VAT5PyE",
@@ -700,7 +695,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "stale": true,
       "history": [
         {
@@ -750,21 +745,16 @@
     },
     "kz24": {
       "latest": {
-        "videoId": "ENOQVbQF8HY",
-        "title": "17 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2026-12-17T16:03:24.000Z",
-        "duration": 2867,
+        "videoId": "3uk30zX4Wak",
+        "title": "19 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2026-12-19T15:27:25.000Z",
+        "duration": 1839,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
-      "stale": true,
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
-        {
-          "v": "9uKpS5jSt7E",
-          "lag": 107
-        },
         {
           "v": "J1sNxdBvVXY",
           "lag": 109
@@ -800,29 +790,28 @@
         {
           "v": "ENOQVbQF8HY",
           "lag": 123
+        },
+        {
+          "v": "3uk30zX4Wak",
+          "lag": 87
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 125
     },
     "geo": {
       "latest": {
-        "videoId": "tW93kpkyd7Q",
-        "title": "Iranian FM Abbas Araghchi's Statement..!! | 9PM Headlines Geo News (18 Dec 2026)",
-        "published": "2026-12-18T16:48:14.000Z",
-        "duration": 1228,
+        "videoId": "-_3IO9RJXMA",
+        "title": "Govt fuel subsidy scheme to End..!! | 9PM Headlines Geo News (19 Dec 2026)",
+        "published": "2026-12-19T16:53:19.000Z",
+        "duration": 1190,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
-      "stale": true,
+      "checked": "2026-12-19T18:50:03.773Z",
+      "observedLocal": "21:53",
       "history": [
-        {
-          "v": "2ZYcE9FVjmE",
-          "lag": 46
-        },
         {
           "v": "adP1DT9qHdk",
           "lag": 65
@@ -858,17 +847,20 @@
         {
           "v": "tW93kpkyd7Q",
           "lag": 48
+        },
+        {
+          "v": "-_3IO9RJXMA",
+          "lag": 53
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 85
     },
     "trt": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-19T14:37:40.180Z"
+        "checked": "2026-12-19T18:50:03.773Z"
       },
       "history": []
     },
@@ -882,7 +874,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "stale": true,
       "history": [
         {
@@ -940,7 +932,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -997,7 +989,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "Rnli9yv4m60",
@@ -1047,27 +1039,23 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T14:37:40.180Z"
+        "checked": "2026-12-19T18:50:03.773Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "rQVwyBq8ZCA",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ታኅሣሥ 09/2019 ዓ.ም  ETV | EBC | EBCDOTSTREAM",
-        "published": "2026-12-18T16:59:47.000Z",
-        "duration": 3425,
+        "videoId": "CkEAwA_SrUo",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ታኅሣሥ 10/2019 ዓ.ም  ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-12-19T17:00:17.000Z",
+        "duration": 4377,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
-      "observedLocal": "19:59",
+      "checked": "2026-12-19T18:50:03.773Z",
+      "observedLocal": "20:00",
       "history": [
-        {
-          "v": "_V2BM7ePXOI",
-          "lag": 0
-        },
         {
           "v": "PvWDPZl_d1U",
           "lag": -1
@@ -1103,6 +1091,10 @@
         {
           "v": "rQVwyBq8ZCA",
           "lag": 0
+        },
+        {
+          "v": "CkEAwA_SrUo",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1110,20 +1102,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "cP8V-0dh1Pg",
-        "title": "Izindaba zesiZulu @19H00 l 18 December 2026",
-        "published": "2026-12-18T17:49:43.000Z",
-        "duration": 1273,
+        "videoId": "hcPMaRaJKzk",
+        "title": "Iindaba zesiXhosa @19H00 | 19 December 2026",
+        "published": "2026-12-19T17:53:02.000Z",
+        "duration": 1340,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
-        {
-          "v": "Vu8e2f23Txw",
-          "lag": 47
-        },
         {
           "v": "bzrqG7HJp-4",
           "lag": 56
@@ -1159,6 +1147,10 @@
         {
           "v": "cP8V-0dh1Pg",
           "lag": 50
+        },
+        {
+          "v": "hcPMaRaJKzk",
+          "lag": 53
         }
       ],
       "delivery": "posted",
@@ -1174,7 +1166,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "O-it2I3O4AM",
@@ -1222,25 +1214,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "tciqny0aQIg",
-        "title": "Мощная атака дронов на юг России. Герасимов: НАТО готовит блокаду Калининграда. Залужный в отставке",
-        "published": "2026-12-19T11:00:10.000Z",
-        "duration": 1701,
+        "videoId": "p8AHDNDG-gs",
+        "title": "Крупный пожар в центре Москвы. У Трампа проблемы с Конгрессом. Ветераны войны работают учителями",
+        "published": "2026-12-19T15:00:11.000Z",
+        "duration": 3270,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "p8AHDNDG-gs",
-        "title": "Крупный пожар в центре Москве. Ветераны войны работают учителями. У Трампа проблемы с Конгрессом",
-        "scheduledStart": "2026-12-19T15:00:00Z"
-      },
-      "checked": "2026-12-19T14:37:40.180Z",
-      "observedLocal": "12:00",
+      "upcoming": null,
+      "checked": "2026-12-19T18:50:03.773Z",
+      "observedLocal": "16:00",
       "history": [
-        {
-          "v": "4eUBaQ99H_k",
-          "lag": 541
-        },
         {
           "v": "5LA7IBFFwO4",
           "lag": 1260
@@ -1276,6 +1260,10 @@
         {
           "v": "tciqny0aQIg",
           "lag": 1020
+        },
+        {
+          "v": "p8AHDNDG-gs",
+          "lag": 1260
         }
       ],
       "delivery": "posted",
@@ -1291,7 +1279,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "19:27",
       "history": [
         {
@@ -1342,7 +1330,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T14:37:40.180Z"
+        "checked": "2026-12-19T18:50:03.773Z"
       },
       "history": []
     },
@@ -1355,7 +1343,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1365,7 +1353,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T14:37:40.180Z"
+        "checked": "2026-12-19T18:50:03.773Z"
       },
       "history": []
     },
@@ -1379,7 +1367,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "yN79Rk88WHI",
@@ -1434,12 +1422,8 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "ZUrygwsJNH0",
-        "title": "Le journal de 20h de France Télévisions - 19 décembre 2026",
-        "scheduledStart": "2026-12-19T18:57:00Z"
-      },
-      "checked": "2026-12-19T14:37:40.180Z",
+      "upcoming": null,
+      "checked": "2026-12-19T18:50:03.773Z",
       "stale": true,
       "history": [
         {
@@ -1483,6 +1467,7 @@
           "lag": -3
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1496,7 +1481,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "cW3btOyoK2U",
@@ -1546,7 +1531,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T14:37:40.180Z"
+        "checked": "2026-12-19T18:50:03.773Z"
       },
       "history": []
     },
@@ -1554,7 +1539,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-19T14:37:40.180Z"
+        "checked": "2026-12-19T18:50:03.773Z"
       },
       "history": []
     },
@@ -1568,7 +1553,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1625,7 +1610,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "DAfJ00lPuFk",
@@ -1681,7 +1666,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1738,7 +1723,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "21:58",
       "history": [
         {
@@ -1795,7 +1780,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1852,7 +1837,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "stale": true,
       "history": [
         {
@@ -1910,7 +1895,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "haSgOe5_kB8",
@@ -1966,7 +1951,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "a7yWTHs1vtM",
@@ -2022,7 +2007,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "history": [
         {
           "v": "CZKmXWeOTNw",
@@ -2078,7 +2063,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2135,7 +2120,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T14:37:40.180Z",
+      "checked": "2026-12-19T18:50:03.773Z",
       "observedLocal": "19:59",
       "history": [
         {
