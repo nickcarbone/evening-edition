@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T02:38:24.324Z",
-  "lastFull": "2026-12-19T02:38:24.324Z",
+  "generated": "2026-12-19T08:36:35.634Z",
+  "lastFull": "2026-12-19T08:36:35.634Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -62,20 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "ggANP01EZaE",
-        "title": "Noticias Caracol | Emisión central (17 de diciembre de 2026)",
-        "published": "2026-12-18T04:33:23.000Z",
-        "duration": 2074,
+        "videoId": "TQfO-y4LcPg",
+        "title": "Noticias Caracol | Emisión Central (18 de diciembre de 2026)",
+        "published": "2026-12-19T03:11:48.000Z",
+        "duration": 2864,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
-        {
-          "v": "FS_JhMcyVfs",
-          "lag": 143
-        },
         {
           "v": "PJNBBXgaMRA",
           "lag": 115
@@ -111,6 +107,10 @@
         {
           "v": "ggANP01EZaE",
           "lag": 273
+        },
+        {
+          "v": "TQfO-y4LcPg",
+          "lag": 192
         }
       ],
       "delivery": "posted",
@@ -118,21 +118,17 @@
     },
     "nmas": {
       "latest": {
-        "videoId": "4G6EhhI-QtM",
-        "title": "EN VIVO: Anulan veto de Trump sobre el caso Epstein | En Punto - 17 de Diciembre 2026",
-        "published": "2026-12-18T04:28:12.000Z",
-        "duration": 2244,
+        "videoId": "7Ax10Xx_mqA",
+        "title": "EN VIVO: Sentencia histórica contra Luigi Mangione | En Punto - 18 de Diciembre 2026",
+        "published": "2026-12-19T04:28:05.000Z",
+        "duration": 2380,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
-      "stale": true,
+      "checked": "2026-12-19T08:36:35.634Z",
+      "observedLocal": "22:28",
       "history": [
-        {
-          "v": "01K7Ib42hRo",
-          "lag": -2
-        },
         {
           "v": "BERp9HbdCaw",
           "lag": -2
@@ -168,9 +164,12 @@
         {
           "v": "4G6EhhI-QtM",
           "lag": -2
+        },
+        {
+          "v": "7Ax10Xx_mqA",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -184,7 +183,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "stale": true,
       "history": [
         {
@@ -228,6 +227,7 @@
           "lag": 136
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 140
     },
@@ -241,7 +241,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "vXBRTLTyn8Y",
@@ -297,7 +297,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "09:30",
       "history": [
         {
@@ -354,7 +354,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "o7lHeKGvGoY",
@@ -410,7 +410,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "00q6yBmodKQ",
@@ -466,7 +466,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "19:18",
       "history": [
         {
@@ -523,8 +523,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
-      "observedLocal": "20:57",
+      "checked": "2026-12-19T08:36:35.634Z",
+      "stale": true,
       "history": [
         {
           "v": "DvPeBcQBW-M",
@@ -567,6 +567,7 @@
           "lag": -3
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -580,7 +581,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -637,7 +638,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "z0yaCz4eSHs",
@@ -693,7 +694,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "stale": true,
       "history": [
         {
@@ -751,7 +752,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "stale": true,
       "history": [
         {
@@ -809,8 +810,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
-      "observedLocal": "21:48",
+      "checked": "2026-12-19T08:36:35.634Z",
+      "stale": true,
       "history": [
         {
           "v": "2ZYcE9FVjmE",
@@ -853,6 +854,7 @@
           "lag": 48
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 85
     },
@@ -860,7 +862,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-19T02:38:24.324Z"
+        "checked": "2026-12-19T08:36:35.634Z"
       },
       "history": []
     },
@@ -874,7 +876,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "stale": true,
       "history": [
         {
@@ -932,7 +934,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -989,7 +991,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "Rnli9yv4m60",
@@ -1037,9 +1039,9 @@
     },
     "kan": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-19T02:38:24.324Z"
+        "checked": "2026-12-19T08:36:35.634Z"
       },
       "history": []
     },
@@ -1053,7 +1055,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1110,7 +1112,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "Vu8e2f23Txw",
@@ -1166,7 +1168,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "O-it2I3O4AM",
@@ -1214,21 +1216,16 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "46jglRs_qB4",
-        "title": "Путин злится из-за конфуза. Стыд на G20: Кремль топит Трампа. Интернет будут добивать",
-        "published": "2026-12-18T14:59:42.000Z",
-        "duration": 5579,
+        "videoId": "8wvjAK5SjAs",
+        "title": "Ургант об Охлобыстине. Как отменили Собчак. Навка о Пескове. Путин гимнописец. Лебедев против женщин",
+        "published": "2026-12-19T04:00:36.000Z",
+        "duration": 5548,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
-      "observedLocal": "15:59",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
-        {
-          "v": "argcTUsW2ww",
-          "lag": 1260
-        },
         {
           "v": "M6gFxh_PDAY",
           "lag": null
@@ -1264,6 +1261,10 @@
         {
           "v": "46jglRs_qB4",
           "lag": 1260
+        },
+        {
+          "v": "8wvjAK5SjAs",
+          "lag": 601
         }
       ],
       "delivery": "posted",
@@ -1279,7 +1280,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "19:27",
       "history": [
         {
@@ -1330,7 +1331,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T02:38:24.324Z"
+        "checked": "2026-12-19T08:36:35.634Z"
       },
       "history": []
     },
@@ -1343,7 +1344,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1353,7 +1354,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T02:38:24.324Z"
+        "checked": "2026-12-19T08:36:35.634Z"
       },
       "history": []
     },
@@ -1367,7 +1368,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "yN79Rk88WHI",
@@ -1422,8 +1423,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "upcoming": {
+        "videoId": "ZUrygwsJNH0",
+        "title": "Le journal de 20h de France Télévisions - 19 décembre 2026",
+        "scheduledStart": "2026-12-19T18:57:00Z"
+      },
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1480,7 +1485,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "cW3btOyoK2U",
@@ -1530,7 +1535,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T02:38:24.324Z"
+        "checked": "2026-12-19T08:36:35.634Z"
       },
       "history": []
     },
@@ -1538,7 +1543,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-19T02:38:24.324Z"
+        "checked": "2026-12-19T08:36:35.634Z"
       },
       "history": []
     },
@@ -1552,7 +1557,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1609,7 +1614,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "DAfJ00lPuFk",
@@ -1665,7 +1670,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1722,7 +1727,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "21:58",
       "history": [
         {
@@ -1771,25 +1776,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "uwW7YM_qICs",
-        "title": "Global National: Dec. 17, 2026 | Congress overrides Trump's veto to release Epstein Files",
-        "published": "2026-12-18T03:00:10.000Z",
-        "duration": 1345,
+        "videoId": "cuReRka7yuA",
+        "title": "Global National: Dec. 18, 2026 | Supreme Court strikes down Quebec law allowing random police stops",
+        "published": "2026-12-19T03:00:09.000Z",
+        "duration": 1337,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "cuReRka7yuA",
-        "title": "Global National: Dec. 18, 2026 | Supreme Court strikes down Quebec law allowing random police stops",
-        "scheduledStart": "2026-12-19T03:00:00Z"
-      },
-      "checked": "2026-12-19T02:38:24.324Z",
+      "upcoming": null,
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "siGfwYem8E4",
-          "lag": 270
-        },
         {
           "v": "rU5UEU2MBxA",
           "lag": 270
@@ -1825,6 +1822,10 @@
         {
           "v": "uwW7YM_qICs",
           "lag": 270
+        },
+        {
+          "v": "cuReRka7yuA",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1840,7 +1841,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "stale": true,
       "history": [
         {
@@ -1898,7 +1899,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
         {
           "v": "haSgOe5_kB8",
@@ -1946,21 +1947,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "3ciK28RLrys",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 17",
-        "published": "2026-12-18T02:55:19.000Z",
-        "duration": 1137,
+        "videoId": "bllHw3v0azs",
+        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 18",
+        "published": "2026-12-19T03:00:29.000Z",
+        "duration": 1143,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
-      "stale": true,
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
-        {
-          "v": "MjLQ_XZ1UqI",
-          "lag": 253
-        },
         {
           "v": "a7yWTHs1vtM",
           "lag": 205
@@ -1996,29 +1992,27 @@
         {
           "v": "3ciK28RLrys",
           "lag": 205
+        },
+        {
+          "v": "bllHw3v0azs",
+          "lag": 210
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 215
     },
     "abc": {
       "latest": {
-        "videoId": "y69ErDKUrR8",
-        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 17, 2026",
-        "published": "2026-12-18T03:00:27.000Z",
-        "duration": 1222,
+        "videoId": "LcV8KUNlb5M",
+        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec, 18, 2026",
+        "published": "2026-12-19T03:00:13.000Z",
+        "duration": 1216,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
-      "stale": true,
+      "checked": "2026-12-19T08:36:35.634Z",
       "history": [
-        {
-          "v": "dq_ke72z72s",
-          "lag": 151
-        },
         {
           "v": "CZKmXWeOTNw",
           "lag": 240
@@ -2054,29 +2048,28 @@
         {
           "v": "y69ErDKUrR8",
           "lag": 210
+        },
+        {
+          "v": "LcV8KUNlb5M",
+          "lag": 210
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 210
     },
     "telemundo": {
       "latest": {
-        "videoId": "7-HM-l1k-Ek",
-        "title": "Las noticias de la noche, jueves 17 de diciembre de 2026 | Noticias Telemundo",
-        "published": "2026-12-18T03:59:13.000Z",
-        "duration": 1555,
+        "videoId": "2MZwjLQVpFQ",
+        "title": "Las noticias de la noche, viernes 18 de diciembre de 2026 | Noticias Telemundo",
+        "published": "2026-12-19T03:59:16.000Z",
+        "duration": 1556,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
-      "stale": true,
+      "checked": "2026-12-19T08:36:35.634Z",
+      "observedLocal": "22:59",
       "history": [
-        {
-          "v": "SIUm_PeP1RM",
-          "lag": 269
-        },
         {
           "v": "nWC0uldWNmc",
           "lag": 269
@@ -2112,9 +2105,12 @@
         {
           "v": "7-HM-l1k-Ek",
           "lag": 269
+        },
+        {
+          "v": "2MZwjLQVpFQ",
+          "lag": 269
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2128,7 +2124,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T02:38:24.324Z",
+      "checked": "2026-12-19T08:36:35.634Z",
       "observedLocal": "19:59",
       "history": [
         {
