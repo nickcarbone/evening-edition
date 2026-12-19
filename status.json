@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T08:36:35.634Z",
-  "lastFull": "2026-12-19T08:36:35.634Z",
+  "generated": "2026-12-19T14:37:40.180Z",
+  "lastFull": "2026-12-19T14:37:40.180Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -12,8 +12,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "upcoming": {
+        "videoId": "FAK0FE48TA8",
+        "title": "JORNAL DA CULTURA | Especial: Desafios para o próximo governo | 19/12/2026",
+        "scheduledStart": "2026-12-20T00:00:00Z"
+      },
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +74,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "PJNBBXgaMRA",
@@ -126,7 +130,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -175,21 +179,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "znXQCZeEh8E",
-        "title": "Kasus Suket Gibran, 3 Kader PDI-P Diperiksa Soal Pilkada Solo 2020 | KOMPAS PETANG",
-        "published": "2026-12-17T12:15:36.000Z",
-        "duration": 4324,
+        "videoId": "HhFffE5Tkgo",
+        "title": "Jembatan Garuda Merah Putih di Ponorogo Jatim, Hanyut Diterjang  Banjir | KOMPAS PETANG",
+        "published": "2026-12-19T12:07:52.000Z",
+        "duration": 5567,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
-      "stale": true,
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
-        {
-          "v": "De1aM3PW2JM",
-          "lag": 106
-        },
         {
           "v": "GjCjIDQyZCs",
           "lag": 184
@@ -225,28 +224,27 @@
         {
           "v": "znXQCZeEh8E",
           "lag": 136
+        },
+        {
+          "v": "HhFffE5Tkgo",
+          "lag": 128
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 140
     },
     "tvb": {
       "latest": {
-        "videoId": "KmFdpvi1T-c",
-        "title": "無綫TVB六點半新聞報道｜日本正式通過新版安保三文件 環時：邁出走向新型軍國主義危險一步｜中國美國對台灣及晶片議題說法有出入美方指中方引述不準確｜法國出生大熊貓雙胞胎「歡黎黎」和「圓嘟嘟」啟程返回中國",
-        "published": "2026-12-18T10:53:24.000Z",
-        "duration": 1709,
+        "videoId": "rRBkL_uFp4E",
+        "title": "無綫TVB六點半新聞報道｜美國保險公司高層兩年前命案　被告判監逾35年｜本陸上自衛隊員疑遭同袍打亡　影片顯示多次被擊打頭部｜法國出生大熊貓雙胞胎「歡黎黎」和「圓嘟嘟」啟程返回中國",
+        "published": "2026-12-19T12:37:00.000Z",
+        "duration": 2349,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
-        {
-          "v": "vXBRTLTyn8Y",
-          "lag": 22
-        },
         {
           "v": "nehJQX41y3A",
           "lag": 22
@@ -282,10 +280,14 @@
         {
           "v": "KmFdpvi1T-c",
           "lag": 23
+        },
+        {
+          "v": "rRBkL_uFp4E",
+          "lag": 127
         }
       ],
       "delivery": "posted",
-      "readyAfter": 35
+      "readyAfter": 50
     },
     "tvpatrol": {
       "latest": {
@@ -297,8 +299,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-19T14:37:40.180Z",
+      "stale": true,
       "history": [
         {
           "v": "FpvvYzl_Kjc",
@@ -341,6 +343,7 @@
           "lag": 900
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 900
     },
@@ -354,7 +357,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "o7lHeKGvGoY",
@@ -402,20 +405,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "8q-w3tDrDoI",
-        "title": "20261218 公視晚間新聞 完整版（無網路版權內容除外）｜中選會公布立委補選日期 明年3/13投票",
-        "published": "2026-12-18T13:01:20.000Z",
-        "duration": 3363,
+        "videoId": "Foa2oJuepLI",
+        "title": "20261219 公視晚間新聞 完整版（無網路版權內容除外）｜新疆通報3例MERS、1死 台灣升級旅遊疫情警示",
+        "published": "2026-12-19T11:54:59.000Z",
+        "duration": 1482,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
-        {
-          "v": "00q6yBmodKQ",
-          "lag": 97
-        },
         {
           "v": "xGIwS24uGE0",
           "lag": 91
@@ -451,6 +450,10 @@
         {
           "v": "8q-w3tDrDoI",
           "lag": 121
+        },
+        {
+          "v": "Foa2oJuepLI",
+          "lag": 55
         }
       ],
       "delivery": "posted",
@@ -464,15 +467,15 @@
         "duration": 4570,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "jCAODryRML0",
+        "title": "🔴 [Live] ข่าวค่ำ | 19 ธ.ค. 69",
+        "start": "2026-12-19T12:33:01Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "19:18",
       "history": [
-        {
-          "v": "5isRNkLATnQ",
-          "lag": 0
-        },
         {
           "v": "eaKZBpGTlYI",
           "lag": 2
@@ -508,6 +511,10 @@
         {
           "v": "ecSJ9srPxEw",
           "lag": 78
+        },
+        {
+          "v": "jCAODryRML0",
+          "lag": 93
         }
       ],
       "delivery": "live",
@@ -515,21 +522,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "ez1rWGdS4K0",
-        "title": "[풀영상] 뉴스9 : 고려대 ‘탄핵 규탄’ 학생총회, 대학가 확산…충격 빠진 민주당, 지지율 ‘급락’ – 2026년 12월 18일(금) / KBS",
-        "published": "2026-12-18T11:57:25.000Z",
-        "duration": 2822,
+        "videoId": "V4Az0Tp04i8",
+        "title": "[풀영상] 뉴스9 : 트럼프 별장서 정상회담…적자 해소 압박 속 안보 협의 공감대 – 2026년 12월 19일(토) / KBS",
+        "published": "2026-12-19T11:57:50.000Z",
+        "duration": 1160,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
-      "stale": true,
+      "checked": "2026-12-19T14:37:40.180Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "DvPeBcQBW-M",
-          "lag": 101
-        },
         {
           "v": "6U1zirdF1MQ",
           "lag": -2
@@ -565,29 +568,28 @@
         {
           "v": "ez1rWGdS4K0",
           "lag": -3
+        },
+        {
+          "v": "V4Az0Tp04i8",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "7vt8f3NHZ8s",
-        "title": "Malaysia Terima Ribuan Serangan Siber Dari Luar Negara | Buletin Utama, 18 Disember 2026",
-        "published": "2026-12-18T11:57:39.000Z",
-        "duration": 3540,
+        "videoId": "MKk9H-oURI8",
+        "title": "Semua Institusi Kewangan Diarah Tingkat Kewaspadaan | Buletin Utama, 19 Disember 2026",
+        "published": "2026-12-19T11:55:58.000Z",
+        "duration": 3546,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
-      "observedLocal": "19:57",
+      "checked": "2026-12-19T14:37:40.180Z",
+      "observedLocal": "19:55",
       "history": [
-        {
-          "v": "LAalw-OZxCo",
-          "lag": -4
-        },
         {
           "v": "1PXH4eXqCXE",
           "lag": -3
@@ -623,6 +625,10 @@
         {
           "v": "7vt8f3NHZ8s",
           "lag": -2
+        },
+        {
+          "v": "MKk9H-oURI8",
+          "lag": -4
         }
       ],
       "delivery": "live",
@@ -630,20 +636,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "0cHMc-xrfI4",
-        "title": "TOLOnews - 6pm News - 18 Dec 2026 | ایران: به‌رسمیت‌شناختن ا.ا نیازمند طی مراحل سیاسی و حقوقی است",
-        "published": "2026-12-18T14:27:59.000Z",
-        "duration": 1113,
+        "videoId": "vuOSwQ7YuRg",
+        "title": "TOLOnews - 6pm News - 19 Dec 2026 |  اسلام‌آباد دعوت از افغانستان به نشست شانگهای را مشروط کرد",
+        "published": "2026-12-19T14:31:09.000Z",
+        "duration": 1206,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
-        {
-          "v": "z0yaCz4eSHs",
-          "lag": 53
-        },
         {
           "v": "tsy9VAT5PyE",
           "lag": 51
@@ -679,6 +681,10 @@
         {
           "v": "0cHMc-xrfI4",
           "lag": 58
+        },
+        {
+          "v": "vuOSwQ7YuRg",
+          "lag": 61
         }
       ],
       "delivery": "posted",
@@ -694,7 +700,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "stale": true,
       "history": [
         {
@@ -752,7 +758,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "stale": true,
       "history": [
         {
@@ -810,7 +816,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "stale": true,
       "history": [
         {
@@ -862,7 +868,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-19T08:36:35.634Z"
+        "checked": "2026-12-19T14:37:40.180Z"
       },
       "history": []
     },
@@ -876,7 +882,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "stale": true,
       "history": [
         {
@@ -934,7 +940,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -991,7 +997,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "Rnli9yv4m60",
@@ -1039,9 +1045,9 @@
     },
     "kan": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-19T08:36:35.634Z"
+        "checked": "2026-12-19T14:37:40.180Z"
       },
       "history": []
     },
@@ -1055,7 +1061,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1112,7 +1118,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "Vu8e2f23Txw",
@@ -1168,7 +1174,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "O-it2I3O4AM",
@@ -1216,20 +1222,21 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "8wvjAK5SjAs",
-        "title": "Ургант об Охлобыстине. Как отменили Собчак. Навка о Пескове. Путин гимнописец. Лебедев против женщин",
-        "published": "2026-12-19T04:00:36.000Z",
-        "duration": 5548,
+        "videoId": "tciqny0aQIg",
+        "title": "Мощная атака дронов на юг России. Герасимов: НАТО готовит блокаду Калининграда. Залужный в отставке",
+        "published": "2026-12-19T11:00:10.000Z",
+        "duration": 1701,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "upcoming": {
+        "videoId": "p8AHDNDG-gs",
+        "title": "Крупный пожар в центре Москве. Ветераны войны работают учителями. У Трампа проблемы с Конгрессом",
+        "scheduledStart": "2026-12-19T15:00:00Z"
+      },
+      "checked": "2026-12-19T14:37:40.180Z",
+      "observedLocal": "12:00",
       "history": [
-        {
-          "v": "M6gFxh_PDAY",
-          "lag": null
-        },
         {
           "v": "4eUBaQ99H_k",
           "lag": 541
@@ -1265,6 +1272,10 @@
         {
           "v": "8wvjAK5SjAs",
           "lag": 601
+        },
+        {
+          "v": "tciqny0aQIg",
+          "lag": 1020
         }
       ],
       "delivery": "posted",
@@ -1280,7 +1291,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "19:27",
       "history": [
         {
@@ -1331,7 +1342,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T08:36:35.634Z"
+        "checked": "2026-12-19T14:37:40.180Z"
       },
       "history": []
     },
@@ -1344,7 +1355,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1354,7 +1365,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T08:36:35.634Z"
+        "checked": "2026-12-19T14:37:40.180Z"
       },
       "history": []
     },
@@ -1368,7 +1379,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "yN79Rk88WHI",
@@ -1428,8 +1439,8 @@
         "title": "Le journal de 20h de France Télévisions - 19 décembre 2026",
         "scheduledStart": "2026-12-19T18:57:00Z"
       },
-      "checked": "2026-12-19T08:36:35.634Z",
-      "observedLocal": "19:57",
+      "checked": "2026-12-19T14:37:40.180Z",
+      "stale": true,
       "history": [
         {
           "v": "F-Djsm02_qQ",
@@ -1485,7 +1496,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "cW3btOyoK2U",
@@ -1535,7 +1546,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-19T08:36:35.634Z"
+        "checked": "2026-12-19T14:37:40.180Z"
       },
       "history": []
     },
@@ -1543,7 +1554,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-19T08:36:35.634Z"
+        "checked": "2026-12-19T14:37:40.180Z"
       },
       "history": []
     },
@@ -1557,7 +1568,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1614,7 +1625,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "DAfJ00lPuFk",
@@ -1670,7 +1681,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1727,7 +1738,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "21:58",
       "history": [
         {
@@ -1784,7 +1795,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1841,7 +1852,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "stale": true,
       "history": [
         {
@@ -1899,7 +1910,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "haSgOe5_kB8",
@@ -1955,7 +1966,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "a7yWTHs1vtM",
@@ -2011,7 +2022,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "history": [
         {
           "v": "CZKmXWeOTNw",
@@ -2067,7 +2078,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2124,7 +2135,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-19T08:36:35.634Z",
+      "checked": "2026-12-19T14:37:40.180Z",
       "observedLocal": "19:59",
       "history": [
         {
