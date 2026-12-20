@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T01:25:29.458Z",
-  "lastFull": "2026-12-20T01:25:29.458Z",
+  "generated": "2026-12-20T07:04:54.035Z",
+  "lastFull": "2026-12-20T07:04:54.035Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "21:00",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "A1KD9kFrYRo",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "stale": true,
       "history": [
         {
@@ -184,7 +184,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
+      "stale": true,
       "history": [
         {
           "v": "GjCjIDQyZCs",
@@ -240,7 +241,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "nehJQX41y3A",
@@ -288,25 +289,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "tbdqyqYdLvU",
+        "videoId": "jBS-BQnex68",
         "title": "TV Patrol Playback North America | December 19, 2026",
-        "published": "2026-12-19T22:30:09.000Z",
+        "published": "2026-12-20T01:30:09.000Z",
         "duration": 2647,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "jBS-BQnex68",
-        "title": "TV Patrol Playback North America | December 19, 2026",
-        "scheduledStart": "2026-12-20T01:30:00Z"
-      },
-      "checked": "2026-12-20T01:25:29.458Z",
-      "observedLocal": "06:30",
+      "upcoming": null,
+      "checked": "2026-12-20T07:04:54.035Z",
+      "observedLocal": "09:30",
       "history": [
-        {
-          "v": "1q1iEkKC4VE",
-          "lag": 721
-        },
         {
           "v": "p8Sj674fhWs",
           "lag": 900
@@ -342,6 +335,10 @@
         {
           "v": "tbdqyqYdLvU",
           "lag": null
+        },
+        {
+          "v": "jBS-BQnex68",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -349,20 +346,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "HZtVCQkZQCY",
-        "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会 | CCTV「新闻联播」20261217",
-        "published": "2026-12-18T02:27:13.000Z",
-        "duration": 1800,
+        "videoId": "BHFsQ7DPdGo",
+        "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 | CCTV「新闻联播」20261218",
+        "published": "2026-12-20T06:36:15.000Z",
+        "duration": 1797,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
-        {
-          "v": "o7lHeKGvGoY",
-          "lag": 989
-        },
         {
           "v": "QkmPYP5dE6Q",
           "lag": 1005
@@ -398,10 +391,14 @@
         {
           "v": "HZtVCQkZQCY",
           "lag": 927
+        },
+        {
+          "v": "BHFsQ7DPdGo",
+          "lag": 1176
         }
       ],
       "delivery": "posted",
-      "readyAfter": 990
+      "readyAfter": 1005
     },
     "pts": {
       "latest": {
@@ -413,7 +410,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "xGIwS24uGE0",
@@ -469,7 +466,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "19:33",
       "history": [
         {
@@ -526,8 +523,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
-      "observedLocal": "20:57",
+      "checked": "2026-12-20T07:04:54.035Z",
+      "stale": true,
       "history": [
         {
           "v": "6U1zirdF1MQ",
@@ -570,6 +567,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -583,7 +581,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -640,7 +638,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "tsy9VAT5PyE",
@@ -696,7 +694,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "stale": true,
       "history": [
         {
@@ -754,7 +752,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "J1sNxdBvVXY",
@@ -810,8 +808,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
-      "observedLocal": "21:53",
+      "checked": "2026-12-20T07:04:54.035Z",
+      "stale": true,
       "history": [
         {
           "v": "adP1DT9qHdk",
@@ -854,14 +852,15 @@
           "lag": 53
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 85
     },
     "trt": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-20T01:25:29.458Z"
+        "checked": "2026-12-20T07:04:54.035Z"
       },
       "history": []
     },
@@ -875,7 +874,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "stale": true,
       "history": [
         {
@@ -933,7 +932,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -990,7 +989,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "Nv6aQS2Ab5U",
@@ -1040,7 +1039,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-20T01:25:29.458Z"
+        "checked": "2026-12-20T07:04:54.035Z"
       },
       "history": []
     },
@@ -1054,7 +1053,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1111,7 +1110,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "bzrqG7HJp-4",
@@ -1167,7 +1166,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "DVcRF6TuRvc",
@@ -1215,21 +1214,16 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "p8AHDNDG-gs",
-        "title": "Крупный пожар в центре Москвы. У Трампа проблемы с Конгрессом. Ветераны войны работают учителями",
-        "published": "2026-12-19T15:00:11.000Z",
-        "duration": 3270,
+        "videoId": "ppcGU0rfwxc",
+        "title": "Что останется человеку в эпоху искусственного интеллекта",
+        "published": "2026-12-20T06:00:22.000Z",
+        "duration": 2162,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
-      "observedLocal": "16:00",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
-        {
-          "v": "5LA7IBFFwO4",
-          "lag": 1260
-        },
         {
           "v": "5hGWAP8453Y",
           "lag": 1020
@@ -1265,6 +1259,10 @@
         {
           "v": "p8AHDNDG-gs",
           "lag": 1260
+        },
+        {
+          "v": "ppcGU0rfwxc",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -1280,7 +1278,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "19:27",
       "history": [
         {
@@ -1331,7 +1329,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-20T01:25:29.458Z"
+        "checked": "2026-12-20T07:04:54.035Z"
       },
       "history": []
     },
@@ -1344,7 +1342,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1354,7 +1352,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-20T01:25:29.458Z"
+        "checked": "2026-12-20T07:04:54.035Z"
       },
       "history": []
     },
@@ -1368,7 +1366,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "SJ46SVTSMIk",
@@ -1423,8 +1421,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "upcoming": {
+        "videoId": "7CWKikLpzGU",
+        "title": "Le journal de 20h de France Télévisions - 20 Dec 2026",
+        "scheduledStart": "2026-12-20T18:57:00Z"
+      },
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1481,7 +1483,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "p2Cfs1yB8u4",
@@ -1531,15 +1533,15 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-20T01:25:29.458Z"
+        "checked": "2026-12-20T07:04:54.035Z"
       },
       "history": []
     },
     "dr": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-20T01:25:29.458Z"
+        "checked": "2026-12-20T07:04:54.035Z"
       },
       "history": []
     },
@@ -1553,7 +1555,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1610,7 +1612,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "gVavNGMzet8",
@@ -1666,7 +1668,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1723,7 +1725,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "n5Vyt86GSXE",
@@ -1771,21 +1773,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "cuReRka7yuA",
-        "title": "Global National: Dec. 18, 2026 | Supreme Court strikes down Quebec law allowing random police stops",
-        "published": "2026-12-19T03:00:09.000Z",
-        "duration": 1337,
+        "videoId": "Bc7LEkBhqPw",
+        "title": "Global National: Dec. 19, 2026 | Vancouver Whitecaps celebrate historic MLS Cup victory",
+        "published": "2026-12-20T03:00:06.000Z",
+        "duration": 1300,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "rU5UEU2MBxA",
-          "lag": 270
-        },
         {
           "v": "JdtjhQaOpfk",
           "lag": 270
@@ -1821,6 +1819,10 @@
         {
           "v": "cuReRka7yuA",
           "lag": 270
+        },
+        {
+          "v": "Bc7LEkBhqPw",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1836,7 +1838,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "stale": true,
       "history": [
         {
@@ -1894,7 +1896,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "haSgOe5_kB8",
@@ -1942,20 +1944,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "bllHw3v0azs",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 18",
-        "published": "2026-12-19T03:00:29.000Z",
-        "duration": 1143,
+        "videoId": "ZugiaSBR84k",
+        "title": "NBC Nightly News Full Episode - Dec. 19",
+        "published": "2026-12-20T01:52:30.000Z",
+        "duration": 1289,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
-        {
-          "v": "a7yWTHs1vtM",
-          "lag": 205
-        },
         {
           "v": "9hRM3n0n96A",
           "lag": 202
@@ -1991,6 +1989,10 @@
         {
           "v": "bllHw3v0azs",
           "lag": 210
+        },
+        {
+          "v": "ZugiaSBR84k",
+          "lag": 143
         }
       ],
       "delivery": "posted",
@@ -2006,7 +2008,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "history": [
         {
           "v": "CZKmXWeOTNw",
@@ -2062,7 +2064,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2119,7 +2121,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-20T01:25:29.458Z",
+      "checked": "2026-12-20T07:04:54.035Z",
       "observedLocal": "19:59",
       "history": [
         {
