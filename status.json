@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T02:39:09.306Z",
-  "lastFull": "2026-12-21T02:39:09.306Z",
+  "generated": "2026-12-21T09:42:10.424Z",
+  "lastFull": "2026-12-21T09:42:10.424Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "21:00",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "QJGBJ7nViHQ",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "stale": true,
       "history": [
         {
@@ -184,7 +184,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
+      "stale": true,
       "history": [
         {
           "v": "wko_M522x_c",
@@ -227,6 +228,7 @@
           "lag": 121
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 135
     },
@@ -240,7 +242,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "D1rm_6-badQ",
@@ -296,7 +298,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "09:30",
       "history": [
         {
@@ -353,7 +355,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "G1m9jyjfnW8",
@@ -409,7 +411,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "BTCsPA7PyfI",
@@ -465,7 +467,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "17:59",
       "history": [
         {
@@ -522,7 +524,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "stale": true,
       "history": [
         {
@@ -580,7 +582,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "19:56",
       "history": [
         {
@@ -637,7 +639,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "qmYU767Eqi0",
@@ -693,7 +695,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "stale": true,
       "history": [
         {
@@ -751,7 +753,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
+      "stale": true,
       "history": [
         {
           "v": "82Z6RRhIEXE",
@@ -794,6 +797,7 @@
           "lag": 53
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 125
     },
@@ -807,8 +811,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
-      "observedLocal": "21:50",
+      "checked": "2026-12-21T09:42:10.424Z",
+      "stale": true,
       "history": [
         {
           "v": "Qef8jDxoAf8",
@@ -851,14 +855,15 @@
           "lag": 51
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 85
     },
     "trt": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-21T02:39:09.306Z"
+        "checked": "2026-12-21T09:42:10.424Z"
       },
       "history": []
     },
@@ -872,7 +877,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "stale": true,
       "history": [
         {
@@ -930,7 +935,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "18:59",
       "history": [
         {
@@ -987,7 +992,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "tvgFEEjKS6E",
@@ -1037,7 +1042,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-21T02:39:09.306Z"
+        "checked": "2026-12-21T09:42:10.424Z"
       },
       "history": []
     },
@@ -1051,7 +1056,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1108,7 +1113,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "_0jaEPu546U",
@@ -1164,7 +1169,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "T5LbsxgAppg",
@@ -1219,12 +1224,8 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "Hg30ns6JGfc",
-        "title": "Утро на Дожде с Эдуардом Бурмистровым. 21 декабря, 09:00 Мск",
-        "scheduledStart": "2026-12-21T06:00:00Z"
-      },
-      "checked": "2026-12-21T02:39:09.306Z",
+      "upcoming": null,
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "15:59",
       "history": [
         {
@@ -1281,7 +1282,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "19:27",
       "history": [
         {
@@ -1332,7 +1333,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-21T02:39:09.306Z"
+        "checked": "2026-12-21T09:42:10.424Z"
       },
       "history": []
     },
@@ -1345,7 +1346,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1355,7 +1356,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-21T02:39:09.306Z"
+        "checked": "2026-12-21T09:42:10.424Z"
       },
       "history": []
     },
@@ -1369,7 +1370,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "YwjAvJaFzvI",
@@ -1424,8 +1425,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "upcoming": {
+        "videoId": "ZQGS8wm4dII",
+        "title": "Le journal de 20h de France Télévisions - 21 Dec 2026",
+        "scheduledStart": "2026-12-21T18:57:00Z"
+      },
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1482,7 +1487,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "L2qs2PFjCn4",
@@ -1532,7 +1537,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-21T02:39:09.306Z"
+        "checked": "2026-12-21T09:42:10.424Z"
       },
       "history": []
     },
@@ -1540,7 +1545,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-21T02:39:09.306Z"
+        "checked": "2026-12-21T09:42:10.424Z"
       },
       "history": []
     },
@@ -1554,7 +1559,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "17:03",
       "history": [
         {
@@ -1611,7 +1616,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "KK9pYCn2mOk",
@@ -1667,7 +1672,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "20:01",
       "history": [
         {
@@ -1724,7 +1729,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "21:59",
       "history": [
         {
@@ -1773,25 +1778,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "Bc7LEkBhqPw",
-        "title": "Global National: Dec. 19, 2026 | Vancouver Whitecaps celebrate historic MLS Cup victory",
-        "published": "2026-12-20T03:00:06.000Z",
-        "duration": 1300,
+        "videoId": "qPLv3pGJOns",
+        "title": "Global National: Dec. 20, 2026 | Feds assure Canadians money is safe after cyberattack warnings",
+        "published": "2026-12-21T03:00:10.000Z",
+        "duration": 1281,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "qPLv3pGJOns",
-        "title": "Global National: Dec. 20, 2026 | Feds assure Canadians money is safe after cyberattack warnings",
-        "scheduledStart": "2026-12-21T03:00:00Z"
-      },
-      "checked": "2026-12-21T02:39:09.306Z",
+      "upcoming": null,
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "JdtjhQaOpfk",
-          "lag": 270
-        },
         {
           "v": "VbgogEJVhiU",
           "lag": 270
@@ -1827,6 +1824,10 @@
         {
           "v": "Bc7LEkBhqPw",
           "lag": 270
+        },
+        {
+          "v": "qPLv3pGJOns",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1842,7 +1843,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "stale": true,
       "history": [
         {
@@ -1900,7 +1901,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "haSgOe5_kB8",
@@ -1956,7 +1957,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "YiVrV6m1Q_Q",
@@ -2012,7 +2013,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "history": [
         {
           "v": "YERer0NubrY",
@@ -2068,7 +2069,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "checked": "2026-12-21T09:42:10.424Z",
       "stale": true,
       "history": [
         {
@@ -2125,8 +2126,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-21T02:39:09.306Z",
+      "upcoming": {
+        "videoId": "nie3dqN0Qhs",
+        "title": "TELENOCHE ¡EN VIVO!",
+        "scheduledStart": "2026-12-21T23:00:00Z"
+      },
+      "checked": "2026-12-21T09:42:10.424Z",
       "observedLocal": "19:59",
       "history": [
         {
