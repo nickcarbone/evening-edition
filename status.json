@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T02:54:44.146Z",
-  "lastFull": "2026-12-23T02:54:44.146Z",
+  "generated": "2026-12-23T10:53:23.846Z",
+  "lastFull": "2026-12-23T10:53:23.846Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -8,12 +8,12 @@
         "videoId": "RU4ROCe8qY0",
         "title": "JORNAL DA CULTURA | Trump recebe o novo primeiro ministro de Israel | 22/12/2026",
         "published": "2026-12-22T23:55:11.000Z",
-        "duration": 3965,
+        "duration": 3035,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -62,21 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "Sr_8ME_s68w",
-        "title": "Noticias Caracol | Emisión central (21 de diciembre de 2026)",
-        "published": "2026-12-22T03:05:02.000Z",
-        "duration": 2875,
+        "videoId": "j6bodQVD06U",
+        "title": "Noticias Caracol | Emisión central (22 de diciembre de 2026)",
+        "published": "2026-12-23T03:29:30.000Z",
+        "duration": 3283,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
-      "stale": true,
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
-        {
-          "v": "rz23koLozsg",
-          "lag": 119
-        },
         {
           "v": "mSMvwYwdsdw",
           "lag": 1264
@@ -112,29 +107,28 @@
         {
           "v": "Sr_8ME_s68w",
           "lag": 185
+        },
+        {
+          "v": "j6bodQVD06U",
+          "lag": 210
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 230
     },
     "nmas": {
       "latest": {
-        "videoId": "_q7B7CjoAeA",
-        "title": "EN VIVO: Entregan a México a la homicida de Carolina Flores | En Punto - 21 de Diciembre 2026",
-        "published": "2026-12-22T04:28:13.000Z",
-        "duration": 2215,
+        "videoId": "31zXy2nA0WA",
+        "title": "EN VIVO: Clint Eastwood muere a los 96 años en Estados Unidos | En Punto - 22 de Diciembre 2026",
+        "published": "2026-12-23T04:28:14.000Z",
+        "duration": 2239,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
-      "stale": true,
+      "checked": "2026-12-23T10:53:23.846Z",
+      "observedLocal": "22:28",
       "history": [
-        {
-          "v": "r_qRIDcx1tA",
-          "lag": -2
-        },
         {
           "v": "JuM1qSG4nuw",
           "lag": -1
@@ -170,9 +164,12 @@
         {
           "v": "_q7B7CjoAeA",
           "lag": -2
+        },
+        {
+          "v": "31zXy2nA0WA",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -186,7 +183,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
+      "stale": true,
       "history": [
         {
           "v": "hneBb7X8aE4",
@@ -229,6 +227,7 @@
           "lag": 270
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 195
     },
@@ -242,7 +241,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "bwVrwtcXhM4",
@@ -296,15 +295,15 @@
         "duration": 4054,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "1MVKXpTyKgs",
+        "title": "LIVE: TV Patrol Livestream | December 23, 2026 Full Episode",
+        "start": "2026-12-23T10:21:26Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-23T10:53:23.846Z",
+      "stale": true,
       "history": [
-        {
-          "v": "tbdqyqYdLvU",
-          "lag": null
-        },
         {
           "v": "jBS-BQnex68",
           "lag": null
@@ -340,6 +339,10 @@
         {
           "v": "ZV2uhVIL6gU",
           "lag": 900
+        },
+        {
+          "v": "1MVKXpTyKgs",
+          "lag": -9
         }
       ],
       "delivery": "posted",
@@ -347,20 +350,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "4mpXZLh4AUE",
-        "title": "【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放 | CCTV「新闻联播」20261220",
-        "published": "2026-12-23T02:47:57.000Z",
+        "videoId": "F-kdn0L18bg",
+        "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议 | CCTV「新闻联播」20261222",
+        "published": "2026-12-23T02:56:04.000Z",
         "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
-        {
-          "v": "eM2aqImjwsQ",
-          "lag": 958
-        },
         {
           "v": "yjssrrQp_MI",
           "lag": 934
@@ -396,6 +395,10 @@
         {
           "v": "4mpXZLh4AUE",
           "lag": 948
+        },
+        {
+          "v": "F-kdn0L18bg",
+          "lag": 956
         }
       ],
       "delivery": "posted",
@@ -406,12 +409,12 @@
         "videoId": "PJ7AtWeMHoY",
         "title": "20261222 公視晚間新聞 完整版（無網路版權內容除外）｜台南殺警案二審改判無期 卓揆支持上訴認制度有檢討必要",
         "published": "2026-12-22T12:39:03.000Z",
-        "duration": 3420,
+        "duration": 3302,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "crJGj_XbVKI",
@@ -467,7 +470,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [
         {
@@ -525,7 +528,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [
         {
@@ -583,7 +586,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "19:58",
       "history": [
         {
@@ -640,7 +643,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "TH01_wal3R8",
@@ -696,7 +699,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [
         {
@@ -754,7 +757,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [
         {
@@ -812,7 +815,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [
         {
@@ -864,7 +867,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-23T02:54:44.146Z"
+        "checked": "2026-12-23T10:53:23.846Z"
       },
       "history": []
     },
@@ -878,7 +881,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [
         {
@@ -936,7 +939,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [
         {
@@ -994,7 +997,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "pGZcEbqwtzQ",
@@ -1044,7 +1047,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T02:54:44.146Z"
+        "checked": "2026-12-23T10:53:23.846Z"
       },
       "history": []
     },
@@ -1058,7 +1061,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1115,7 +1118,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "2mv2MVubxBY",
@@ -1171,7 +1174,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "6eJOEgF-XkA",
@@ -1227,11 +1230,11 @@
       },
       "live": null,
       "upcoming": {
-        "videoId": "F6LAtrNGJTY",
-        "title": "Утро на Дожде с Эдуардом Бурмистровым, 23 декабря, 09:00 Мск",
-        "scheduledStart": "2026-12-23T06:00:00Z"
+        "videoId": "1RIXuFTQAhk",
+        "title": "Россия атакует Киев перед перемирием. NYT:Завод в Сербии подорвали ГРУ. В Сибири топят снег для воды",
+        "scheduledStart": "2026-12-23T11:00:00Z"
       },
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "15:59",
       "history": [
         {
@@ -1288,7 +1291,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "19:27",
       "history": [
         {
@@ -1339,7 +1342,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T02:54:44.146Z"
+        "checked": "2026-12-23T10:53:23.846Z"
       },
       "history": []
     },
@@ -1352,7 +1355,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1362,7 +1365,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T02:54:44.146Z"
+        "checked": "2026-12-23T10:53:23.846Z"
       },
       "history": []
     },
@@ -1376,7 +1379,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "0B0EigMQfBo",
@@ -1431,8 +1434,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "upcoming": {
+        "videoId": "bNR9GGWixXA",
+        "title": "Le journal de 20h de France Télévisions - 23 Dec 2026",
+        "scheduledStart": "2026-12-23T18:57:00Z"
+      },
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1489,7 +1496,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "-p4l3qvcIeM",
@@ -1539,7 +1546,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T02:54:44.146Z"
+        "checked": "2026-12-23T10:53:23.846Z"
       },
       "history": []
     },
@@ -1547,7 +1554,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-23T02:54:44.146Z"
+        "checked": "2026-12-23T10:53:23.846Z"
       },
       "history": []
     },
@@ -1561,7 +1568,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1618,7 +1625,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "K2jleXvhCR0",
@@ -1674,7 +1681,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1731,7 +1738,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "21:57",
       "history": [
         {
@@ -1780,25 +1787,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "07W3EJWK3OA",
-        "title": "Global National: Dec. 21, 2026 | Cyberattacks & bank deposits: Is your money protected?",
-        "published": "2026-12-22T03:00:09.000Z",
-        "duration": 1295,
+        "videoId": "7xYM5lHLX5g",
+        "title": "Global National: Dec. 22, 2026 | Winter storms slam several provinces days before Christmas",
+        "published": "2026-12-23T03:00:11.000Z",
+        "duration": 1296,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "7xYM5lHLX5g",
-        "title": "Global National: Dec. 22, 2026 | Winter storms slam several provinces days before Christmas",
-        "scheduledStart": "2026-12-23T03:00:00Z"
-      },
-      "checked": "2026-12-23T02:54:44.146Z",
+      "upcoming": null,
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "NOq0lSmttds",
-          "lag": 270
-        },
         {
           "v": "8JVPgfDPSDI",
           "lag": 270
@@ -1834,6 +1833,10 @@
         {
           "v": "07W3EJWK3OA",
           "lag": 270
+        },
+        {
+          "v": "7xYM5lHLX5g",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1849,7 +1852,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "stale": true,
       "history": [
         {
@@ -1907,7 +1910,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
         {
           "v": "u7jQO64P0RQ",
@@ -1955,20 +1958,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "bu6dUQllQB8",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 21",
-        "published": "2026-12-22T03:46:41.000Z",
-        "duration": 984,
+        "videoId": "hMEZ7oY1UFk",
+        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 22",
+        "published": "2026-12-23T02:59:15.000Z",
+        "duration": 1149,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
-        {
-          "v": "pHKF_DDSiF4",
-          "lag": 214
-        },
         {
           "v": "pnMFFvxrxmI",
           "lag": 74
@@ -2004,6 +2003,10 @@
         {
           "v": "bu6dUQllQB8",
           "lag": 257
+        },
+        {
+          "v": "hMEZ7oY1UFk",
+          "lag": 209
         }
       ],
       "delivery": "posted",
@@ -2011,21 +2014,16 @@
     },
     "abc": {
       "latest": {
-        "videoId": "xcTV2hYlk5w",
-        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 21, 2026",
-        "published": "2026-12-22T04:00:26.000Z",
-        "duration": 1189,
+        "videoId": "i1bIghk3P-M",
+        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 22, 2026",
+        "published": "2026-12-23T03:17:44.000Z",
+        "duration": 1208,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
-      "stale": true,
+      "checked": "2026-12-23T10:53:23.846Z",
       "history": [
-        {
-          "v": "9DbkNCzVRSU",
-          "lag": 210
-        },
         {
           "v": "MYXGqHZHm_A",
           "lag": 240
@@ -2061,29 +2059,28 @@
         {
           "v": "xcTV2hYlk5w",
           "lag": 270
+        },
+        {
+          "v": "i1bIghk3P-M",
+          "lag": 228
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 210
+      "readyAfter": 230
     },
     "telemundo": {
       "latest": {
-        "videoId": "ird_yeV9ZF0",
-        "title": "Las noticias de la noche, lunes 21 de diciembre de 2026 | Noticias Telemundo",
-        "published": "2026-12-22T03:59:16.000Z",
-        "duration": 1558,
+        "videoId": "TwtRkDWoN2M",
+        "title": "Las noticias de la noche, martes 22 de diciembre de 2026 | Noticias Telemundo",
+        "published": "2026-12-23T03:59:19.000Z",
+        "duration": 1559,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T02:54:44.146Z",
-      "stale": true,
+      "checked": "2026-12-23T10:53:23.846Z",
+      "observedLocal": "22:59",
       "history": [
-        {
-          "v": "JixDbRUsS2g",
-          "lag": 269
-        },
         {
           "v": "JZ-gn2PF-5s",
           "lag": 269
@@ -2119,9 +2116,12 @@
         {
           "v": "ird_yeV9ZF0",
           "lag": 269
+        },
+        {
+          "v": "TwtRkDWoN2M",
+          "lag": 269
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2130,7 +2130,7 @@
         "videoId": "GTjFljuNKro",
         "title": "Tini Stoessel publicó fotos de su boda con Rodrigo De Paul | Telenoche del 22/12/26",
         "published": "2026-12-22T22:59:32.000Z",
-        "duration": 2802,
+        "duration": 2252,
         "embeddable": true
       },
       "live": null,
@@ -2139,7 +2139,7 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-23T23:00:00Z"
       },
-      "checked": "2026-12-23T02:54:44.146Z",
+      "checked": "2026-12-23T10:53:23.846Z",
       "observedLocal": "19:59",
       "history": [
         {
