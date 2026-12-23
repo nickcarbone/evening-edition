@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T18:12:14.061Z",
-  "lastFull": "2026-12-23T18:12:14.061Z",
+  "generated": "2026-12-23T23:29:54.233Z",
+  "lastFull": "2026-12-23T23:29:54.233Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -12,8 +12,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "upcoming": {
+        "videoId": "p2AtFdiUGy0",
+        "title": "JORNAL DA CULTURA | Trabuco fecha equipe do Ministério da Fazenda | 23/12/202",
+        "scheduledStart": "2026-12-24T00:00:00Z"
+      },
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +74,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "mSMvwYwdsdw",
@@ -126,8 +130,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
-      "observedLocal": "22:28",
+      "checked": "2026-12-23T23:29:54.233Z",
+      "stale": true,
       "history": [
         {
           "v": "JuM1qSG4nuw",
@@ -170,6 +174,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -183,7 +188,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
+      "stale": true,
       "history": [
         {
           "v": "SBO8K2Pvx10",
@@ -226,6 +232,7 @@
           "lag": 172
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 195
     },
@@ -239,7 +246,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "PVWRQi1XMfM",
@@ -287,25 +294,21 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "SPLaUvDopAo",
-        "title": "TV Patrol Playback | December 23, 2026",
-        "published": "2026-12-23T12:34:12.000Z",
+        "videoId": "-O6ZPQDpJig",
+        "title": "TV Patrol Playback Europe | December 23, 2026",
+        "published": "2026-12-23T17:30:08.000Z",
         "duration": 4343,
         "embeddable": true
       },
       "live": {
-        "videoId": "-O6ZPQDpJig",
-        "title": "TV Patrol Playback Europe | December 23, 2026",
-        "start": "2026-12-23T17:30:08Z"
+        "videoId": "rgEbmdCmHmw",
+        "title": "TV Patrol Playback North America | December 23, 2026",
+        "start": "2026-12-23T22:30:10Z"
       },
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
-      "observedLocal": "20:34",
+      "checked": "2026-12-23T23:29:54.233Z",
+      "observedLocal": "01:30",
       "history": [
-        {
-          "v": "F5NnfiG1rT8",
-          "lag": null
-        },
         {
           "v": "LV3EYuMKPjY",
           "lag": null
@@ -341,10 +344,14 @@
         {
           "v": "SPLaUvDopAo",
           "lag": 124
+        },
+        {
+          "v": "rgEbmdCmHmw",
+          "lag": 720
         }
       ],
       "delivery": "posted",
-      "readyAfter": 900
+      "readyAfter": 720
     },
     "cctv": {
       "latest": {
@@ -356,7 +363,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "yjssrrQp_MI",
@@ -412,7 +419,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "EfITOBU-wIA",
@@ -468,7 +475,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "18:00",
       "history": [
         {
@@ -525,7 +532,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "20:57",
       "history": [
         {
@@ -582,7 +589,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -639,7 +646,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "KvS6ckzPfVc",
@@ -695,7 +702,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "stale": true,
       "history": [
         {
@@ -753,7 +760,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "6pamhCoNjcg",
@@ -809,7 +816,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "21:51",
       "history": [
         {
@@ -860,7 +867,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-23T18:12:14.061Z"
+        "checked": "2026-12-23T23:29:54.233Z"
       },
       "history": []
     },
@@ -874,7 +881,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "stale": true,
       "history": [
         {
@@ -932,7 +939,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "stale": true,
       "history": [
         {
@@ -982,20 +989,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "mYyYGChTdes",
-        "title": "DNEVNIK - CELA EMISIJA - 22.12.2026.",
-        "published": "2026-12-22T20:27:48.000Z",
-        "duration": 2869,
+        "videoId": "47oVw6fXnQI",
+        "title": "DNEVNIK - CELA EMISIJA - 23.12.2026.",
+        "published": "2026-12-23T20:35:53.000Z",
+        "duration": 3210,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
-        {
-          "v": "pGZcEbqwtzQ",
-          "lag": 168
-        },
         {
           "v": "Wg4a3cm8Wvs",
           "lag": 205
@@ -1031,16 +1034,20 @@
         {
           "v": "mYyYGChTdes",
           "lag": 178
+        },
+        {
+          "v": "47oVw6fXnQI",
+          "lag": 186
         }
       ],
       "delivery": "posted",
-      "readyAfter": 185
+      "readyAfter": 190
     },
     "kan": {
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T18:12:14.061Z"
+        "checked": "2026-12-23T23:29:54.233Z"
       },
       "history": []
     },
@@ -1054,7 +1061,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1111,7 +1118,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "YzoXR1s4xKU",
@@ -1159,20 +1166,16 @@
     },
     "hrt": {
       "latest": {
-        "videoId": "I-TybUJtNfY",
-        "title": "Dnevnik, 22. 12. 2026.",
-        "published": "2026-12-22T19:58:50.000Z",
-        "duration": 3222,
+        "videoId": "nZDdb2jlOc4",
+        "title": "Dnevnik, 23. 12. 2026.",
+        "published": "2026-12-23T19:46:05.000Z",
+        "duration": 3096,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
-        {
-          "v": "6eJOEgF-XkA",
-          "lag": 99
-        },
         {
           "v": "ynaENteOFW4",
           "lag": 93
@@ -1208,6 +1211,10 @@
         {
           "v": "I-TybUJtNfY",
           "lag": 119
+        },
+        {
+          "v": "nZDdb2jlOc4",
+          "lag": 106
         }
       ],
       "delivery": "posted",
@@ -1223,7 +1230,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "16:00",
       "history": [
         {
@@ -1280,8 +1287,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
-      "observedLocal": "19:27",
+      "checked": "2026-12-23T23:29:54.233Z",
+      "stale": true,
       "history": [
         {
           "v": "u6j1pNmUua8",
@@ -1324,6 +1331,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1331,7 +1339,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T18:12:14.061Z"
+        "checked": "2026-12-23T23:29:54.233Z"
       },
       "history": []
     },
@@ -1344,7 +1352,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1354,26 +1362,22 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T18:12:14.061Z"
+        "checked": "2026-12-23T23:29:54.233Z"
       },
       "history": []
     },
     "tagesschau": {
       "latest": {
-        "videoId": "A1TdwsuT9ek",
-        "title": "tagesschau 20:00 Uhr, 22.12.2026",
-        "published": "2026-12-22T19:30:16.000Z",
-        "duration": 952,
+        "videoId": "q4kkFIfeO6w",
+        "title": "tagesschau 20:00 Uhr, 23.12.2026",
+        "published": "2026-12-23T19:31:14.000Z",
+        "duration": 935,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
-        {
-          "v": "0B0EigMQfBo",
-          "lag": 35
-        },
         {
           "v": "GYopwyPKxJA",
           "lag": 28
@@ -1409,6 +1413,10 @@
         {
           "v": "A1TdwsuT9ek",
           "lag": 30
+        },
+        {
+          "v": "q4kkFIfeO6w",
+          "lag": 31
         }
       ],
       "delivery": "posted",
@@ -1416,25 +1424,17 @@
     },
     "france2": {
       "latest": {
-        "videoId": "5oAehXQC-7I",
-        "title": "Le journal de 20h de France Télévisions - 22 décembre 2026",
-        "published": "2026-12-22T18:57:32.000Z",
-        "duration": 3541,
+        "videoId": "bNR9GGWixXA",
+        "title": "Le journal de 20h de France Télévisions - 23 décembre 2026",
+        "published": "2026-12-23T18:57:21.000Z",
+        "duration": 3511,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "bNR9GGWixXA",
-        "title": "Le journal de 20h de France Télévisions - 23 décembre 2026",
-        "scheduledStart": "2026-12-23T18:57:00Z"
-      },
-      "checked": "2026-12-23T18:12:14.061Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2026-12-23T23:29:54.233Z",
+      "observedLocal": "19:57",
       "history": [
-        {
-          "v": "K-CiKSuSWBw",
-          "lag": -2
-        },
         {
           "v": "eO26M0hsPW4",
           "lag": -2
@@ -1470,6 +1470,10 @@
         {
           "v": "5oAehXQC-7I",
           "lag": -2
+        },
+        {
+          "v": "bNR9GGWixXA",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -1477,20 +1481,16 @@
     },
     "la7": {
       "latest": {
-        "videoId": "IySGb6hjwMI",
-        "title": "Edizione delle ore 20.00 del 22/12/2026",
-        "published": "2026-12-22T20:07:08.000Z",
-        "duration": 1876,
+        "videoId": "sgreb2ocgDk",
+        "title": "Edizione delle ore 20.00 del 23/12/2026",
+        "published": "2026-12-23T20:00:48.000Z",
+        "duration": 2080,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
-        {
-          "v": "-p4l3qvcIeM",
-          "lag": 66
-        },
         {
           "v": "5pBgR8Q-xKc",
           "lag": 71
@@ -1526,6 +1526,10 @@
         {
           "v": "IySGb6hjwMI",
           "lag": 67
+        },
+        {
+          "v": "sgreb2ocgDk",
+          "lag": 61
         }
       ],
       "delivery": "posted",
@@ -1535,7 +1539,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T18:12:14.061Z"
+        "checked": "2026-12-23T23:29:54.233Z"
       },
       "history": []
     },
@@ -1543,27 +1547,23 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-23T18:12:14.061Z"
+        "checked": "2026-12-23T23:29:54.233Z"
       },
       "history": []
     },
     "tv3gh": {
       "latest": {
-        "videoId": "loNVF6WHTOQ",
-        "title": "LIVE: News360; NPP Demands Answer Over Broken Promises ||  22-12-2026",
-        "published": "2026-12-22T19:01:28.000Z",
-        "duration": 3515,
+        "videoId": "et3Tv6ybzjU",
+        "title": "LIVE: News360; Ameyaw-Akumfi To Open Defence In Sky Train Trial ||  23-12-2026",
+        "published": "2026-12-23T19:02:09.000Z",
+        "duration": 3579,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
-      "observedLocal": "19:01",
+      "checked": "2026-12-23T23:29:54.233Z",
+      "observedLocal": "19:02",
       "history": [
-        {
-          "v": "jgdajWRPS7k",
-          "lag": 2
-        },
         {
           "v": "OlkJ-1jDVVQ",
           "lag": 2
@@ -1599,6 +1599,10 @@
         {
           "v": "loNVF6WHTOQ",
           "lag": 1
+        },
+        {
+          "v": "et3Tv6ybzjU",
+          "lag": 2
         }
       ],
       "delivery": "live",
@@ -1606,20 +1610,16 @@
     },
     "rti": {
       "latest": {
-        "videoId": "Nb7R0YI7wio",
-        "title": "Le 20 Heures de RTI 1 du 22 décembre 2026 par Marie Laure N'Goran",
-        "published": "2026-12-23T17:51:15.000Z",
-        "duration": 1876,
+        "videoId": "qidahO9kvUI",
+        "title": "Le 20 Heures de RTI 1 du 23 décembre 2026 par Marie Laure N'goran",
+        "published": "2026-12-23T21:21:31.000Z",
+        "duration": 1905,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
-        {
-          "v": "Cu9ovmx09oc",
-          "lag": 195
-        },
         {
           "v": "aFktiRHRZP4",
           "lag": 90
@@ -1655,28 +1655,28 @@
         {
           "v": "Nb7R0YI7wio",
           "lag": 1311
+        },
+        {
+          "v": "qidahO9kvUI",
+          "lag": 82
         }
       ],
       "delivery": "posted",
-      "readyAfter": 195
+      "readyAfter": 120
     },
     "rtssn": {
       "latest": {
-        "videoId": "WoohtMJ-iiE",
-        "title": "LE JOURNAL TELEVISE DE 20H - MARDI 22 DÉCEMBRE 2026",
-        "published": "2026-12-22T20:00:41.000Z",
-        "duration": 3461,
+        "videoId": "ndVBhHQ7VOU",
+        "title": "LE JOURNAL TELEVISE DE 20H - MERCREDI 23 DÉCEMBRE 2026",
+        "published": "2026-12-23T20:00:28.000Z",
+        "duration": 2541,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "20:00",
       "history": [
-        {
-          "v": "E8QhB_5nOTg",
-          "lag": 0
-        },
         {
           "v": "fAveDEBqd9k",
           "lag": 0
@@ -1712,6 +1712,10 @@
         {
           "v": "WoohtMJ-iiE",
           "lag": 1
+        },
+        {
+          "v": "ndVBhHQ7VOU",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1719,21 +1723,17 @@
     },
     "channels": {
       "latest": {
-        "videoId": "UwoLD3mtlIo",
+        "videoId": "d1NMG6b0oqw",
         "title": "News At 10",
-        "published": "2026-12-22T20:57:50.000Z",
-        "duration": 4241,
+        "published": "2026-12-23T21:00:26.000Z",
+        "duration": 3580,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
-      "observedLocal": "21:57",
+      "checked": "2026-12-23T23:29:54.233Z",
+      "observedLocal": "22:00",
       "history": [
-        {
-          "v": "-K2DVTUMpYM",
-          "lag": -1
-        },
         {
           "v": "KjFbnHLKR2s",
           "lag": 0
@@ -1769,6 +1769,10 @@
         {
           "v": "UwoLD3mtlIo",
           "lag": -2
+        },
+        {
+          "v": "d1NMG6b0oqw",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1784,7 +1788,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1841,7 +1845,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "stale": true,
       "history": [
         {
@@ -1899,7 +1903,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "u7jQO64P0RQ",
@@ -1955,7 +1959,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "pnMFFvxrxmI",
@@ -2011,7 +2015,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "history": [
         {
           "v": "MYXGqHZHm_A",
@@ -2071,8 +2075,8 @@
         "title": "EN VIVO: Las noticias de la noche, miércoles 23 de diciembre de 2026 | Noticias Telemundo",
         "scheduledStart": "2026-12-24T04:00:00Z"
       },
-      "checked": "2026-12-23T18:12:14.061Z",
-      "observedLocal": "22:59",
+      "checked": "2026-12-23T23:29:54.233Z",
+      "stale": true,
       "history": [
         {
           "v": "JZ-gn2PF-5s",
@@ -2126,15 +2130,15 @@
         "duration": 2252,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "DwpyWPFM-N0",
+        "title": "TELENOCHE ¡EN VIVO!",
+        "start": "2026-12-23T22:59:04Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-23T18:12:14.061Z",
+      "checked": "2026-12-23T23:29:54.233Z",
       "stale": true,
       "history": [
-        {
-          "v": "tUaXITE0mFU",
-          "lag": 0
-        },
         {
           "v": "xIJz8uYWo-E",
           "lag": 0
@@ -2170,9 +2174,12 @@
         {
           "v": "GTjFljuNKro",
           "lag": 0
+        },
+        {
+          "v": "DwpyWPFM-N0",
+          "lag": -1
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
