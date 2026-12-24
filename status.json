@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T03:41:52.749Z",
-  "lastFull": "2026-12-24T03:41:52.749Z",
+  "generated": "2026-12-24T11:56:07.082Z",
+  "lastFull": "2026-12-24T11:56:07.082Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "78NvTGXaKF0",
@@ -118,21 +118,17 @@
     },
     "nmas": {
       "latest": {
-        "videoId": "31zXy2nA0WA",
-        "title": "EN VIVO: Clint Eastwood muere a los 96 años en Estados Unidos | En Punto - 22 de Diciembre 2026",
-        "published": "2026-12-23T04:28:14.000Z",
-        "duration": 2239,
+        "videoId": "sONvEaurWrg",
+        "title": "Explosión de auto con pirotecnia en la GAM deja varios heridos | En Punto - 23 de diciembre 2026",
+        "published": "2026-12-24T04:28:51.000Z",
+        "duration": 2376,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
-      "stale": true,
+      "checked": "2026-12-24T11:56:07.082Z",
+      "observedLocal": "22:28",
       "history": [
-        {
-          "v": "JuM1qSG4nuw",
-          "lag": -1
-        },
         {
           "v": "gURVQSFdc5E",
           "lag": -1
@@ -168,9 +164,12 @@
         {
           "v": "31zXy2nA0WA",
           "lag": -2
+        },
+        {
+          "v": "sONvEaurWrg",
+          "lag": -1
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -184,7 +183,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [
         {
@@ -234,20 +233,16 @@
     },
     "tvb": {
       "latest": {
-        "videoId": "mg8pNwiRSSc",
-        "title": "無綫TVB六點半新聞報道｜蔚來夥拍寧德時代研發大圓柱電池 目標明年底投產｜兩間在華日企擅自出口大量金屬鎵 商務部合共罰逾5億元｜星艦第16次試飛完成歷史性「雙回收」助推器及飛船由「筷子臂」捕獲回收｜",
-        "published": "2026-12-23T10:53:01.000Z",
-        "duration": 2111,
+        "videoId": "FPVdl8zXylo",
+        "title": "無綫TVB六點半新聞報道｜Megaspeed捲輝達晶片走私醜聞 新加坡據報下周一提刑事起訴｜德國亞琛聖誕節期間加緊製作特色香料薑餅 風味獨特吸引不少旅客選購｜澳洲珀斯通過審議近六年住宅開發計劃｜TVB",
+        "published": "2026-12-24T10:48:33.000Z",
+        "duration": 2116,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
-        {
-          "v": "PVWRQi1XMfM",
-          "lag": 18
-        },
         {
           "v": "yiGp-I8-TgE",
           "lag": 14
@@ -283,6 +278,10 @@
         {
           "v": "mg8pNwiRSSc",
           "lag": 23
+        },
+        {
+          "v": "FPVdl8zXylo",
+          "lag": 19
         }
       ],
       "delivery": "posted",
@@ -296,15 +295,15 @@
         "duration": 4343,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "qgWgKdX5Wu0",
+        "title": "LIVE: TV Patrol Livestream | December 24, 2026 Full Episode",
+        "start": "2026-12-24T10:22:15Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "09:30",
       "history": [
-        {
-          "v": "Ch5UHrhNsHg",
-          "lag": 421
-        },
         {
           "v": "9Ig_g3BYitY",
           "lag": 900
@@ -340,6 +339,10 @@
         {
           "v": "YjGEVUHkooI",
           "lag": 900
+        },
+        {
+          "v": "qgWgKdX5Wu0",
+          "lag": -8
         }
       ],
       "delivery": "posted",
@@ -347,20 +350,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "F-kdn0L18bg",
-        "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议 | CCTV「新闻联播」20261222",
-        "published": "2026-12-23T02:56:04.000Z",
+        "videoId": "9OLzogsSx4w",
+        "title": "习近平对全国老干部工作作出重要指示 | CCTV「新闻联播」20261223",
+        "published": "2026-12-24T03:42:37.000Z",
         "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
-        {
-          "v": "yjssrrQp_MI",
-          "lag": 934
-        },
         {
           "v": "I_UFL-fDVrs",
           "lag": 937
@@ -396,10 +395,14 @@
         {
           "v": "F-kdn0L18bg",
           "lag": 956
+        },
+        {
+          "v": "9OLzogsSx4w",
+          "lag": 1003
         }
       ],
       "delivery": "posted",
-      "readyAfter": 960
+      "readyAfter": 1005
     },
     "pts": {
       "latest": {
@@ -411,7 +414,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "EfITOBU-wIA",
@@ -465,15 +468,15 @@
         "duration": 8541,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "SLuouXT1NCk",
+        "title": "🔴[Live] ข่าวค่ำ | 24 ธ.ค. 69",
+        "start": "2026-12-24T11:01:04Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
-      "observedLocal": "18:00",
+      "checked": "2026-12-24T11:56:07.082Z",
+      "stale": true,
       "history": [
-        {
-          "v": "zMqYDal1BiE",
-          "lag": 0
-        },
         {
           "v": "ageWT-5nNeg",
           "lag": 0
@@ -509,6 +512,10 @@
         {
           "v": "kPDCCk9uOM0",
           "lag": 0
+        },
+        {
+          "v": "SLuouXT1NCk",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -523,8 +530,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "upcoming": {
+        "videoId": "OmTEqZ74Bk4",
+        "title": "[🔴LIVE] 뉴스9 : 대립·충돌 대신 “찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 – 12월 24일(목) / KBS",
+        "scheduledStart": "2026-12-24T12:00:00Z"
+      },
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [
         {
@@ -568,7 +579,6 @@
           "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -580,15 +590,15 @@
         "duration": 3618,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "6wzqXN7vxf4",
+        "title": "Buletin Utama, 24 Disember 2026",
+        "start": "2026-12-24T11:56:24Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "19:55",
       "history": [
-        {
-          "v": "_5lZJh37jB0",
-          "lag": -3
-        },
         {
           "v": "KNxIZylxBxI",
           "lag": -4
@@ -624,6 +634,10 @@
         {
           "v": "o7h2is45MYg",
           "lag": -5
+        },
+        {
+          "v": "6wzqXN7vxf4",
+          "lag": -4
         }
       ],
       "delivery": "live",
@@ -639,7 +653,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "KvS6ckzPfVc",
@@ -695,7 +709,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [
         {
@@ -753,7 +767,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
+      "stale": true,
       "history": [
         {
           "v": "6pamhCoNjcg",
@@ -796,6 +811,7 @@
           "lag": 100
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 125
     },
@@ -809,7 +825,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [
         {
@@ -859,9 +875,9 @@
     },
     "trt": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-24T03:41:52.749Z"
+        "checked": "2026-12-24T11:56:07.082Z"
       },
       "history": []
     },
@@ -875,7 +891,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [
         {
@@ -933,7 +949,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [
         {
@@ -991,7 +1007,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "Wg4a3cm8Wvs",
@@ -1041,7 +1057,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-24T03:41:52.749Z"
+        "checked": "2026-12-24T11:56:07.082Z"
       },
       "history": []
     },
@@ -1050,12 +1066,12 @@
         "videoId": "KkI-rb_maFM",
         "title": "የምሽት 2 ሰዓት አማርኛ ዜና... ታኅሣሥ 14/2019 ዓ.ም |  ETV | EBC | EBCDOTSTREAM",
         "published": "2026-12-23T16:59:08.000Z",
-        "duration": 3252,
+        "duration": 3217,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1112,7 +1128,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "YzoXR1s4xKU",
@@ -1168,7 +1184,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "ynaENteOFW4",
@@ -1216,20 +1232,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "ckqS4pttCtM",
-        "title": "ЛИПСИЦ. Что будет с экономикой в 2027: увольнения, рост налогов, аварии ЖКХ, угроза дефолта",
-        "published": "2026-12-24T03:00:18.000Z",
-        "duration": 1619,
+        "videoId": "8ZCrD-dYpGU",
+        "title": "Крупнейшая танковая атака РФ. Готовится новый масштабный обмен. SpaceX поссорилась с Украиной",
+        "published": "2026-12-24T10:59:41.000Z",
+        "duration": 1672,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
+      "observedLocal": "11:59",
       "history": [
-        {
-          "v": "tciqny0aQIg",
-          "lag": 1020
-        },
         {
           "v": "p8AHDNDG-gs",
           "lag": 1260
@@ -1265,6 +1278,10 @@
         {
           "v": "ckqS4pttCtM",
           "lag": 540
+        },
+        {
+          "v": "8ZCrD-dYpGU",
+          "lag": 1020
         }
       ],
       "delivery": "posted",
@@ -1280,7 +1297,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [
         {
@@ -1332,7 +1349,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-24T03:41:52.749Z"
+        "checked": "2026-12-24T11:56:07.082Z"
       },
       "history": []
     },
@@ -1345,7 +1362,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1353,9 +1370,9 @@
     },
     "ert": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-24T03:41:52.749Z"
+        "checked": "2026-12-24T11:56:07.082Z"
       },
       "history": []
     },
@@ -1369,7 +1386,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "GYopwyPKxJA",
@@ -1424,8 +1441,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "upcoming": {
+        "videoId": "wQpN_o5qtLg",
+        "title": "Le journal de 20h de France Télévisions - 24 Dec 2026",
+        "scheduledStart": "2026-12-24T18:57:00Z"
+      },
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1482,7 +1503,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "5pBgR8Q-xKc",
@@ -1532,7 +1553,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-24T03:41:52.749Z"
+        "checked": "2026-12-24T11:56:07.082Z"
       },
       "history": []
     },
@@ -1540,7 +1561,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-24T03:41:52.749Z"
+        "checked": "2026-12-24T11:56:07.082Z"
       },
       "history": []
     },
@@ -1554,7 +1575,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "19:02",
       "history": [
         {
@@ -1611,7 +1632,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "aFktiRHRZP4",
@@ -1667,7 +1688,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1724,7 +1745,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1781,7 +1802,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1838,7 +1859,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "stale": true,
       "history": [
         {
@@ -1896,7 +1917,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "jjZVIvOENts",
@@ -1952,7 +1973,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "nbhACNINYSU",
@@ -2008,7 +2029,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "history": [
         {
           "v": "H1c7Qd46Sng",
@@ -2056,21 +2077,17 @@
     },
     "telemundo": {
       "latest": {
-        "videoId": "TwtRkDWoN2M",
-        "title": "Las noticias de la noche, martes 22 de diciembre de 2026 | Noticias Telemundo",
-        "published": "2026-12-23T03:59:19.000Z",
-        "duration": 1559,
+        "videoId": "XKcHRPtUndE",
+        "title": "Las noticias de la noche, miércoles 23 de diciembre de 2026 | Noticias Telemundo",
+        "published": "2026-12-24T03:59:16.000Z",
+        "duration": 1557,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T03:41:52.749Z",
-      "stale": true,
+      "checked": "2026-12-24T11:56:07.082Z",
+      "observedLocal": "22:59",
       "history": [
-        {
-          "v": "JZ-gn2PF-5s",
-          "lag": 269
-        },
         {
           "v": "UOnGbprG5rQ",
           "lag": 269
@@ -2106,9 +2123,12 @@
         {
           "v": "TwtRkDWoN2M",
           "lag": 269
+        },
+        {
+          "v": "XKcHRPtUndE",
+          "lag": 269
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2126,7 +2146,7 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-24T23:00:00Z"
       },
-      "checked": "2026-12-24T03:41:52.749Z",
+      "checked": "2026-12-24T11:56:07.082Z",
       "observedLocal": "19:59",
       "history": [
         {
