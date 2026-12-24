@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T11:56:07.082Z",
-  "lastFull": "2026-12-24T11:56:07.082Z",
+  "generated": "2026-12-24T19:14:14.746Z",
+  "lastFull": "2026-12-24T19:14:14.746Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "78NvTGXaKF0",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -183,7 +183,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "stale": true,
       "history": [
         {
@@ -227,7 +227,6 @@
           "lag": 172
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 195
     },
@@ -241,7 +240,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "yiGp-I8-TgE",
@@ -289,25 +288,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "YjGEVUHkooI",
-        "title": "TV Patrol Playback North America | December 23, 2026",
-        "published": "2026-12-24T01:30:09.000Z",
-        "duration": 4343,
+        "videoId": "E9W0K8cnOBk",
+        "title": "TV Patrol Playback | December 24, 2026",
+        "published": "2026-12-24T12:30:21.000Z",
+        "duration": 4243,
         "embeddable": true
       },
-      "live": {
-        "videoId": "qgWgKdX5Wu0",
-        "title": "LIVE: TV Patrol Livestream | December 24, 2026 Full Episode",
-        "start": "2026-12-24T10:22:15Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-24T19:14:14.746Z",
+      "observedLocal": "20:30",
       "history": [
-        {
-          "v": "9Ig_g3BYitY",
-          "lag": 900
-        },
         {
           "v": "i3xhb10OMpI",
           "lag": 720
@@ -343,10 +334,14 @@
         {
           "v": "qgWgKdX5Wu0",
           "lag": -8
+        },
+        {
+          "v": "E9W0K8cnOBk",
+          "lag": 120
         }
       ],
       "delivery": "posted",
-      "readyAfter": 900
+      "readyAfter": 720
     },
     "cctv": {
       "latest": {
@@ -358,7 +353,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "I_UFL-fDVrs",
@@ -406,20 +401,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "6N6aCXVG1ak",
-        "title": "20261223 公視晚間新聞 完整版｜立院通過修正草案初審 國安基金規模擬擴至1兆",
-        "published": "2026-12-23T12:38:53.000Z",
-        "duration": 3065,
+        "videoId": "pTw2YTFZh98",
+        "title": "20261224 公視晚間新聞 完整版（無網路版權內容除外）｜美通過新晶片出口管制措施 經濟部：初估對台影響有限",
+        "published": "2026-12-24T12:28:09.000Z",
+        "duration": 3233,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
-        {
-          "v": "EfITOBU-wIA",
-          "lag": 102
-        },
         {
           "v": "lww9T1CFYe0",
           "lag": 99
@@ -455,6 +446,10 @@
         {
           "v": "6N6aCXVG1ak",
           "lag": 99
+        },
+        {
+          "v": "pTw2YTFZh98",
+          "lag": 88
         }
       ],
       "delivery": "posted",
@@ -462,20 +457,16 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "kPDCCk9uOM0",
-        "title": "ข่าวค่ำ | 23 ธ.ค. 69",
-        "published": "2026-12-23T11:00:15.000Z",
-        "duration": 8541,
+        "videoId": "SLuouXT1NCk",
+        "title": "ข่าวค่ำ | 24 ธ.ค. 69",
+        "published": "2026-12-24T11:01:04.000Z",
+        "duration": 8817,
         "embeddable": true
       },
-      "live": {
-        "videoId": "SLuouXT1NCk",
-        "title": "🔴[Live] ข่าวค่ำ | 24 ธ.ค. 69",
-        "start": "2026-12-24T11:01:04Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "stale": true,
+      "checked": "2026-12-24T19:14:14.746Z",
+      "observedLocal": "18:01",
       "history": [
         {
           "v": "ageWT-5nNeg",
@@ -523,25 +514,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "LWzXqko8vNk",
-        "title": "[풀영상] 뉴스9 : ‘탄핵 규탄’ 거리 나선 대학생들 국회로 행진…‘규탄 결의안’ 가결도 잇따라 – 2026년 12월 23일(수) / KBS",
-        "published": "2026-12-23T11:57:33.000Z",
-        "duration": 2709,
+        "videoId": "OmTEqZ74Bk4",
+        "title": "[풀영상] 뉴스9 : 대립·충돌 대신 “찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 – 2026년 12월 24일(목) / KBS",
+        "published": "2026-12-24T11:57:23.000Z",
+        "duration": 2794,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "OmTEqZ74Bk4",
-        "title": "[🔴LIVE] 뉴스9 : 대립·충돌 대신 “찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 – 12월 24일(목) / KBS",
-        "scheduledStart": "2026-12-24T12:00:00Z"
-      },
-      "checked": "2026-12-24T11:56:07.082Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2026-12-24T19:14:14.746Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "i-rSabKAOjI",
-          "lag": -2
-        },
         {
           "v": "nam1WsU3b6c",
           "lag": -2
@@ -577,6 +560,10 @@
         {
           "v": "LWzXqko8vNk",
           "lag": -2
+        },
+        {
+          "v": "OmTEqZ74Bk4",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -584,20 +571,16 @@
     },
     "tv3my": {
       "latest": {
-        "videoId": "o7h2is45MYg",
-        "title": "Empat Pengawal Gagalkan Cubaan Culik Remaja Di Hospital | Buletin Utama, 23 Disember 2026",
-        "published": "2026-12-23T11:55:27.000Z",
-        "duration": 3618,
+        "videoId": "6wzqXN7vxf4",
+        "title": "Perhimpunan Agung UMNO Khas 9 Januari 2027 Buat Keputusan Dasar | Buletin Utama, 24 Disember 2026",
+        "published": "2026-12-24T11:56:24.000Z",
+        "duration": 3556,
         "embeddable": true
       },
-      "live": {
-        "videoId": "6wzqXN7vxf4",
-        "title": "Buletin Utama, 24 Disember 2026",
-        "start": "2026-12-24T11:56:24Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "observedLocal": "19:55",
+      "checked": "2026-12-24T19:14:14.746Z",
+      "observedLocal": "19:56",
       "history": [
         {
           "v": "KNxIZylxBxI",
@@ -645,20 +628,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "ob97qQa_0DA",
-        "title": "TOLOnews - 6pm News - 23 Dec 2026 | کشته‌شدن ۱۲ غیرنظامی در حمله‌های پاکستان بر پکتیکا",
-        "published": "2026-12-23T14:19:50.000Z",
-        "duration": 1156,
+        "videoId": "bLyDNPeLWQE",
+        "title": "TOLOnews - 6pm News - 24 Dec 2026 | حمله‌های تلافی‌جویانه امارت اسلامی بر پاکستان",
+        "published": "2026-12-24T14:33:28.000Z",
+        "duration": 1175,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
-        {
-          "v": "KvS6ckzPfVc",
-          "lag": 49
-        },
         {
           "v": "54tJF8asQ04",
           "lag": 78
@@ -694,10 +673,14 @@
         {
           "v": "ob97qQa_0DA",
           "lag": 50
+        },
+        {
+          "v": "bLyDNPeLWQE",
+          "lag": 63
         }
       ],
       "delivery": "posted",
-      "readyAfter": 60
+      "readyAfter": 65
     },
     "btv": {
       "latest": {
@@ -709,7 +692,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "stale": true,
       "history": [
         {
@@ -759,21 +742,16 @@
     },
     "kz24": {
       "latest": {
-        "videoId": "SZDomRy1EQs",
-        "title": "23 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2026-12-23T15:40:01.000Z",
-        "duration": 2924,
+        "videoId": "ZqO9zxc9cus",
+        "title": "24 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2026-12-24T16:42:20.000Z",
+        "duration": 3263,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "stale": true,
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
-        {
-          "v": "6pamhCoNjcg",
-          "lag": 136
-        },
         {
           "v": "TRMSe3ES3K8",
           "lag": 230
@@ -809,29 +787,28 @@
         {
           "v": "SZDomRy1EQs",
           "lag": 100
+        },
+        {
+          "v": "ZqO9zxc9cus",
+          "lag": 162
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 125
     },
     "geo": {
       "latest": {
-        "videoId": "10TbNzaOI7Y",
-        "title": "Great News from Russia for Pakistan..!! | 9PM Headlines Geo News (23 Dec 2026)",
-        "published": "2026-12-23T16:51:49.000Z",
-        "duration": 1422,
+        "videoId": "oJwKXZBPviw",
+        "title": "Fake Air Strike of Afghan Taliban..!! | 9PM Headlines Geo News (24 Dec 2026)",
+        "published": "2026-12-24T16:56:12.000Z",
+        "duration": 1311,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "stale": true,
+      "checked": "2026-12-24T19:14:14.746Z",
+      "observedLocal": "21:56",
       "history": [
-        {
-          "v": "x7S39Ctu0eI",
-          "lag": 81
-        },
         {
           "v": "Zc66OU660nQ",
           "lag": 46
@@ -867,17 +844,20 @@
         {
           "v": "10TbNzaOI7Y",
           "lag": 52
+        },
+        {
+          "v": "oJwKXZBPviw",
+          "lag": 56
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 55
     },
     "trt": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-24T11:56:07.082Z"
+        "checked": "2026-12-24T19:14:14.746Z"
       },
       "history": []
     },
@@ -891,7 +871,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "stale": true,
       "history": [
         {
@@ -949,7 +929,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "stale": true,
       "history": [
         {
@@ -1007,7 +987,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "Wg4a3cm8Wvs",
@@ -1057,27 +1037,23 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-24T11:56:07.082Z"
+        "checked": "2026-12-24T19:14:14.746Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "KkI-rb_maFM",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና... ታኅሣሥ 14/2019 ዓ.ም |  ETV | EBC | EBCDOTSTREAM",
-        "published": "2026-12-23T16:59:08.000Z",
-        "duration": 3217,
+        "videoId": "bPSICHNGkPk",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና... ታኅሣሥ 15/2019 ዓ.ም  ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-12-24T17:00:11.000Z",
+        "duration": 3024,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "observedLocal": "19:59",
+      "checked": "2026-12-24T19:14:14.746Z",
+      "observedLocal": "20:00",
       "history": [
-        {
-          "v": "I3u3_sXCXbk",
-          "lag": -1
-        },
         {
           "v": "-B9CvZ3mnEk",
           "lag": -1
@@ -1113,6 +1089,10 @@
         {
           "v": "KkI-rb_maFM",
           "lag": -1
+        },
+        {
+          "v": "bPSICHNGkPk",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1120,20 +1100,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "qUioEfXsg5Y",
-        "title": "Izindaba zesiZulu @19H00 l 23 December 2026",
-        "published": "2026-12-23T18:00:40.000Z",
-        "duration": 1568,
+        "videoId": "Ejlj6TI5o_8",
+        "title": "Iindaba zesiXhosa @19H00 | 24 December 2026",
+        "published": "2026-12-24T18:04:50.000Z",
+        "duration": 1320,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
-        {
-          "v": "YzoXR1s4xKU",
-          "lag": 55
-        },
         {
           "v": "nF6s4I58RrA",
           "lag": 53
@@ -1169,6 +1145,10 @@
         {
           "v": "qUioEfXsg5Y",
           "lag": 61
+        },
+        {
+          "v": "Ejlj6TI5o_8",
+          "lag": 65
         }
       ],
       "delivery": "posted",
@@ -1184,7 +1164,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "ynaENteOFW4",
@@ -1232,21 +1212,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "8ZCrD-dYpGU",
-        "title": "Крупнейшая танковая атака РФ. Готовится новый масштабный обмен. SpaceX поссорилась с Украиной",
-        "published": "2026-12-24T10:59:41.000Z",
-        "duration": 1672,
+        "videoId": "6dGsCzta1kg",
+        "title": "Итоги первого дня перемирия. Дети Путина и Кабаевой сменили отчество. Михалков поспорил с Путиным",
+        "published": "2026-12-24T15:00:16.000Z",
+        "duration": 2906,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "observedLocal": "11:59",
+      "checked": "2026-12-24T19:14:14.746Z",
+      "observedLocal": "16:00",
       "history": [
-        {
-          "v": "p8AHDNDG-gs",
-          "lag": 1260
-        },
         {
           "v": "ppcGU0rfwxc",
           "lag": null
@@ -1282,6 +1258,10 @@
         {
           "v": "8ZCrD-dYpGU",
           "lag": 1020
+        },
+        {
+          "v": "6dGsCzta1kg",
+          "lag": 1260
         }
       ],
       "delivery": "posted",
@@ -1297,7 +1277,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "stale": true,
       "history": [
         {
@@ -1349,7 +1329,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-24T11:56:07.082Z"
+        "checked": "2026-12-24T19:14:14.746Z"
       },
       "history": []
     },
@@ -1362,7 +1342,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1370,9 +1350,9 @@
     },
     "ert": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-24T11:56:07.082Z"
+        "checked": "2026-12-24T19:14:14.746Z"
       },
       "history": []
     },
@@ -1386,7 +1366,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "GYopwyPKxJA",
@@ -1440,19 +1420,15 @@
         "duration": 3511,
         "embeddable": true
       },
-      "live": null,
-      "upcoming": {
+      "live": {
         "videoId": "wQpN_o5qtLg",
-        "title": "Le journal de 20h de France Télévisions - 24 Dec 2026",
-        "scheduledStart": "2026-12-24T18:57:00Z"
+        "title": "Le journal de 20h de France Télévisions - 24 décembre 2026",
+        "start": "2026-12-24T18:57:21Z"
       },
-      "checked": "2026-12-24T11:56:07.082Z",
-      "observedLocal": "19:57",
+      "upcoming": null,
+      "checked": "2026-12-24T19:14:14.746Z",
+      "stale": true,
       "history": [
-        {
-          "v": "eO26M0hsPW4",
-          "lag": -2
-        },
         {
           "v": "w9nmOfWPQA0",
           "lag": -3
@@ -1488,6 +1464,10 @@
         {
           "v": "bNR9GGWixXA",
           "lag": -3
+        },
+        {
+          "v": "wQpN_o5qtLg",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -1503,7 +1483,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "5pBgR8Q-xKc",
@@ -1553,7 +1533,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-24T11:56:07.082Z"
+        "checked": "2026-12-24T19:14:14.746Z"
       },
       "history": []
     },
@@ -1561,7 +1541,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-24T11:56:07.082Z"
+        "checked": "2026-12-24T19:14:14.746Z"
       },
       "history": []
     },
@@ -1573,15 +1553,15 @@
         "duration": 3579,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "RXhBFk_NB_o",
+        "title": "LIVE: News360; One Killed In Fresh Bunkpurugu Violence || 24-12-2026",
+        "start": "2026-12-24T19:05:40Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "observedLocal": "19:02",
       "history": [
-        {
-          "v": "OlkJ-1jDVVQ",
-          "lag": 2
-        },
         {
           "v": "KMhttd-7y4Q",
           "lag": 2
@@ -1617,6 +1597,10 @@
         {
           "v": "et3Tv6ybzjU",
           "lag": 2
+        },
+        {
+          "v": "RXhBFk_NB_o",
+          "lag": 6
         }
       ],
       "delivery": "live",
@@ -1632,7 +1616,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "aFktiRHRZP4",
@@ -1688,7 +1672,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1745,8 +1729,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "observedLocal": "22:00",
+      "checked": "2026-12-24T19:14:14.746Z",
+      "stale": true,
       "history": [
         {
           "v": "KjFbnHLKR2s",
@@ -1789,6 +1773,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1802,7 +1787,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1859,7 +1844,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "stale": true,
       "history": [
         {
@@ -1917,7 +1902,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "jjZVIvOENts",
@@ -1973,7 +1958,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "nbhACNINYSU",
@@ -2029,7 +2014,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
+      "checked": "2026-12-24T19:14:14.746Z",
       "history": [
         {
           "v": "H1c7Qd46Sng",
@@ -2084,9 +2069,13 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-24T11:56:07.082Z",
-      "observedLocal": "22:59",
+      "upcoming": {
+        "videoId": "QR9hFDUvgGg",
+        "title": "EN VIVO: Las noticias de la noche, jueves 24 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-25T04:00:00Z"
+      },
+      "checked": "2026-12-24T19:14:14.746Z",
+      "stale": true,
       "history": [
         {
           "v": "UOnGbprG5rQ",
@@ -2146,8 +2135,8 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-24T23:00:00Z"
       },
-      "checked": "2026-12-24T11:56:07.082Z",
-      "observedLocal": "19:59",
+      "checked": "2026-12-24T19:14:14.746Z",
+      "stale": true,
       "history": [
         {
           "v": "xIJz8uYWo-E",
