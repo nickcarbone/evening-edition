@@ -1,29 +1,21 @@
 {
-  "generated": "2026-12-23T23:29:54.233Z",
-  "lastFull": "2026-12-23T23:29:54.233Z",
+  "generated": "2026-12-24T03:41:52.749Z",
+  "lastFull": "2026-12-24T03:41:52.749Z",
   "country": "US",
   "bulletins": {
     "cultura": {
       "latest": {
-        "videoId": "RU4ROCe8qY0",
-        "title": "JORNAL DA CULTURA | Trump recebe o novo primeiro ministro de Israel | 22/12/2026",
-        "published": "2026-12-22T23:55:11.000Z",
-        "duration": 3035,
+        "videoId": "p2AtFdiUGy0",
+        "title": "JORNAL DA CULTURA | Trabuco fecha equipe do Ministério da Fazenda | 23/12/202",
+        "published": "2026-12-23T23:55:11.000Z",
+        "duration": 3120,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "p2AtFdiUGy0",
-        "title": "JORNAL DA CULTURA | Trabuco fecha equipe do Ministério da Fazenda | 23/12/202",
-        "scheduledStart": "2026-12-24T00:00:00Z"
-      },
-      "checked": "2026-12-23T23:29:54.233Z",
+      "upcoming": null,
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "20:55",
       "history": [
-        {
-          "v": "Kfl942W7Pkg",
-          "lag": -5
-        },
         {
           "v": "dopfnxcoKuw",
           "lag": 1435
@@ -59,6 +51,10 @@
         {
           "v": "RU4ROCe8qY0",
           "lag": -5
+        },
+        {
+          "v": "p2AtFdiUGy0",
+          "lag": -5
         }
       ],
       "delivery": "live",
@@ -66,20 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "j6bodQVD06U",
-        "title": "Noticias Caracol | Emisión central (22 de diciembre de 2026)",
-        "published": "2026-12-23T03:29:30.000Z",
-        "duration": 3283,
+        "videoId": "KfkC9hZXQhU",
+        "title": "Noticias Caracol | Emisión central (23 de diciembre de 2026)",
+        "published": "2026-12-24T03:26:07.000Z",
+        "duration": 3370,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
-        {
-          "v": "mSMvwYwdsdw",
-          "lag": 1264
-        },
         {
           "v": "78NvTGXaKF0",
           "lag": 171
@@ -115,10 +107,14 @@
         {
           "v": "j6bodQVD06U",
           "lag": 210
+        },
+        {
+          "v": "KfkC9hZXQhU",
+          "lag": 206
         }
       ],
       "delivery": "posted",
-      "readyAfter": 230
+      "readyAfter": 210
     },
     "nmas": {
       "latest": {
@@ -130,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [
         {
@@ -188,7 +184,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [
         {
@@ -246,7 +242,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "PVWRQi1XMfM",
@@ -294,25 +290,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "-O6ZPQDpJig",
-        "title": "TV Patrol Playback Europe | December 23, 2026",
-        "published": "2026-12-23T17:30:08.000Z",
+        "videoId": "YjGEVUHkooI",
+        "title": "TV Patrol Playback North America | December 23, 2026",
+        "published": "2026-12-24T01:30:09.000Z",
         "duration": 4343,
         "embeddable": true
       },
-      "live": {
-        "videoId": "rgEbmdCmHmw",
-        "title": "TV Patrol Playback North America | December 23, 2026",
-        "start": "2026-12-23T22:30:10Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
-      "observedLocal": "01:30",
+      "checked": "2026-12-24T03:41:52.749Z",
+      "observedLocal": "09:30",
       "history": [
-        {
-          "v": "LV3EYuMKPjY",
-          "lag": null
-        },
         {
           "v": "Ch5UHrhNsHg",
           "lag": 421
@@ -348,10 +336,14 @@
         {
           "v": "rgEbmdCmHmw",
           "lag": 720
+        },
+        {
+          "v": "YjGEVUHkooI",
+          "lag": 900
         }
       ],
       "delivery": "posted",
-      "readyAfter": 720
+      "readyAfter": 900
     },
     "cctv": {
       "latest": {
@@ -363,7 +355,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "yjssrrQp_MI",
@@ -419,7 +411,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "EfITOBU-wIA",
@@ -475,7 +467,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "18:00",
       "history": [
         {
@@ -532,8 +524,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
-      "observedLocal": "20:57",
+      "checked": "2026-12-24T03:41:52.749Z",
+      "stale": true,
       "history": [
         {
           "v": "i-rSabKAOjI",
@@ -576,6 +568,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -589,7 +582,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -646,7 +639,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "KvS6ckzPfVc",
@@ -702,7 +695,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [
         {
@@ -760,7 +753,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "6pamhCoNjcg",
@@ -816,8 +809,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
-      "observedLocal": "21:51",
+      "checked": "2026-12-24T03:41:52.749Z",
+      "stale": true,
       "history": [
         {
           "v": "x7S39Ctu0eI",
@@ -860,6 +853,7 @@
           "lag": 52
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 55
     },
@@ -867,7 +861,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-23T23:29:54.233Z"
+        "checked": "2026-12-24T03:41:52.749Z"
       },
       "history": []
     },
@@ -881,7 +875,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [
         {
@@ -939,7 +933,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [
         {
@@ -997,7 +991,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "Wg4a3cm8Wvs",
@@ -1047,7 +1041,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T23:29:54.233Z"
+        "checked": "2026-12-24T03:41:52.749Z"
       },
       "history": []
     },
@@ -1061,7 +1055,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1118,7 +1112,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "YzoXR1s4xKU",
@@ -1174,7 +1168,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "ynaENteOFW4",
@@ -1222,21 +1216,16 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "A4d6BQmLMKI",
-        "title": "Россияне записываются на «расстрел». Новый год без интернета. Сардарова проверит СК",
-        "published": "2026-12-23T15:00:11.000Z",
-        "duration": 3731,
+        "videoId": "ckqS4pttCtM",
+        "title": "ЛИПСИЦ. Что будет с экономикой в 2027: увольнения, рост налогов, аварии ЖКХ, угроза дефолта",
+        "published": "2026-12-24T03:00:18.000Z",
+        "duration": 1619,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
-      "observedLocal": "16:00",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
-        {
-          "v": "8wvjAK5SjAs",
-          "lag": 601
-        },
         {
           "v": "tciqny0aQIg",
           "lag": 1020
@@ -1272,6 +1261,10 @@
         {
           "v": "A4d6BQmLMKI",
           "lag": 1260
+        },
+        {
+          "v": "ckqS4pttCtM",
+          "lag": 540
         }
       ],
       "delivery": "posted",
@@ -1287,7 +1280,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [
         {
@@ -1339,7 +1332,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T23:29:54.233Z"
+        "checked": "2026-12-24T03:41:52.749Z"
       },
       "history": []
     },
@@ -1352,7 +1345,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1362,7 +1355,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T23:29:54.233Z"
+        "checked": "2026-12-24T03:41:52.749Z"
       },
       "history": []
     },
@@ -1376,7 +1369,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "GYopwyPKxJA",
@@ -1432,7 +1425,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1489,7 +1482,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "5pBgR8Q-xKc",
@@ -1539,7 +1532,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-23T23:29:54.233Z"
+        "checked": "2026-12-24T03:41:52.749Z"
       },
       "history": []
     },
@@ -1547,7 +1540,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-23T23:29:54.233Z"
+        "checked": "2026-12-24T03:41:52.749Z"
       },
       "history": []
     },
@@ -1561,7 +1554,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "19:02",
       "history": [
         {
@@ -1618,7 +1611,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
         {
           "v": "aFktiRHRZP4",
@@ -1674,7 +1667,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1731,7 +1724,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1780,21 +1773,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "7xYM5lHLX5g",
-        "title": "Global National: Dec. 22, 2026 | Winter storms slam several provinces days before Christmas",
-        "published": "2026-12-23T03:00:11.000Z",
-        "duration": 1296,
+        "videoId": "OOcBMTP-FWw",
+        "title": "Global National: Dec. 23, 2026 | Canadian diplomat building hit in Russian drone strike on Ukraine",
+        "published": "2026-12-24T03:00:10.000Z",
+        "duration": 1324,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "8JVPgfDPSDI",
-          "lag": 270
-        },
         {
           "v": "RymsZVc5eXo",
           "lag": 270
@@ -1830,6 +1819,10 @@
         {
           "v": "7xYM5lHLX5g",
           "lag": 270
+        },
+        {
+          "v": "OOcBMTP-FWw",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1845,7 +1838,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [
         {
@@ -1895,20 +1888,16 @@
     },
     "pbs": {
       "latest": {
-        "videoId": "7y-HY0m0lAc",
-        "title": "PBS News Hour full episode, Dec. 22, 2026",
-        "published": "2026-12-23T00:33:15.000Z",
-        "duration": 3407,
+        "videoId": "NUzvdIJYpX8",
+        "title": "PBS News Hour full episode, Dec. 23, 2026",
+        "published": "2026-12-24T00:14:16.000Z",
+        "duration": 3480,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
-        {
-          "v": "u7jQO64P0RQ",
-          "lag": 85
-        },
         {
           "v": "jjZVIvOENts",
           "lag": 86
@@ -1944,6 +1933,10 @@
         {
           "v": "7y-HY0m0lAc",
           "lag": 93
+        },
+        {
+          "v": "NUzvdIJYpX8",
+          "lag": 74
         }
       ],
       "delivery": "posted",
@@ -1951,20 +1944,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "hMEZ7oY1UFk",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 22",
-        "published": "2026-12-23T02:59:15.000Z",
-        "duration": 1149,
+        "videoId": "xdcixV5vw9w",
+        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 23",
+        "published": "2026-12-24T02:56:44.000Z",
+        "duration": 944,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
-        {
-          "v": "pnMFFvxrxmI",
-          "lag": 74
-        },
         {
           "v": "nbhACNINYSU",
           "lag": 225
@@ -2000,6 +1989,10 @@
         {
           "v": "hMEZ7oY1UFk",
           "lag": 209
+        },
+        {
+          "v": "xdcixV5vw9w",
+          "lag": 207
         }
       ],
       "delivery": "posted",
@@ -2007,20 +2000,16 @@
     },
     "abc": {
       "latest": {
-        "videoId": "i1bIghk3P-M",
-        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 22, 2026",
-        "published": "2026-12-23T03:17:44.000Z",
-        "duration": 1208,
+        "videoId": "ao6GvxfdZi0",
+        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 23, 2026",
+        "published": "2026-12-24T03:00:36.000Z",
+        "duration": 1198,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
+      "checked": "2026-12-24T03:41:52.749Z",
       "history": [
-        {
-          "v": "MYXGqHZHm_A",
-          "lag": 240
-        },
         {
           "v": "H1c7Qd46Sng",
           "lag": 210
@@ -2056,10 +2045,14 @@
         {
           "v": "i1bIghk3P-M",
           "lag": 228
+        },
+        {
+          "v": "ao6GvxfdZi0",
+          "lag": 211
         }
       ],
       "delivery": "posted",
-      "readyAfter": 230
+      "readyAfter": 215
     },
     "telemundo": {
       "latest": {
@@ -2070,12 +2063,8 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "XKcHRPtUndE",
-        "title": "EN VIVO: Las noticias de la noche, miércoles 23 de diciembre de 2026 | Noticias Telemundo",
-        "scheduledStart": "2026-12-24T04:00:00Z"
-      },
-      "checked": "2026-12-23T23:29:54.233Z",
+      "upcoming": null,
+      "checked": "2026-12-24T03:41:52.749Z",
       "stale": true,
       "history": [
         {
@@ -2119,25 +2108,26 @@
           "lag": 269
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
     "telenoche": {
       "latest": {
-        "videoId": "GTjFljuNKro",
-        "title": "Tini Stoessel publicó fotos de su boda con Rodrigo De Paul | Telenoche del 22/12/26",
-        "published": "2026-12-22T22:59:32.000Z",
-        "duration": 2252,
+        "videoId": "DwpyWPFM-N0",
+        "title": "Feroz tiroteo entre gendarmes y una banda narco en San Andrés de Giles | Telenoche del 23/12/26",
+        "published": "2026-12-23T22:59:04.000Z",
+        "duration": 3430,
         "embeddable": true
       },
-      "live": {
-        "videoId": "DwpyWPFM-N0",
+      "live": null,
+      "upcoming": {
+        "videoId": "nnTnQjD73QI",
         "title": "TELENOCHE ¡EN VIVO!",
-        "start": "2026-12-23T22:59:04Z"
+        "scheduledStart": "2026-12-24T23:00:00Z"
       },
-      "upcoming": null,
-      "checked": "2026-12-23T23:29:54.233Z",
-      "stale": true,
+      "checked": "2026-12-24T03:41:52.749Z",
+      "observedLocal": "19:59",
       "history": [
         {
           "v": "xIJz8uYWo-E",
