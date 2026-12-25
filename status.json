@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T06:57:10.695Z",
-  "lastFull": "2026-12-25T06:57:10.695Z",
+  "generated": "2026-12-25T15:10:58.986Z",
+  "lastFull": "2026-12-25T15:10:58.986Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "mpLDyGlwYDI",
@@ -69,7 +69,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "78NvTGXaKF0",
@@ -125,7 +125,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -182,7 +182,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [
         {
@@ -226,26 +226,21 @@
           "lag": 172
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 195
     },
     "tvb": {
       "latest": {
-        "videoId": "FPVdl8zXylo",
-        "title": "無綫TVB六點半新聞報道｜Megaspeed捲輝達晶片走私醜聞 新加坡據報下周一提刑事起訴｜德國亞琛聖誕節期間加緊製作特色香料薑餅 風味獨特吸引不少旅客選購｜澳洲珀斯通過審議近六年住宅開發計劃｜TVB",
-        "published": "2026-12-24T10:48:33.000Z",
-        "duration": 2116,
+        "videoId": "gyKvUwjXP0I",
+        "title": "無綫TVB六點半新聞報道｜特朗普稱將決定是否對古巴採取軍事行動 古巴警告發動侵略將面對「人間煉獄」｜日本山梨縣護老院員工涉多次毆打院友 院方指涉事職員已離職｜聖誕節｜悉尼或迎來14年來最冷聖誕｜TVB",
+        "published": "2026-12-25T10:45:19.000Z",
+        "duration": 2016,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
-        {
-          "v": "yiGp-I8-TgE",
-          "lag": 14
-        },
         {
           "v": "hyP-eT9CY_g",
           "lag": 17
@@ -281,6 +276,10 @@
         {
           "v": "FPVdl8zXylo",
           "lag": 19
+        },
+        {
+          "v": "gyKvUwjXP0I",
+          "lag": 15
         }
       ],
       "delivery": "posted",
@@ -288,21 +287,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "qrUjzDPaHbo",
-        "title": "TV Patrol Playback North America | December 24, 2026",
-        "published": "2026-12-25T01:30:07.000Z",
-        "duration": 4243,
+        "videoId": "AOi7z-7irz0",
+        "title": "TV Patrol Playback | December 25, 2026",
+        "published": "2026-12-25T12:30:07.000Z",
+        "duration": 4078,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-25T15:10:58.986Z",
+      "observedLocal": "20:30",
       "history": [
-        {
-          "v": "ZV2uhVIL6gU",
-          "lag": 900
-        },
         {
           "v": "1MVKXpTyKgs",
           "lag": -9
@@ -338,10 +333,14 @@
         {
           "v": "qrUjzDPaHbo",
           "lag": 900
+        },
+        {
+          "v": "AOi7z-7irz0",
+          "lag": 120
         }
       ],
       "delivery": "posted",
-      "readyAfter": 900
+      "readyAfter": 720
     },
     "cctv": {
       "latest": {
@@ -353,7 +352,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "VdzoE4wZYsE",
@@ -401,20 +400,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "pTw2YTFZh98",
-        "title": "20261224 公視晚間新聞 完整版（無網路版權內容除外）｜美通過新晶片出口管制措施 經濟部：初估對台影響有限",
-        "published": "2026-12-24T12:28:09.000Z",
-        "duration": 3233,
+        "videoId": "UaJ_fibEFdQ",
+        "title": "20261225 公視晚間新聞 完整版（無網路版權內容除外）｜22縣市正副議長選舉 國民黨獲雙北等26席次",
+        "published": "2026-12-25T12:29:50.000Z",
+        "duration": 3189,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
-        {
-          "v": "lww9T1CFYe0",
-          "lag": 99
-        },
         {
           "v": "bXvFRzJrB3w",
           "lag": 100
@@ -450,6 +445,10 @@
         {
           "v": "pTw2YTFZh98",
           "lag": 88
+        },
+        {
+          "v": "UaJ_fibEFdQ",
+          "lag": 90
         }
       ],
       "delivery": "posted",
@@ -457,21 +456,17 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "SLuouXT1NCk",
-        "title": "ข่าวค่ำ | 24 ธ.ค. 69",
-        "published": "2026-12-24T11:01:04.000Z",
-        "duration": 8817,
+        "videoId": "tWifJF4W6Pw",
+        "title": "ข่าวค่ำ | 25 ธ.ค. 69",
+        "published": "2026-12-25T10:59:19.000Z",
+        "duration": 9182,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
-      "observedLocal": "18:01",
+      "checked": "2026-12-25T15:10:58.986Z",
+      "observedLocal": "17:59",
       "history": [
-        {
-          "v": "ageWT-5nNeg",
-          "lag": 0
-        },
         {
           "v": "WHIAIni9xZA",
           "lag": 0
@@ -507,6 +502,10 @@
         {
           "v": "SLuouXT1NCk",
           "lag": 1
+        },
+        {
+          "v": "tWifJF4W6Pw",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -514,21 +513,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "OmTEqZ74Bk4",
-        "title": "[풀영상] 뉴스9 : 대립·충돌 대신 “찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목 – 2026년 12월 24일(목) / KBS",
-        "published": "2026-12-24T11:57:23.000Z",
-        "duration": 2794,
+        "videoId": "gdrgWEbk9Mc",
+        "title": "[풀영상] 뉴스9 : 성탄절 한파에 밤사이 많은 눈…서해안 최대 30cm↑ – 2026년 12월 25일(금) / KBS",
+        "published": "2026-12-25T11:57:50.000Z",
+        "duration": 1238,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
-      "stale": true,
+      "checked": "2026-12-25T15:10:58.986Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "nam1WsU3b6c",
-          "lag": -2
-        },
         {
           "v": "Gkl8xBv5Ru8",
           "lag": -2
@@ -564,29 +559,28 @@
         {
           "v": "OmTEqZ74Bk4",
           "lag": -3
+        },
+        {
+          "v": "gdrgWEbk9Mc",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "6wzqXN7vxf4",
-        "title": "Perhimpunan Agung UMNO Khas 9 Januari 2027 Buat Keputusan Dasar | Buletin Utama, 24 Disember 2026",
-        "published": "2026-12-24T11:56:24.000Z",
-        "duration": 3556,
+        "videoId": "2uEcVCv53VY",
+        "title": "Serangan Bunuh Diri Ketika Solat Di Pakistan Ragut 27 Nyawa | Buletin Utama, 25 Disember 2026",
+        "published": "2026-12-25T11:57:08.000Z",
+        "duration": 3820,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
-      "observedLocal": "19:56",
+      "checked": "2026-12-25T15:10:58.986Z",
+      "observedLocal": "19:57",
       "history": [
-        {
-          "v": "KNxIZylxBxI",
-          "lag": -4
-        },
         {
           "v": "Cr_RJ_Ke808",
           "lag": -4
@@ -622,6 +616,10 @@
         {
           "v": "6wzqXN7vxf4",
           "lag": -4
+        },
+        {
+          "v": "2uEcVCv53VY",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -629,20 +627,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "bLyDNPeLWQE",
-        "title": "TOLOnews - 6pm News - 24 Dec 2026 | حمله‌های تلافی‌جویانه امارت اسلامی بر پاکستان",
-        "published": "2026-12-24T14:33:28.000Z",
-        "duration": 1175,
+        "videoId": "9Q7pVsP8lqY",
+        "title": "TOLOnews- 6pm News - 25 Dec 2026 | آکسیوس: گفت‌وگوهای محرمانه ویتکاف با ا.ا سرنوشت حبیبی را روشن کرد",
+        "published": "2026-12-25T14:29:48.000Z",
+        "duration": 1028,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
-        {
-          "v": "54tJF8asQ04",
-          "lag": 78
-        },
         {
           "v": "qQWO3mBd-JA",
           "lag": 1
@@ -678,10 +672,14 @@
         {
           "v": "bLyDNPeLWQE",
           "lag": 63
+        },
+        {
+          "v": "9Q7pVsP8lqY",
+          "lag": 60
         }
       ],
       "delivery": "posted",
-      "readyAfter": 65
+      "readyAfter": 60
     },
     "btv": {
       "latest": {
@@ -693,7 +691,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [
         {
@@ -751,7 +749,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [
         {
@@ -809,7 +807,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [
         {
@@ -861,7 +859,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-25T06:57:10.695Z"
+        "checked": "2026-12-25T15:10:58.986Z"
       },
       "history": []
     },
@@ -875,7 +873,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [
         {
@@ -933,7 +931,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [
         {
@@ -991,7 +989,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "MqLWpduZ7QM",
@@ -1041,7 +1039,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-25T06:57:10.695Z"
+        "checked": "2026-12-25T15:10:58.986Z"
       },
       "history": []
     },
@@ -1055,7 +1053,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1112,7 +1110,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "nF6s4I58RrA",
@@ -1168,7 +1166,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "ucLTjjmXroo",
@@ -1216,25 +1214,21 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "_oa8PuNH1nk",
-        "title": "Путин о перемирии. Третий замерзший в Дудинке. Трамп отверг причастность России к взрыву в Сербии",
-        "published": "2026-12-25T05:59:46.000Z",
-        "duration": 2841,
+        "videoId": "jT6BEmSTBSM",
+        "title": "Жителям Дудинки сказали скинуться на ремонт труб. Под Тулой обрушилась школа. ФСБ зацензурирует игры",
+        "published": "2026-12-25T10:59:26.000Z",
+        "duration": 1701,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "gLY4NKsHSNY",
+        "title": "Непобеда. Худший год Путина. Элиты: пора заканчивать. Что скрывают о российской армии. Война с НАТО?",
+        "start": "2026-12-25T14:59:42Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
-      "observedLocal": "06:59",
+      "checked": "2026-12-25T15:10:58.986Z",
+      "observedLocal": "11:59",
       "history": [
-        {
-          "v": "XhLBhWfc-hM",
-          "lag": null
-        },
-        {
-          "v": "y1aX5ilvljw",
-          "lag": null
-        },
         {
           "v": "uqx-MFAicAI",
           "lag": null
@@ -1266,6 +1260,14 @@
         {
           "v": "_oa8PuNH1nk",
           "lag": 720
+        },
+        {
+          "v": "gLY4NKsHSNY",
+          "lag": 1260
+        },
+        {
+          "v": "jT6BEmSTBSM",
+          "lag": 1019
         }
       ],
       "delivery": "posted",
@@ -1281,7 +1283,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [
         {
@@ -1333,7 +1335,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-25T06:57:10.695Z"
+        "checked": "2026-12-25T15:10:58.986Z"
       },
       "history": []
     },
@@ -1346,7 +1348,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1356,7 +1358,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-25T06:57:10.695Z"
+        "checked": "2026-12-25T15:10:58.986Z"
       },
       "history": []
     },
@@ -1370,7 +1372,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "icUab5SltmE",
@@ -1425,9 +1427,13 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
-      "observedLocal": "19:57",
+      "upcoming": {
+        "videoId": "DwQg7tlT1_I",
+        "title": "Le journal de 20h de France Télévisions - 25 décembre 2026",
+        "scheduledStart": "2026-12-25T18:57:00Z"
+      },
+      "checked": "2026-12-25T15:10:58.986Z",
+      "stale": true,
       "history": [
         {
           "v": "w9nmOfWPQA0",
@@ -1483,7 +1489,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "e18A3yuWrNk",
@@ -1533,7 +1539,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-25T06:57:10.695Z"
+        "checked": "2026-12-25T15:10:58.986Z"
       },
       "history": []
     },
@@ -1541,7 +1547,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-25T06:57:10.695Z"
+        "checked": "2026-12-25T15:10:58.986Z"
       },
       "history": []
     },
@@ -1555,7 +1561,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "observedLocal": "19:05",
       "history": [
         {
@@ -1612,7 +1618,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "P5VdPJ20P8w",
@@ -1668,7 +1674,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1725,7 +1731,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1782,7 +1788,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1839,7 +1845,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "stale": true,
       "history": [
         {
@@ -1897,7 +1903,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "FI-469BYGN8",
@@ -1953,7 +1959,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "4tYiaZqqXG0",
@@ -2009,7 +2015,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "history": [
         {
           "v": "5WkU0FMaTbU",
@@ -2058,14 +2064,18 @@
     "telemundo": {
       "latest": {
         "videoId": "QR9hFDUvgGg",
-        "title": "EN VIVO: Las noticias de la noche, jueves 24 de diciembre de 2026 | Noticias Telemundo",
+        "title": "Las noticias de la noche, jueves 24 de diciembre de 2026 | Noticias Telemundo",
         "published": "2026-12-25T03:59:13.000Z",
-        "duration": 1853,
+        "duration": 1558,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-25T06:57:10.695Z",
+      "upcoming": {
+        "videoId": "hXb4bNL6FvM",
+        "title": "EN VIVO: Las noticias de la noche, viernes 25 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-26T04:00:00Z"
+      },
+      "checked": "2026-12-25T15:10:58.986Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2126,7 +2136,7 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-25T23:00:00Z"
       },
-      "checked": "2026-12-25T06:57:10.695Z",
+      "checked": "2026-12-25T15:10:58.986Z",
       "observedLocal": "19:59",
       "history": [
         {
