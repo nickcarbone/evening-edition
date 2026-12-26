@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T15:53:18.697Z",
-  "lastFull": "2026-12-26T15:53:18.697Z",
+  "generated": "2026-12-26T20:26:55.518Z",
+  "lastFull": "2026-12-26T20:26:55.518Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "-tkvP1gGprk",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "22:29",
       "history": [
         {
@@ -183,7 +183,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "42yaXQYF47E",
@@ -239,7 +239,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "SOTWoYuH96Q",
@@ -295,8 +295,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-26T20:26:55.518Z",
+      "stale": true,
       "history": [
         {
           "v": "rgEbmdCmHmw",
@@ -352,7 +352,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "VdzoE4wZYsE",
@@ -408,7 +408,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "QmWThGmz9S8",
@@ -459,12 +459,12 @@
         "videoId": "bvFj5hoFJkI",
         "title": "ข่าวค่ำ | 26 ธ.ค. 69",
         "published": "2026-12-26T11:01:28.000Z",
-        "duration": 8111,
+        "duration": 8068,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "18:01",
       "history": [
         {
@@ -521,7 +521,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "20:58",
       "history": [
         {
@@ -578,7 +578,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "19:56",
       "history": [
         {
@@ -635,7 +635,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "0cHMc-xrfI4",
@@ -691,7 +691,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "stale": true,
       "history": [
         {
@@ -748,7 +748,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "9oAatV_EJg4",
@@ -796,21 +796,17 @@
     },
     "geo": {
       "latest": {
-        "videoId": "oJwKXZBPviw",
-        "title": "Fake Air Strike of Afghan Taliban..!! | 9PM Headlines Geo News (24 Dec 2026)",
-        "published": "2026-12-24T16:56:12.000Z",
-        "duration": 1311,
+        "videoId": "v-vRIo1JF6k",
+        "title": "Ceasefire Ends - Russia Attacks Ukraine | 9PM Headlines Geo News (26 Dec 2026)",
+        "published": "2026-12-26T16:45:57.000Z",
+        "duration": 842,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
-      "stale": true,
+      "checked": "2026-12-26T20:26:55.518Z",
+      "observedLocal": "21:45",
       "history": [
-        {
-          "v": "Zc66OU660nQ",
-          "lag": 46
-        },
         {
           "v": "AcDHa-9VqS8",
           "lag": 55
@@ -846,9 +842,12 @@
         {
           "v": "oJwKXZBPviw",
           "lag": 56
+        },
+        {
+          "v": "v-vRIo1JF6k",
+          "lag": 46
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 55
     },
@@ -856,7 +855,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T15:53:18.697Z"
+        "checked": "2026-12-26T20:26:55.518Z"
       },
       "history": []
     },
@@ -870,7 +869,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "stale": true,
       "history": [
         {
@@ -928,7 +927,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "stale": true,
       "history": [
         {
@@ -978,20 +977,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "T0lXJn9LqPI",
-        "title": "DNEVNIK - CELA EMISIJA - 25.12.2026.",
-        "published": "2026-12-25T20:30:58.000Z",
-        "duration": 2956,
+        "videoId": "0zoq_30Ci_M",
+        "title": "DNEVNIK - CELA EMISIJA - 26.12.2026.",
+        "published": "2026-12-26T20:20:24.000Z",
+        "duration": 2861,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
-        {
-          "v": "oLB9Uj81J4c",
-          "lag": 200
-        },
         {
           "v": "-faa18siusI",
           "lag": 178
@@ -1027,6 +1022,10 @@
         {
           "v": "T0lXJn9LqPI",
           "lag": 181
+        },
+        {
+          "v": "0zoq_30Ci_M",
+          "lag": 170
         }
       ],
       "delivery": "posted",
@@ -1036,27 +1035,23 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T15:53:18.697Z"
+        "checked": "2026-12-26T20:26:55.518Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "rAlqMXxbd7s",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና... ታኅሣሥ 16/2019 ዓ.ም  |  ETV | EBC | EBCDOTSTREAM",
-        "published": "2026-12-25T17:00:39.000Z",
-        "duration": 2737,
+        "videoId": "cx0prkoyqWI",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና... ታኅሣሥ 17/2019 ዓ.ም  |  ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-12-26T17:00:12.000Z",
+        "duration": 3283,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "20:00",
       "history": [
-        {
-          "v": "IgxlRzKWTYY",
-          "lag": 0
-        },
         {
           "v": "OTxJE8KPSwg",
           "lag": 0
@@ -1092,6 +1087,10 @@
         {
           "v": "rAlqMXxbd7s",
           "lag": 1
+        },
+        {
+          "v": "cx0prkoyqWI",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1099,20 +1098,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "kieEwBPinqc",
-        "title": "Izindaba zesiZulu @19H00 l 25 December 2026",
-        "published": "2026-12-25T18:25:54.000Z",
-        "duration": 1508,
+        "videoId": "H17mLdK0sZM",
+        "title": "Iindaba zesiXhosa @19H00 | 26 December 2026",
+        "published": "2026-12-26T18:07:24.000Z",
+        "duration": 1336,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
-        {
-          "v": "G6tm2G9Tp9E",
-          "lag": 65
-        },
         {
           "v": "_VFtJwEPbUs",
           "lag": 56
@@ -1148,27 +1143,27 @@
         {
           "v": "kieEwBPinqc",
           "lag": 86
+        },
+        {
+          "v": "H17mLdK0sZM",
+          "lag": 67
         }
       ],
       "delivery": "posted",
-      "readyAfter": 65
+      "readyAfter": 70
     },
     "hrt": {
       "latest": {
-        "videoId": "oXEFAgVcNjo",
-        "title": "Dnevnik, 25. 12. 2026.",
-        "published": "2026-12-25T20:02:21.000Z",
-        "duration": 3129,
+        "videoId": "23kTd_5COyM",
+        "title": "Dnevnik, 26. 12. 2026.",
+        "published": "2026-12-26T19:47:17.000Z",
+        "duration": 3147,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
-        {
-          "v": "yfMN0vaCvnE",
-          "lag": 91
-        },
         {
           "v": "5NZDAYGiuGU",
           "lag": 88
@@ -1204,6 +1199,10 @@
         {
           "v": "oXEFAgVcNjo",
           "lag": 122
+        },
+        {
+          "v": "23kTd_5COyM",
+          "lag": 107
         }
       ],
       "delivery": "posted",
@@ -1214,12 +1213,12 @@
         "videoId": "KIA0Yq4oWzc",
         "title": "Люди замерзают в Дудинке пятые сутки. В магазинах участились кражи. Мизулина против «госрасстрела»",
         "published": "2026-12-26T14:59:32.000Z",
-        "duration": 3035,
+        "duration": 2990,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "15:59",
       "history": [
         {
@@ -1268,21 +1267,17 @@
     },
     "tvp": {
       "latest": {
-        "videoId": "AGfv4sebH6o",
-        "title": "Jerzy Owsiak rezygnuje z kierowania WOŚP | 19.30 | 17.12.2026",
-        "published": "2026-12-17T18:27:58.000Z",
-        "duration": 1604,
+        "videoId": "-oxP-mp9kbQ",
+        "title": "Koniec świątecznego rozejmu | 19.30 | 26.12.2026",
+        "published": "2026-12-26T18:19:27.000Z",
+        "duration": 1894,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
-      "stale": true,
+      "checked": "2026-12-26T20:26:55.518Z",
+      "observedLocal": "19:19",
       "history": [
-        {
-          "v": "u6j1pNmUua8",
-          "lag": -11
-        },
         {
           "v": "aFC_id7-PrA",
           "lag": -10
@@ -1318,9 +1313,12 @@
         {
           "v": "AGfv4sebH6o",
           "lag": -2
+        },
+        {
+          "v": "-oxP-mp9kbQ",
+          "lag": -11
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1328,7 +1326,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T15:53:18.697Z"
+        "checked": "2026-12-26T20:26:55.518Z"
       },
       "history": []
     },
@@ -1341,7 +1339,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1351,26 +1349,22 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T15:53:18.697Z"
+        "checked": "2026-12-26T20:26:55.518Z"
       },
       "history": []
     },
     "tagesschau": {
       "latest": {
-        "videoId": "vBg1s7t7iTI",
-        "title": "tagesschau 20:00 Uhr, 24.12.2026",
-        "published": "2026-12-24T19:31:02.000Z",
-        "duration": 958,
+        "videoId": "NZJw2W6egdI",
+        "title": "tagesschau 20:00 Uhr, 26.12.2026",
+        "published": "2026-12-26T19:29:37.000Z",
+        "duration": 879,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
-        {
-          "v": "icUab5SltmE",
-          "lag": 35
-        },
         {
           "v": "5D-zwpXqrvE",
           "lag": 34
@@ -1406,6 +1400,10 @@
         {
           "v": "vBg1s7t7iTI",
           "lag": 31
+        },
+        {
+          "v": "NZJw2W6egdI",
+          "lag": 30
         }
       ],
       "delivery": "posted",
@@ -1413,25 +1411,17 @@
     },
     "france2": {
       "latest": {
-        "videoId": "DwQg7tlT1_I",
-        "title": "Le journal de 20h de France Télévisions - 25 décembre 2026",
-        "published": "2026-12-25T18:57:22.000Z",
-        "duration": 3234,
+        "videoId": "iikBp3lN-Pw",
+        "title": "Le journal de 20h de France Télévisions - 26 décembre 2026",
+        "published": "2026-12-26T18:57:20.000Z",
+        "duration": 2036,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "iikBp3lN-Pw",
-        "title": "Le journal de 20h de France Télévisions - 26 décembre 2026",
-        "scheduledStart": "2026-12-26T18:57:00Z"
-      },
-      "checked": "2026-12-26T15:53:18.697Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2026-12-26T20:26:55.518Z",
+      "observedLocal": "19:57",
       "history": [
-        {
-          "v": "7t7jhbq1PH8",
-          "lag": -3
-        },
         {
           "v": "8iS1TMyAGnY",
           "lag": -3
@@ -1467,6 +1457,10 @@
         {
           "v": "DwQg7tlT1_I",
           "lag": -3
+        },
+        {
+          "v": "iikBp3lN-Pw",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -1474,20 +1468,16 @@
     },
     "la7": {
       "latest": {
-        "videoId": "7y6jcXTehPI",
-        "title": "Edizione delle ore 20.00 del 25/12/2026",
-        "published": "2026-12-25T20:07:41.000Z",
-        "duration": 1837,
+        "videoId": "JrxlxJyvJ5A",
+        "title": "Edizione delle ore 20.00 del 26/12/2026",
+        "published": "2026-12-26T20:04:46.000Z",
+        "duration": 1841,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
-        {
-          "v": "YVGkQN-B-4o",
-          "lag": 63
-        },
         {
           "v": "RfDElT9N9bg",
           "lag": 62
@@ -1523,6 +1513,10 @@
         {
           "v": "7y6jcXTehPI",
           "lag": 68
+        },
+        {
+          "v": "JrxlxJyvJ5A",
+          "lag": 65
         }
       ],
       "delivery": "posted",
@@ -1532,7 +1526,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T15:53:18.697Z"
+        "checked": "2026-12-26T20:26:55.518Z"
       },
       "history": []
     },
@@ -1540,27 +1534,23 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-26T15:53:18.697Z"
+        "checked": "2026-12-26T20:26:55.518Z"
       },
       "history": []
     },
     "tv3gh": {
       "latest": {
-        "videoId": "Gpj3JLraHYg",
-        "title": "LIVE: News360; Rent Control Targets Unlawful Advance Payments ||  25-12-2026",
-        "published": "2026-12-25T19:00:53.000Z",
-        "duration": 3593,
+        "videoId": "7eIdlSK12rQ",
+        "title": "LIVE: News360; Judge Warns Against Unlawful Prison Remand ||  26-12-2026",
+        "published": "2026-12-26T19:03:00.000Z",
+        "duration": 3395,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
-      "observedLocal": "19:00",
+      "checked": "2026-12-26T20:26:55.518Z",
+      "observedLocal": "19:03",
       "history": [
-        {
-          "v": "KlsIT2yCe-k",
-          "lag": 2
-        },
         {
           "v": "BIe4lNg3D9k",
           "lag": 1
@@ -1596,6 +1586,10 @@
         {
           "v": "Gpj3JLraHYg",
           "lag": 1
+        },
+        {
+          "v": "7eIdlSK12rQ",
+          "lag": 3
         }
       ],
       "delivery": "live",
@@ -1611,7 +1605,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "P5VdPJ20P8w",
@@ -1665,15 +1659,15 @@
         "duration": 2636,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "vqT0Ep9GtSs",
+        "title": "LE JOURNAL TÉLÉVISÉ DE 20H -SAMEDI 26 DECEMBRE 2026",
+        "start": "2026-12-26T20:00:09Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "19:59",
       "history": [
-        {
-          "v": "Oq4KJXPys7Q",
-          "lag": 0
-        },
         {
           "v": "DWPLKZ_GKOE",
           "lag": 1020
@@ -1709,6 +1703,10 @@
         {
           "v": "0NCHh1v46XE",
           "lag": -1
+        },
+        {
+          "v": "vqT0Ep9GtSs",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1719,12 +1717,12 @@
         "videoId": "RXbg9F2xamY",
         "title": "News At 10 | 25/12/2026",
         "published": "2026-12-25T20:56:38.000Z",
-        "duration": 3765,
+        "duration": 2629,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "21:56",
       "history": [
         {
@@ -1781,7 +1779,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "qpXIAZwDP-Y",
@@ -1837,7 +1835,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "stale": true,
       "history": [
         {
@@ -1895,7 +1893,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "1jVVms-6TVM",
@@ -1951,7 +1949,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "flRF37TZ1Uo",
@@ -2007,7 +2005,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "history": [
         {
           "v": "5WkU0FMaTbU",
@@ -2056,14 +2054,14 @@
     "telemundo": {
       "latest": {
         "videoId": "hXb4bNL6FvM",
-        "title": "EN VIVO: Las noticias de la noche, viernes 25 de diciembre de 2026 | Noticias Telemundo",
+        "title": "Las noticias de la noche, viernes 25 de diciembre de 2026 | Noticias Telemundo",
         "published": "2026-12-26T03:59:16.000Z",
         "duration": 1853,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2120,7 +2118,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T15:53:18.697Z",
+      "checked": "2026-12-26T20:26:55.518Z",
       "observedLocal": "20:00",
       "history": [
         {
