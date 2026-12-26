@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T09:02:54.075Z",
-  "lastFull": "2026-12-26T09:02:54.075Z",
+  "generated": "2026-12-26T15:53:18.697Z",
+  "lastFull": "2026-12-26T15:53:18.697Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "-tkvP1gGprk",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "22:29",
       "history": [
         {
@@ -175,21 +175,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "9upD0AEMfMo",
-        "title": "Teka-Teki Sebab Kematian Steven Bos Showroom di Rumah Enji | KOMPAS PETANG",
-        "published": "2026-12-23T12:52:12.000Z",
-        "duration": 4254,
+        "videoId": "R-Y7ZhFtgEM",
+        "title": "Longsor Pandan View Sumbar, Akses Jalan Alternatif Putus | KOMPAS PETANG",
+        "published": "2026-12-26T12:35:18.000Z",
+        "duration": 5336,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
-      "stale": true,
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
-        {
-          "v": "SBO8K2Pvx10",
-          "lag": 219
-        },
         {
           "v": "42yaXQYF47E",
           "lag": 85
@@ -225,27 +220,27 @@
         {
           "v": "9upD0AEMfMo",
           "lag": 172
+        },
+        {
+          "v": "R-Y7ZhFtgEM",
+          "lag": 155
         }
       ],
       "delivery": "posted",
-      "readyAfter": 195
+      "readyAfter": 175
     },
     "tvb": {
       "latest": {
-        "videoId": "gyKvUwjXP0I",
-        "title": "無綫TVB六點半新聞報道｜特朗普稱將決定是否對古巴採取軍事行動 古巴警告發動侵略將面對「人間煉獄」｜日本山梨縣護老院員工涉多次毆打院友 院方指涉事職員已離職｜聖誕節｜悉尼或迎來14年來最冷聖誕｜TVB",
-        "published": "2026-12-25T10:45:19.000Z",
-        "duration": 2016,
+        "videoId": "QAsbZ0MY2dM",
+        "title": "無綫TVB六點半新聞報道｜韓國宣布啟動核潛艇建造程序　正與美國商討引進核燃料 ｜美軍艦艇現身古巴外海令外界憂慮動武風險增加｜芬蘭戰機領空擊落不明物體　稱或是俄羅斯巡航導彈｜TVB",
+        "published": "2026-12-26T11:30:36.000Z",
+        "duration": 2299,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
-        {
-          "v": "hyP-eT9CY_g",
-          "lag": 17
-        },
         {
           "v": "SOTWoYuH96Q",
           "lag": 49
@@ -281,10 +276,14 @@
         {
           "v": "gyKvUwjXP0I",
           "lag": 15
+        },
+        {
+          "v": "QAsbZ0MY2dM",
+          "lag": 61
         }
       ],
       "delivery": "posted",
-      "readyAfter": 35
+      "readyAfter": 50
     },
     "tvpatrol": {
       "latest": {
@@ -296,7 +295,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "09:30",
       "history": [
         {
@@ -353,7 +352,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "VdzoE4wZYsE",
@@ -401,20 +400,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "UaJ_fibEFdQ",
-        "title": "20261225 公視晚間新聞 完整版（無網路版權內容除外）｜22縣市正副議長選舉 國民黨獲雙北等26席次",
-        "published": "2026-12-25T12:29:50.000Z",
-        "duration": 3189,
+        "videoId": "faqdOmknVW8",
+        "title": "20261226 公視晚間新聞 完整版｜宜蘭太平山降冰霰 下午2時起實施部分交管",
+        "published": "2026-12-26T12:01:15.000Z",
+        "duration": 1790,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
-        {
-          "v": "bXvFRzJrB3w",
-          "lag": 100
-        },
         {
           "v": "QmWThGmz9S8",
           "lag": 103
@@ -450,6 +445,10 @@
         {
           "v": "UaJ_fibEFdQ",
           "lag": 90
+        },
+        {
+          "v": "faqdOmknVW8",
+          "lag": 61
         }
       ],
       "delivery": "posted",
@@ -457,25 +456,17 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "tWifJF4W6Pw",
-        "title": "ข่าวค่ำ | 25 ธ.ค. 69",
-        "published": "2026-12-25T10:59:19.000Z",
-        "duration": 9031,
+        "videoId": "bvFj5hoFJkI",
+        "title": "ข่าวค่ำ | 26 ธ.ค. 69",
+        "published": "2026-12-26T11:01:28.000Z",
+        "duration": 8111,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "bvFj5hoFJkI",
-        "title": "🔴 [Live] ข่าวค่ำ | 26 ธ.ค. 69",
-        "scheduledStart": "2026-12-26T11:00:00Z"
-      },
-      "checked": "2026-12-26T09:02:54.075Z",
-      "observedLocal": "17:59",
+      "upcoming": null,
+      "checked": "2026-12-26T15:53:18.697Z",
+      "observedLocal": "18:01",
       "history": [
-        {
-          "v": "WHIAIni9xZA",
-          "lag": 0
-        },
         {
           "v": "bolKUc27Wx4",
           "lag": 0
@@ -511,6 +502,10 @@
         {
           "v": "tWifJF4W6Pw",
           "lag": -1
+        },
+        {
+          "v": "bvFj5hoFJkI",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -518,21 +513,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "gdrgWEbk9Mc",
-        "title": "[풀영상] 뉴스9 : 성탄절 한파에 밤사이 많은 눈…서해안 최대 30cm↑ – 2026년 12월 25일(금) / KBS",
-        "published": "2026-12-25T11:57:50.000Z",
-        "duration": 1238,
+        "videoId": "c8WAl-bU6sY",
+        "title": "[풀영상] 뉴스9 : 폭설에 결항·눈길 사고 속출…서울 체감온도 ‘영하 20도’·내일도 전국 ‘꽁꽁’ – 2026년 12월 26일(토) / KBS",
+        "published": "2026-12-26T11:58:00.000Z",
+        "duration": 1242,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
-      "stale": true,
+      "checked": "2026-12-26T15:53:18.697Z",
+      "observedLocal": "20:58",
       "history": [
-        {
-          "v": "Gkl8xBv5Ru8",
-          "lag": -2
-        },
         {
           "v": "B0pk7NMk7rU",
           "lag": -2
@@ -568,29 +559,28 @@
         {
           "v": "gdrgWEbk9Mc",
           "lag": -2
+        },
+        {
+          "v": "c8WAl-bU6sY",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "2uEcVCv53VY",
-        "title": "Serangan Bunuh Diri Ketika Solat Di Pakistan Ragut 27 Nyawa | Buletin Utama, 25 Disember 2026",
-        "published": "2026-12-25T11:57:08.000Z",
-        "duration": 3820,
+        "videoId": "KaTK3KrQiOU",
+        "title": "Banjir Mula Melanda Negeri Pantai Timur | Buletin Utama, 26 Disember 2026",
+        "published": "2026-12-26T11:56:00.000Z",
+        "duration": 3650,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
-      "observedLocal": "19:57",
+      "checked": "2026-12-26T15:53:18.697Z",
+      "observedLocal": "19:56",
       "history": [
-        {
-          "v": "Cr_RJ_Ke808",
-          "lag": -4
-        },
         {
           "v": "XP1mkiHA1pw",
           "lag": -3
@@ -626,6 +616,10 @@
         {
           "v": "2uEcVCv53VY",
           "lag": -3
+        },
+        {
+          "v": "KaTK3KrQiOU",
+          "lag": -4
         }
       ],
       "delivery": "live",
@@ -633,20 +627,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "9Q7pVsP8lqY",
-        "title": "TOLOnews- 6pm News - 25 Dec 2026 | آکسیوس: گفت‌وگوهای محرمانه ویتکاف با ا.ا سرنوشت حبیبی را روشن کرد",
-        "published": "2026-12-25T14:29:48.000Z",
-        "duration": 1028,
+        "videoId": "GDEOZwxUfEc",
+        "title": "TOLOnews- 6pm News - 26 Dec 2026 | استقبال امارت‌اسلامی از موضع اوزبیکستان در قبال افغانستان",
+        "published": "2026-12-26T14:19:56.000Z",
+        "duration": 1181,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
-        {
-          "v": "qQWO3mBd-JA",
-          "lag": 1
-        },
         {
           "v": "0cHMc-xrfI4",
           "lag": 58
@@ -682,6 +672,10 @@
         {
           "v": "9Q7pVsP8lqY",
           "lag": 60
+        },
+        {
+          "v": "GDEOZwxUfEc",
+          "lag": 50
         }
       ],
       "delivery": "posted",
@@ -697,7 +691,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "stale": true,
       "history": [
         {
@@ -741,27 +735,21 @@
           "lag": 0
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "kz24": {
       "latest": {
-        "videoId": "ZqO9zxc9cus",
-        "title": "24 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2026-12-24T16:42:20.000Z",
-        "duration": 3263,
+        "videoId": "GgMhYF9eWHM",
+        "title": "26 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2026-12-26T15:35:29.000Z",
+        "duration": 1775,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
-      "stale": true,
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
-        {
-          "v": "TRMSe3ES3K8",
-          "lag": 230
-        },
         {
           "v": "9oAatV_EJg4",
           "lag": 66
@@ -797,11 +785,14 @@
         {
           "v": "ZqO9zxc9cus",
           "lag": 162
+        },
+        {
+          "v": "GgMhYF9eWHM",
+          "lag": 95
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 125
+      "readyAfter": 100
     },
     "geo": {
       "latest": {
@@ -813,7 +804,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "stale": true,
       "history": [
         {
@@ -865,7 +856,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T09:02:54.075Z"
+        "checked": "2026-12-26T15:53:18.697Z"
       },
       "history": []
     },
@@ -879,7 +870,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "stale": true,
       "history": [
         {
@@ -937,7 +928,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "stale": true,
       "history": [
         {
@@ -995,7 +986,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "oLB9Uj81J4c",
@@ -1043,9 +1034,9 @@
     },
     "kan": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-26T09:02:54.075Z"
+        "checked": "2026-12-26T15:53:18.697Z"
       },
       "history": []
     },
@@ -1059,7 +1050,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1116,7 +1107,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "G6tm2G9Tp9E",
@@ -1172,7 +1163,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "yfMN0vaCvnE",
@@ -1220,20 +1211,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "EMaDHaNSp24",
-        "title": "Пугачева вернется, Grey Wiese, Собчак, Галкин, Слепаков: темы и слухи 2026 | Звягинцев и Эйдельман",
-        "published": "2026-12-26T04:00:08.000Z",
-        "duration": 8087,
+        "videoId": "KIA0Yq4oWzc",
+        "title": "Люди замерзают в Дудинке пятые сутки. В магазинах участились кражи. Мизулина против «госрасстрела»",
+        "published": "2026-12-26T14:59:32.000Z",
+        "duration": 3035,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
+      "observedLocal": "15:59",
       "history": [
-        {
-          "v": "xGqNt7_j7as",
-          "lag": 540
-        },
         {
           "v": "7fYcANJtzgc",
           "lag": 1260
@@ -1269,6 +1257,10 @@
         {
           "v": "EMaDHaNSp24",
           "lag": 600
+        },
+        {
+          "v": "KIA0Yq4oWzc",
+          "lag": 1260
         }
       ],
       "delivery": "posted",
@@ -1284,7 +1276,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "stale": true,
       "history": [
         {
@@ -1336,7 +1328,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T09:02:54.075Z"
+        "checked": "2026-12-26T15:53:18.697Z"
       },
       "history": []
     },
@@ -1349,7 +1341,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1359,7 +1351,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T09:02:54.075Z"
+        "checked": "2026-12-26T15:53:18.697Z"
       },
       "history": []
     },
@@ -1373,7 +1365,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "icUab5SltmE",
@@ -1430,11 +1422,11 @@
       "live": null,
       "upcoming": {
         "videoId": "iikBp3lN-Pw",
-        "title": "Le journal de 20h de France Télévisions - 26 Dec 2026",
+        "title": "Le journal de 20h de France Télévisions - 26 décembre 2026",
         "scheduledStart": "2026-12-26T18:57:00Z"
       },
-      "checked": "2026-12-26T09:02:54.075Z",
-      "observedLocal": "19:57",
+      "checked": "2026-12-26T15:53:18.697Z",
+      "stale": true,
       "history": [
         {
           "v": "7t7jhbq1PH8",
@@ -1490,7 +1482,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "YVGkQN-B-4o",
@@ -1540,7 +1532,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-26T09:02:54.075Z"
+        "checked": "2026-12-26T15:53:18.697Z"
       },
       "history": []
     },
@@ -1548,7 +1540,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-26T09:02:54.075Z"
+        "checked": "2026-12-26T15:53:18.697Z"
       },
       "history": []
     },
@@ -1562,7 +1554,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "19:00",
       "history": [
         {
@@ -1619,7 +1611,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "P5VdPJ20P8w",
@@ -1675,7 +1667,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1732,7 +1724,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "21:56",
       "history": [
         {
@@ -1789,7 +1781,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "qpXIAZwDP-Y",
@@ -1845,7 +1837,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "stale": true,
       "history": [
         {
@@ -1903,7 +1895,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "1jVVms-6TVM",
@@ -1959,7 +1951,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "flRF37TZ1Uo",
@@ -2015,7 +2007,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "history": [
         {
           "v": "5WkU0FMaTbU",
@@ -2071,7 +2063,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2128,7 +2120,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-26T09:02:54.075Z",
+      "checked": "2026-12-26T15:53:18.697Z",
       "observedLocal": "20:00",
       "history": [
         {
