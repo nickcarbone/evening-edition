@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T06:32:52.035Z",
-  "lastFull": "2026-12-27T06:32:52.035Z",
+  "generated": "2026-12-27T13:57:41.692Z",
+  "lastFull": "2026-12-27T13:57:41.692Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "21:00",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "E1_7lDmF3TQ",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "22:29",
       "history": [
         {
@@ -175,21 +175,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "R-Y7ZhFtgEM",
-        "title": "Longsor Pandan View Sumbar, Akses Jalan Alternatif Putus | KOMPAS PETANG",
-        "published": "2026-12-26T12:35:18.000Z",
-        "duration": 5336,
+        "videoId": "jqJRyTLgx54",
+        "title": "Ratusan Orang Laporkan Penipuan Jastip Tiket BTS | KOMPAS PETANG",
+        "published": "2026-12-27T13:00:24.000Z",
+        "duration": 4220,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
-      "stale": true,
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
-        {
-          "v": "42yaXQYF47E",
-          "lag": 85
-        },
         {
           "v": "UPoDkKsSYBE",
           "lag": -60
@@ -225,27 +220,27 @@
         {
           "v": "R-Y7ZhFtgEM",
           "lag": 155
+        },
+        {
+          "v": "jqJRyTLgx54",
+          "lag": 180
         }
       ],
       "delivery": "posted",
-      "readyAfter": 175
+      "readyAfter": 180
     },
     "tvb": {
       "latest": {
-        "videoId": "QAsbZ0MY2dM",
-        "title": "無綫TVB六點半新聞報道｜韓國宣布啟動核潛艇建造程序　正與美國商討引進核燃料 ｜美軍艦艇現身古巴外海令外界憂慮動武風險增加｜芬蘭戰機領空擊落不明物體　稱或是俄羅斯巡航導彈｜TVB",
-        "published": "2026-12-26T11:30:36.000Z",
-        "duration": 2299,
+        "videoId": "nexmbfr1oqU",
+        "title": "無綫TVB六點半新聞報道｜日本北海道多區大雪或暴風雪 本港有旅行團如常出發｜以色列反政府示威至少123傷 總理指控內塔尼亞胡散播謊言及仇恨｜巴西有養老院聖誕節發生大火 至少14人死亡｜20261227",
+        "published": "2026-12-27T10:58:13.000Z",
+        "duration": 2226,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
-        {
-          "v": "SOTWoYuH96Q",
-          "lag": 49
-        },
         {
           "v": "KmFdpvi1T-c",
           "lag": 23
@@ -281,10 +276,14 @@
         {
           "v": "QAsbZ0MY2dM",
           "lag": 61
+        },
+        {
+          "v": "nexmbfr1oqU",
+          "lag": 28
         }
       ],
       "delivery": "posted",
-      "readyAfter": 50
+      "readyAfter": 35
     },
     "tvpatrol": {
       "latest": {
@@ -296,7 +295,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "09:30",
       "history": [
         {
@@ -345,20 +344,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "4ACDVZudfrw",
-        "title": "中共中央政治局召开民主生活会强调 持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 中共中央总书记习近平主持会议并发表重要讲话 | CCTV「新闻联播」20261225",
-        "published": "2026-12-27T06:27:39.000Z",
-        "duration": 1798,
+        "videoId": "OKWADgJRMj8",
+        "title": "【新思想引领新征程】用心用情守护灾区群众温暖过冬 | CCTV「新闻联播」20261226",
+        "published": "2026-12-27T07:06:04.000Z",
+        "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
-        {
-          "v": "HZtVCQkZQCY",
-          "lag": 927
-        },
         {
           "v": "BHFsQ7DPdGo",
           "lag": 1176
@@ -394,27 +389,27 @@
         {
           "v": "4ACDVZudfrw",
           "lag": 1168
+        },
+        {
+          "v": "OKWADgJRMj8",
+          "lag": 1206
         }
       ],
       "delivery": "posted",
-      "readyAfter": 1170
+      "readyAfter": 1180
     },
     "pts": {
       "latest": {
-        "videoId": "faqdOmknVW8",
-        "title": "20261226 公視晚間新聞 完整版｜宜蘭太平山降冰霰 下午2時起實施部分交管",
-        "published": "2026-12-26T12:01:15.000Z",
+        "videoId": "XZEQgJDOTqg",
+        "title": "20261227 公視晚間新聞 完整版（無網路版權內容除外）｜台鐵新自強號出軌事件初步勘驗 運安會：軌道上有異物拖行痕跡",
+        "published": "2026-12-27T11:55:59.000Z",
         "duration": 1790,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
-        {
-          "v": "QmWThGmz9S8",
-          "lag": 103
-        },
         {
           "v": "8q-w3tDrDoI",
           "lag": 121
@@ -450,10 +445,14 @@
         {
           "v": "faqdOmknVW8",
           "lag": 61
+        },
+        {
+          "v": "XZEQgJDOTqg",
+          "lag": 56
         }
       ],
       "delivery": "posted",
-      "readyAfter": 105
+      "readyAfter": 100
     },
     "thaipbs": {
       "latest": {
@@ -463,15 +462,15 @@
         "duration": 8068,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "b6dOkEFDGQ0",
+        "title": "🔴 [Live] ข่าวค่ำ | 27 ธ.ค. 69",
+        "start": "2026-12-27T11:00:54Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "18:01",
       "history": [
-        {
-          "v": "bolKUc27Wx4",
-          "lag": 0
-        },
         {
           "v": "ecSJ9srPxEw",
           "lag": 78
@@ -507,6 +506,10 @@
         {
           "v": "bvFj5hoFJkI",
           "lag": 1
+        },
+        {
+          "v": "b6dOkEFDGQ0",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -514,21 +517,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "c8WAl-bU6sY",
-        "title": "[풀영상] 뉴스9 : 폭설에 결항·눈길 사고 속출…서울 체감온도 ‘영하 20도’·내일도 전국 ‘꽁꽁’ – 2026년 12월 26일(토) / KBS",
-        "published": "2026-12-26T11:58:00.000Z",
-        "duration": 1242,
+        "videoId": "JIwIKdW6qU0",
+        "title": "[풀영상] 뉴스9 : 서울 전역·수도권 곳곳 많은 눈…호남권 폭설로 사고 잇따라 - 2026년 12월 27일(일) / KBS",
+        "published": "2026-12-27T11:57:46.000Z",
+        "duration": 1112,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
-      "stale": true,
+      "checked": "2026-12-27T13:57:41.692Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "B0pk7NMk7rU",
-          "lag": -2
-        },
         {
           "v": "ez1rWGdS4K0",
           "lag": -3
@@ -564,29 +563,28 @@
         {
           "v": "c8WAl-bU6sY",
           "lag": -2
+        },
+        {
+          "v": "JIwIKdW6qU0",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "KaTK3KrQiOU",
-        "title": "Banjir Mula Melanda Negeri Pantai Timur | Buletin Utama, 26 Disember 2026",
-        "published": "2026-12-26T11:56:00.000Z",
-        "duration": 3650,
+        "videoId": "YY-3Lkmjjx0",
+        "title": "Menteri, Timbalan Menteri BN Kembali Bertugas | Buletin Utama, 27 Disember 2026",
+        "published": "2026-12-27T11:56:47.000Z",
+        "duration": 3590,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "19:56",
       "history": [
-        {
-          "v": "XP1mkiHA1pw",
-          "lag": -3
-        },
         {
           "v": "7vt8f3NHZ8s",
           "lag": -2
@@ -622,6 +620,10 @@
         {
           "v": "KaTK3KrQiOU",
           "lag": -4
+        },
+        {
+          "v": "YY-3Lkmjjx0",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -635,14 +637,14 @@
         "duration": 1181,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "WeMyVBi3rac",
+        "title": "TOLOnews- 6pm News - 27 Dec 2026 | ششم جدی؛ چهل‌وهفتمین سال‌روز تهاجم شوروی پیشین بر افغانستان",
+        "start": "2026-12-27T13:30:27Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
-        {
-          "v": "0cHMc-xrfI4",
-          "lag": 58
-        },
         {
           "v": "vuOSwQ7YuRg",
           "lag": 61
@@ -678,6 +680,10 @@
         {
           "v": "GDEOZwxUfEc",
           "lag": 50
+        },
+        {
+          "v": "WeMyVBi3rac",
+          "lag": 0
         }
       ],
       "delivery": "posted",
@@ -693,7 +699,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "stale": true,
       "history": [
         {
@@ -750,7 +756,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
+      "stale": true,
       "history": [
         {
           "v": "9oAatV_EJg4",
@@ -793,6 +800,7 @@
           "lag": 95
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 100
     },
@@ -806,7 +814,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "stale": true,
       "history": [
         {
@@ -856,9 +864,9 @@
     },
     "trt": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-27T06:32:52.035Z"
+        "checked": "2026-12-27T13:57:41.692Z"
       },
       "history": []
     },
@@ -872,7 +880,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "stale": true,
       "history": [
         {
@@ -930,7 +938,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "stale": true,
       "history": [
         {
@@ -988,7 +996,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "-faa18siusI",
@@ -1038,7 +1046,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T06:32:52.035Z"
+        "checked": "2026-12-27T13:57:41.692Z"
       },
       "history": []
     },
@@ -1052,7 +1060,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1109,7 +1117,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "_VFtJwEPbUs",
@@ -1165,7 +1173,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "5NZDAYGiuGU",
@@ -1213,21 +1221,16 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "KIA0Yq4oWzc",
-        "title": "Люди замерзают в Дудинке пятые сутки. В магазинах участились кражи. Мизулина против «госрасстрела»",
-        "published": "2026-12-26T14:59:32.000Z",
-        "duration": 2990,
+        "videoId": "_DJbdzlCHeE",
+        "title": "О чем молчит российская армия, и почему на фронте не верят в победу. Рассказы бывших контрактников",
+        "published": "2026-12-27T12:00:28.000Z",
+        "duration": 1556,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
-      "observedLocal": "15:59",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
-        {
-          "v": "7fYcANJtzgc",
-          "lag": 1260
-        },
         {
           "v": "A4d6BQmLMKI",
           "lag": 1260
@@ -1263,6 +1266,10 @@
         {
           "v": "KIA0Yq4oWzc",
           "lag": 1260
+        },
+        {
+          "v": "_DJbdzlCHeE",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -1278,7 +1285,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1329,7 +1336,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T06:32:52.035Z"
+        "checked": "2026-12-27T13:57:41.692Z"
       },
       "history": []
     },
@@ -1342,7 +1349,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1352,7 +1359,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T06:32:52.035Z"
+        "checked": "2026-12-27T13:57:41.692Z"
       },
       "history": []
     },
@@ -1366,7 +1373,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "5D-zwpXqrvE",
@@ -1421,8 +1428,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "upcoming": {
+        "videoId": "bXD16hqfLOM",
+        "title": "Le journal de 20h de France Télévisions - 27 Dec 2026",
+        "scheduledStart": "2026-12-27T18:57:00Z"
+      },
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1479,7 +1490,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "RfDElT9N9bg",
@@ -1529,7 +1540,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T06:32:52.035Z"
+        "checked": "2026-12-27T13:57:41.692Z"
       },
       "history": []
     },
@@ -1537,7 +1548,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-27T06:32:52.035Z"
+        "checked": "2026-12-27T13:57:41.692Z"
       },
       "history": []
     },
@@ -1551,7 +1562,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "19:03",
       "history": [
         {
@@ -1608,7 +1619,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "5pVb_KoqcvE",
@@ -1664,7 +1675,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1721,7 +1732,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1778,7 +1789,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1835,7 +1846,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "stale": true,
       "history": [
         {
@@ -1893,7 +1904,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "1jVVms-6TVM",
@@ -1949,7 +1960,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "3ciK28RLrys",
@@ -2005,7 +2016,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "history": [
         {
           "v": "5WkU0FMaTbU",
@@ -2061,7 +2072,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2118,7 +2129,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T06:32:52.035Z",
+      "checked": "2026-12-27T13:57:41.692Z",
       "observedLocal": "20:00",
       "history": [
         {
