@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T03:17:38.916Z",
-  "lastFull": "2026-12-28T03:17:38.916Z",
+  "generated": "2026-12-28T12:25:16.131Z",
+  "lastFull": "2026-12-28T12:25:16.131Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "21:00",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "ggANP01EZaE",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "stale": true,
       "history": [
         {
@@ -184,7 +184,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
+      "stale": true,
       "history": [
         {
           "v": "UPoDkKsSYBE",
@@ -232,20 +233,16 @@
     },
     "tvb": {
       "latest": {
-        "videoId": "nexmbfr1oqU",
-        "title": "無綫TVB六點半新聞報道｜日本北海道多區大雪或暴風雪 本港有旅行團如常出發｜以色列反政府示威至少123傷 總理指控內塔尼亞胡散播謊言及仇恨｜巴西有養老院聖誕節發生大火 至少14人死亡｜20261227",
-        "published": "2026-12-27T10:58:13.000Z",
-        "duration": 2226,
+        "videoId": "UL1O3ZTABFI",
+        "title": "無綫TVB六點半新聞報道｜特朗普稱美軍襲古巴破壞哈瓦那軍事設施 哈瓦那譴責發動侵略｜烏克蘭指首次用自家研製彈道導彈攻擊俄羅斯軍工目標｜塞爾維亞學生名單候選人勝出總統選舉 分析指選舉競爭性低令投票率低迷",
+        "published": "2026-12-28T10:45:04.000Z",
+        "duration": 2153,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
-        {
-          "v": "KmFdpvi1T-c",
-          "lag": 23
-        },
         {
           "v": "rRBkL_uFp4E",
           "lag": 127
@@ -281,6 +278,10 @@
         {
           "v": "nexmbfr1oqU",
           "lag": 28
+        },
+        {
+          "v": "UL1O3ZTABFI",
+          "lag": 15
         }
       ],
       "delivery": "posted",
@@ -288,21 +289,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "p6VxWm_rsgQ",
-        "title": "TV Patrol Playback North America | December 27, 2026",
-        "published": "2026-12-28T01:30:08.000Z",
-        "duration": 2618,
+        "videoId": "s6TKUMDTt7o",
+        "title": "LIVE: TV Patrol Livestream | December 28, 2026 Full Episode",
+        "published": "2026-12-28T10:18:52.000Z",
+        "duration": 6080,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-28T12:25:16.131Z",
+      "observedLocal": "18:18",
       "history": [
-        {
-          "v": "qrUjzDPaHbo",
-          "lag": 900
-        },
         {
           "v": "AOi7z-7irz0",
           "lag": 120
@@ -338,10 +335,14 @@
         {
           "v": "p6VxWm_rsgQ",
           "lag": null
+        },
+        {
+          "v": "s6TKUMDTt7o",
+          "lag": -11
         }
       ],
       "delivery": "posted",
-      "readyAfter": 900
+      "readyAfter": 720
     },
     "cctv": {
       "latest": {
@@ -353,7 +354,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "YGs9fgDJUPY",
@@ -409,7 +410,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "8q-w3tDrDoI",
@@ -463,15 +464,15 @@
         "duration": 8045,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "SPyxUoVt3SE",
+        "title": "🔴 [Live] ข่าวค่ำ | 28 ธ.ค. 69",
+        "start": "2026-12-28T11:01:02Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
-      "observedLocal": "18:00",
+      "checked": "2026-12-28T12:25:16.131Z",
+      "stale": true,
       "history": [
-        {
-          "v": "ecSJ9srPxEw",
-          "lag": 78
-        },
         {
           "v": "jCAODryRML0",
           "lag": 93
@@ -507,6 +508,10 @@
         {
           "v": "b6dOkEFDGQ0",
           "lag": 1
+        },
+        {
+          "v": "SPyxUoVt3SE",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -520,15 +525,15 @@
         "duration": 1112,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "bcv3Q_weSMI",
+        "title": "[🔴LIVE] 뉴스9 : 트럼프 “미군, 쿠바 정밀 타격”…쿠바 “끝까지 대응할 것” – 12월 28일(월) / KBS",
+        "start": "2026-12-28T11:57:40Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "stale": true,
       "history": [
-        {
-          "v": "ez1rWGdS4K0",
-          "lag": -3
-        },
         {
           "v": "V4Az0Tp04i8",
           "lag": -2
@@ -564,9 +569,12 @@
         {
           "v": "JIwIKdW6qU0",
           "lag": -2
+        },
+        {
+          "v": "bcv3Q_weSMI",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -578,15 +586,15 @@
         "duration": 3590,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "Ljfuws-l9oY",
+        "title": "Buletin Utama, 28 Disember 2026",
+        "start": "2026-12-28T11:57:22Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "19:56",
       "history": [
-        {
-          "v": "7vt8f3NHZ8s",
-          "lag": -2
-        },
         {
           "v": "MKk9H-oURI8",
           "lag": -4
@@ -622,6 +630,10 @@
         {
           "v": "YY-3Lkmjjx0",
           "lag": -3
+        },
+        {
+          "v": "Ljfuws-l9oY",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -637,7 +649,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "EuOpOH-Bxbg",
@@ -693,7 +705,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "stale": true,
       "history": [
         {
@@ -737,6 +749,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -750,7 +763,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
+      "stale": true,
       "history": [
         {
           "v": "cY9czmRlEGs",
@@ -793,6 +807,7 @@
           "lag": 44
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 100
     },
@@ -806,8 +821,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
-      "observedLocal": "22:09",
+      "checked": "2026-12-28T12:25:16.131Z",
+      "stale": true,
       "history": [
         {
           "v": "A8i0d5tfH9I",
@@ -850,14 +865,15 @@
           "lag": 69
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 60
     },
     "trt": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-28T03:17:38.916Z"
+        "checked": "2026-12-28T12:25:16.131Z"
       },
       "history": []
     },
@@ -871,7 +887,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "stale": true,
       "history": [
         {
@@ -929,7 +945,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "stale": true,
       "history": [
         {
@@ -979,20 +995,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "0zoq_30Ci_M",
-        "title": "DNEVNIK - CELA EMISIJA - 26.12.2026.",
-        "published": "2026-12-26T20:20:24.000Z",
-        "duration": 2861,
+        "videoId": "Q5aKuAZaZL4",
+        "title": "DNEVNIK - CELA EMISIJA IZBORI 2026. - 27.12.2026.",
+        "published": "2026-12-28T09:46:05.000Z",
+        "duration": 3346,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
-        {
-          "v": "-faa18siusI",
-          "lag": 178
-        },
         {
           "v": "DqsrzMI4L60",
           "lag": 173
@@ -1028,6 +1040,10 @@
         {
           "v": "0zoq_30Ci_M",
           "lag": 170
+        },
+        {
+          "v": "Q5aKuAZaZL4",
+          "lag": 976
         }
       ],
       "delivery": "posted",
@@ -1035,9 +1051,9 @@
     },
     "kan": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2026-12-28T03:17:38.916Z"
+        "checked": "2026-12-28T12:25:16.131Z"
       },
       "history": []
     },
@@ -1051,7 +1067,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "20:02",
       "history": [
         {
@@ -1108,7 +1124,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "cP8V-0dh1Pg",
@@ -1164,7 +1180,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "OFqVVfcoEPA",
@@ -1212,21 +1228,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "OmfRG5dDSf0",
-        "title": "Умерла Татьяна Тарасова. Мизулина против «Госрасстрела». Жители замерзающей Дудинки против властей",
-        "published": "2026-12-27T15:00:12.000Z",
-        "duration": 3950,
+        "videoId": "WIw8yfNFTLk",
+        "title": "США ударили по Кубе. Трамп — об угрозе Третьей мировой из-за Тайваня. Цензура в «Папиных дочках»",
+        "published": "2026-12-28T10:59:37.000Z",
+        "duration": 1887,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
-      "observedLocal": "16:00",
+      "checked": "2026-12-28T12:25:16.131Z",
+      "observedLocal": "11:59",
       "history": [
-        {
-          "v": "ckqS4pttCtM",
-          "lag": 540
-        },
         {
           "v": "8ZCrD-dYpGU",
           "lag": 1020
@@ -1262,6 +1274,10 @@
         {
           "v": "OmfRG5dDSf0",
           "lag": null
+        },
+        {
+          "v": "WIw8yfNFTLk",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -1277,7 +1293,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1328,7 +1344,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-28T03:17:38.916Z"
+        "checked": "2026-12-28T12:25:16.131Z"
       },
       "history": []
     },
@@ -1341,7 +1357,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1351,7 +1367,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-28T03:17:38.916Z"
+        "checked": "2026-12-28T12:25:16.131Z"
       },
       "history": []
     },
@@ -1365,7 +1381,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "DAEAYOpstmg",
@@ -1414,14 +1430,18 @@
     "france2": {
       "latest": {
         "videoId": "bXD16hqfLOM",
-        "title": "Le journal de 20h de France Télévisions - 27 Dec 2026",
+        "title": "Le journal de 20h de France Télévisions - 27 décembre 2026",
         "published": "2026-12-27T18:57:30.000Z",
         "duration": 3721,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "upcoming": {
+        "videoId": "yAhSQ5qX3H4",
+        "title": "Le journal de 20h de France Télévisions - 28 décembre 2026",
+        "scheduledStart": "2026-12-28T18:57:00Z"
+      },
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1478,7 +1498,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "CKTeiXFvPwU",
@@ -1528,7 +1548,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-28T03:17:38.916Z"
+        "checked": "2026-12-28T12:25:16.131Z"
       },
       "history": []
     },
@@ -1536,7 +1556,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-28T03:17:38.916Z"
+        "checked": "2026-12-28T12:25:16.131Z"
       },
       "history": []
     },
@@ -1550,7 +1570,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "19:02",
       "history": [
         {
@@ -1607,7 +1627,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "VAmEvp5ELss",
@@ -1663,7 +1683,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1715,12 +1735,12 @@
         "videoId": "qEm7TBYjeIA",
         "title": "News At 10",
         "published": "2026-12-27T20:59:36.000Z",
-        "duration": 3686,
+        "duration": 2879,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "21:59",
       "history": [
         {
@@ -1769,19 +1789,15 @@
     },
     "global": {
       "latest": {
-        "videoId": "84aTPNrjkWU",
-        "title": "Global National: Dec. 26, 2026 | Rogers says customer data at risk after cyberattack",
-        "published": "2026-12-27T03:00:07.000Z",
-        "duration": 1149,
-        "embeddable": true
-      },
-      "live": {
         "videoId": "XEgkqTlOTt0",
         "title": "Global National: Dec. 27, 2026 | US ramps up pressure campaign against Cuba",
-        "start": "2026-12-28T03:00:10Z"
+        "published": "2026-12-28T03:00:10.000Z",
+        "duration": 1202,
+        "embeddable": true
       },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1838,7 +1854,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "stale": true,
       "history": [
         {
@@ -1896,7 +1912,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "1jVVms-6TVM",
@@ -1952,7 +1968,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "bllHw3v0azs",
@@ -2008,7 +2024,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "history": [
         {
           "v": "84aYf74XI18",
@@ -2063,8 +2079,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-28T03:17:38.916Z",
+      "upcoming": {
+        "videoId": "fmbl9w7IlYY",
+        "title": "EN VIVO: Las noticias de la noche, lunes 28 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-29T04:00:00Z"
+      },
+      "checked": "2026-12-28T12:25:16.131Z",
       "stale": true,
       "history": [
         {
@@ -2108,7 +2128,6 @@
           "lag": 269
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2126,7 +2145,7 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-28T23:00:00Z"
       },
-      "checked": "2026-12-28T03:17:38.916Z",
+      "checked": "2026-12-28T12:25:16.131Z",
       "observedLocal": "20:00",
       "history": [
         {
