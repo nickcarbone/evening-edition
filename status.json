@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T23:14:40.090Z",
-  "lastFull": "2026-12-27T23:14:40.090Z",
+  "generated": "2026-12-28T03:17:38.916Z",
+  "lastFull": "2026-12-28T03:17:38.916Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "21:00",
       "history": [
         {
@@ -62,20 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "TRmVojwXFSU",
-        "title": "Noticias Caracol | Emisión central fin de semana (26 de diciembre de 2026)",
-        "published": "2026-12-27T01:19:52.000Z",
-        "duration": 1909,
+        "videoId": "VVPhR28BcE8",
+        "title": "Noticias Caracol | Emisión central fin de semana (27 de diciembre de 2026)",
+        "published": "2026-12-28T02:02:42.000Z",
+        "duration": 3871,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
-        {
-          "v": "E1_7lDmF3TQ",
-          "lag": 157
-        },
         {
           "v": "ggANP01EZaE",
           "lag": 273
@@ -111,6 +107,10 @@
         {
           "v": "TRmVojwXFSU",
           "lag": 80
+        },
+        {
+          "v": "VVPhR28BcE8",
+          "lag": 123
         }
       ],
       "delivery": "posted",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "stale": true,
       "history": [
         {
@@ -184,7 +184,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "UPoDkKsSYBE",
@@ -240,7 +240,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "KmFdpvi1T-c",
@@ -288,25 +288,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "jODju5IbK3s",
-        "title": "TV Patrol Playback Europe | December 27, 2026",
-        "published": "2026-12-27T17:30:25.000Z",
+        "videoId": "p6VxWm_rsgQ",
+        "title": "TV Patrol Playback North America | December 27, 2026",
+        "published": "2026-12-28T01:30:08.000Z",
         "duration": 2618,
         "embeddable": true
       },
-      "live": {
-        "videoId": "enH9npkrcgY",
-        "title": "TV Patrol Playback North America | December 27, 2026",
-        "start": "2026-12-27T22:30:07Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
-      "stale": true,
+      "checked": "2026-12-28T03:17:38.916Z",
+      "observedLocal": "09:30",
       "history": [
-        {
-          "v": "iBzq0CI8NXo",
-          "lag": 720
-        },
         {
           "v": "qrUjzDPaHbo",
           "lag": 900
@@ -342,6 +334,10 @@
         {
           "v": "enH9npkrcgY",
           "lag": null
+        },
+        {
+          "v": "p6VxWm_rsgQ",
+          "lag": null
         }
       ],
       "delivery": "posted",
@@ -349,20 +345,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "OKWADgJRMj8",
-        "title": "【新思想引领新征程】用心用情守护灾区群众温暖过冬 | CCTV「新闻联播」20261226",
-        "published": "2026-12-27T07:06:04.000Z",
+        "videoId": "BbMuoIUCPb4",
+        "title": "【新思想引领新征程】服务贸易提质向优 开放活力加速释放 | CCTV「新闻联播」20261227",
+        "published": "2026-12-28T02:37:38.000Z",
         "duration": 1800,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
-        {
-          "v": "BHFsQ7DPdGo",
-          "lag": 1176
-        },
         {
           "v": "YGs9fgDJUPY",
           "lag": 1223
@@ -398,10 +390,14 @@
         {
           "v": "OKWADgJRMj8",
           "lag": 1206
+        },
+        {
+          "v": "BbMuoIUCPb4",
+          "lag": 938
         }
       ],
       "delivery": "posted",
-      "readyAfter": 1180
+      "readyAfter": 1170
     },
     "pts": {
       "latest": {
@@ -413,7 +409,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "8q-w3tDrDoI",
@@ -469,7 +465,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "18:00",
       "history": [
         {
@@ -526,8 +522,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
-      "observedLocal": "20:57",
+      "checked": "2026-12-28T03:17:38.916Z",
+      "stale": true,
       "history": [
         {
           "v": "ez1rWGdS4K0",
@@ -570,6 +566,7 @@
           "lag": -2
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -583,7 +580,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "19:56",
       "history": [
         {
@@ -640,7 +637,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "EuOpOH-Bxbg",
@@ -696,7 +693,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "stale": true,
       "history": [
         {
@@ -753,7 +750,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "cY9czmRlEGs",
@@ -809,7 +806,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "22:09",
       "history": [
         {
@@ -860,7 +857,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T23:14:40.090Z"
+        "checked": "2026-12-28T03:17:38.916Z"
       },
       "history": []
     },
@@ -874,7 +871,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "stale": true,
       "history": [
         {
@@ -932,7 +929,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "stale": true,
       "history": [
         {
@@ -990,7 +987,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "-faa18siusI",
@@ -1040,7 +1037,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T23:14:40.090Z"
+        "checked": "2026-12-28T03:17:38.916Z"
       },
       "history": []
     },
@@ -1054,7 +1051,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "20:02",
       "history": [
         {
@@ -1111,7 +1108,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "cP8V-0dh1Pg",
@@ -1167,7 +1164,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "OFqVVfcoEPA",
@@ -1223,7 +1220,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "16:00",
       "history": [
         {
@@ -1280,7 +1277,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "19:19",
       "history": [
         {
@@ -1331,7 +1328,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T23:14:40.090Z"
+        "checked": "2026-12-28T03:17:38.916Z"
       },
       "history": []
     },
@@ -1344,7 +1341,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1354,7 +1351,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T23:14:40.090Z"
+        "checked": "2026-12-28T03:17:38.916Z"
       },
       "history": []
     },
@@ -1368,7 +1365,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "DAEAYOpstmg",
@@ -1424,7 +1421,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1481,7 +1478,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "CKTeiXFvPwU",
@@ -1531,7 +1528,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-27T23:14:40.090Z"
+        "checked": "2026-12-28T03:17:38.916Z"
       },
       "history": []
     },
@@ -1539,7 +1536,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-27T23:14:40.090Z"
+        "checked": "2026-12-28T03:17:38.916Z"
       },
       "history": []
     },
@@ -1553,7 +1550,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "19:02",
       "history": [
         {
@@ -1610,7 +1607,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "VAmEvp5ELss",
@@ -1666,7 +1663,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1723,7 +1720,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "21:59",
       "history": [
         {
@@ -1778,15 +1775,15 @@
         "duration": 1149,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "XEgkqTlOTt0",
+        "title": "Global National: Dec. 27, 2026 | US ramps up pressure campaign against Cuba",
+        "start": "2026-12-28T03:00:10Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "uwW7YM_qICs",
-          "lag": 270
-        },
         {
           "v": "cuReRka7yuA",
           "lag": 270
@@ -1822,6 +1819,10 @@
         {
           "v": "84aTPNrjkWU",
           "lag": 270
+        },
+        {
+          "v": "XEgkqTlOTt0",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1837,7 +1838,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "stale": true,
       "history": [
         {
@@ -1895,7 +1896,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
         {
           "v": "1jVVms-6TVM",
@@ -1943,20 +1944,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "kpmykuHr3Qg",
-        "title": "NBC Nightly News Full Episode - Dec. 26",
-        "published": "2026-12-27T03:33:43.000Z",
-        "duration": 1221,
+        "videoId": "QzuRdv5vsyI",
+        "title": "NBC Nightly News Full Episode - Dec. 27",
+        "published": "2026-12-28T01:28:56.000Z",
+        "duration": 1310,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
-        {
-          "v": "3ciK28RLrys",
-          "lag": 205
-        },
         {
           "v": "bllHw3v0azs",
           "lag": 210
@@ -1992,6 +1989,10 @@
         {
           "v": "kpmykuHr3Qg",
           "lag": 244
+        },
+        {
+          "v": "QzuRdv5vsyI",
+          "lag": 119
         }
       ],
       "delivery": "posted",
@@ -1999,21 +2000,16 @@
     },
     "abc": {
       "latest": {
-        "videoId": "SZkcsCgb9YE",
-        "title": "ABC World News Tonight with David Muir Full Broadcast - (Dec. 24, 2026)",
-        "published": "2026-12-25T03:00:24.000Z",
-        "duration": 1182,
+        "videoId": "GaMUeyAAJMQ",
+        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 27, 2026",
+        "published": "2026-12-28T02:30:14.000Z",
+        "duration": 1221,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
-      "stale": true,
+      "checked": "2026-12-28T03:17:38.916Z",
       "history": [
-        {
-          "v": "5WkU0FMaTbU",
-          "lag": 210
-        },
         {
           "v": "84aYf74XI18",
           "lag": 210
@@ -2049,9 +2045,12 @@
         {
           "v": "SZkcsCgb9YE",
           "lag": 210
+        },
+        {
+          "v": "GaMUeyAAJMQ",
+          "lag": 180
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 215
     },
@@ -2065,8 +2064,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-27T23:14:40.090Z",
-      "observedLocal": "22:59",
+      "checked": "2026-12-28T03:17:38.916Z",
+      "stale": true,
       "history": [
         {
           "v": "Y3G_D6G4wOk",
@@ -2109,6 +2108,7 @@
           "lag": 269
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 270
     },
@@ -2126,7 +2126,7 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-28T23:00:00Z"
       },
-      "checked": "2026-12-27T23:14:40.090Z",
+      "checked": "2026-12-28T03:17:38.916Z",
       "observedLocal": "20:00",
       "history": [
         {
