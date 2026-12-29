@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T13:57:19.412Z",
-  "lastFull": "2026-12-29T13:57:19.412Z",
+  "generated": "2026-12-29T21:32:32.509Z",
+  "lastFull": "2026-12-29T21:32:32.509Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "TQfO-y4LcPg",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -183,7 +183,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "znXQCZeEh8E",
@@ -239,7 +239,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "lCrrifQ6rog",
@@ -290,12 +290,16 @@
         "videoId": "eopG2mVIzhw",
         "title": "TV Patrol Playback | December 29, 2026",
         "published": "2026-12-29T12:30:08.000Z",
-        "duration": 3497,
+        "duration": 3447,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "upcoming": {
+        "videoId": "vM88X8DbIxU",
+        "title": "TV Patrol Playback North America | December 29, 2026",
+        "scheduledStart": "2026-12-29T22:30:00Z"
+      },
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "20:30",
       "history": [
         {
@@ -352,7 +356,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "ap2mqwGFK6U",
@@ -408,7 +412,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "aGtlkKGXbq0",
@@ -457,14 +461,14 @@
     "thaipbs": {
       "latest": {
         "videoId": "AFO60q0yzlA",
-        "title": "🔴 [Live] ข่าวค่ำ | 29 ธ.ค. 69",
+        "title": "ข่าวค่ำ | 29 ธ.ค. 69",
         "published": "2026-12-29T10:57:31.000Z",
-        "duration": 9223,
+        "duration": 8901,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "17:57",
       "history": [
         {
@@ -516,12 +520,12 @@
         "videoId": "i0Hhj9pyRPc",
         "title": "[풀영상] 뉴스9 : 트럼프 “보복하면 압도적 반격”…쿠바, “미국과 단교” – 2026년 12월 29일(화) / KBS",
         "published": "2026-12-29T11:58:04.000Z",
-        "duration": 3660,
+        "duration": 2838,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "20:58",
       "history": [
         {
@@ -578,7 +582,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "19:54",
       "history": [
         {
@@ -627,24 +631,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "5dx95JATkHs",
-        "title": "TOLOnews- 6pm News - 28 Dec 2026 | تاکید بر حق افغان‌ها در تعیین سرنوشت خط فرضی دیورند",
-        "published": "2026-12-28T14:19:38.000Z",
-        "duration": 1143,
+        "videoId": "DZuK6zqGxJE",
+        "title": "TOLOnews- 6pm News - 29 Dec 2026 | تحرک‌های تازه در روابط دیپلوماتیک کابل و دوشنبه",
+        "published": "2026-12-29T14:20:05.000Z",
+        "duration": 1171,
         "embeddable": true
       },
-      "live": {
-        "videoId": "VNyr6wmQoBk",
-        "title": "TOLOnews- 6pm News - 28 Dec 2026 | تحرک‌های تازه در روابط دیپلوماتیک کابل و دوشنبه",
-        "start": "2026-12-29T13:30:28Z"
-      },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
-        {
-          "v": "_jAsY4YXGYQ",
-          "lag": 56
-        },
         {
           "v": "Cudma0d5jFE",
           "lag": 51
@@ -680,28 +676,28 @@
         {
           "v": "VNyr6wmQoBk",
           "lag": 0
+        },
+        {
+          "v": "DZuK6zqGxJE",
+          "lag": 50
         }
       ],
       "delivery": "posted",
-      "readyAfter": 60
+      "readyAfter": 55
     },
     "btv": {
       "latest": {
-        "videoId": "Et9jcmcKU-c",
+        "videoId": "KATZ5aHBYOQ",
         "title": "রাত ৮টার সংবাদ",
-        "published": "2026-12-28T13:59:32.000Z",
-        "duration": 2434,
+        "published": "2026-12-29T14:03:57.000Z",
+        "duration": 2564,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
-      "observedLocal": "19:59",
+      "checked": "2026-12-29T21:32:32.509Z",
+      "observedLocal": "20:03",
       "history": [
-        {
-          "v": "y7vKVM50fy4",
-          "lag": 0
-        },
         {
           "v": "FHnOfETlS94",
           "lag": 0
@@ -737,6 +733,10 @@
         {
           "v": "Et9jcmcKU-c",
           "lag": 0
+        },
+        {
+          "v": "KATZ5aHBYOQ",
+          "lag": 4
         }
       ],
       "delivery": "live",
@@ -744,21 +744,16 @@
     },
     "kz24": {
       "latest": {
-        "videoId": "OokqzEYTVWI",
-        "title": "28 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2026-12-28T15:32:06.000Z",
-        "duration": 3220,
+        "videoId": "klsfpW8SWBU",
+        "title": "29 желтоқсан 2026 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2026-12-29T15:23:04.000Z",
+        "duration": 2863,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
-      "stale": true,
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
-        {
-          "v": "dO_vnR31CxU",
-          "lag": 64
-        },
         {
           "v": "ENOQVbQF8HY",
           "lag": 123
@@ -794,29 +789,28 @@
         {
           "v": "OokqzEYTVWI",
           "lag": 92
+        },
+        {
+          "v": "klsfpW8SWBU",
+          "lag": 83
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 100
     },
     "geo": {
       "latest": {
-        "videoId": "zyQLL2Dw1AE",
-        "title": "PPP vs PML-N - Political Chaos | 9PM Headlines Geo News (28 Dec 2026)",
-        "published": "2026-12-28T17:02:50.000Z",
-        "duration": 1429,
+        "videoId": "vdb6DvT792g",
+        "title": "Rains & Snowfall - Records Broken - Latest Update | 9PM Headlines Geo News (29 Dec 2026)",
+        "published": "2026-12-29T16:52:58.000Z",
+        "duration": 1205,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
-      "stale": true,
+      "checked": "2026-12-29T21:32:32.509Z",
+      "observedLocal": "21:52",
       "history": [
-        {
-          "v": "tW93kpkyd7Q",
-          "lag": 48
-        },
         {
           "v": "-_3IO9RJXMA",
           "lag": 53
@@ -852,9 +846,12 @@
         {
           "v": "zyQLL2Dw1AE",
           "lag": 63
+        },
+        {
+          "v": "vdb6DvT792g",
+          "lag": 53
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 65
     },
@@ -862,7 +859,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-29T13:57:19.412Z"
+        "checked": "2026-12-29T21:32:32.509Z"
       },
       "history": []
     },
@@ -876,7 +873,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "stale": true,
       "history": [
         {
@@ -934,7 +931,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "stale": true,
       "history": [
         {
@@ -984,20 +981,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "6aucuvqvAjw",
-        "title": "DNEVNIK - CELA EMISIJA IZBORI 2026. - 28.12.2026.",
-        "published": "2026-12-28T20:18:32.000Z",
-        "duration": 2615,
+        "videoId": "rPb30x0EBK4",
+        "title": "DNEVNIK - CELA EMISIJA IZBORI 2026. - 29.12.2026.",
+        "published": "2026-12-29T20:34:45.000Z",
+        "duration": 3053,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
-        {
-          "v": "lJ4pmJTujak",
-          "lag": 185
-        },
         {
           "v": "PHLZ_zxKzEM",
           "lag": 185
@@ -1033,6 +1026,10 @@
         {
           "v": "6aucuvqvAjw",
           "lag": 169
+        },
+        {
+          "v": "rPb30x0EBK4",
+          "lag": 185
         }
       ],
       "delivery": "posted",
@@ -1042,27 +1039,23 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-29T13:57:19.412Z"
+        "checked": "2026-12-29T21:32:32.509Z"
       },
       "history": []
     },
     "ebc": {
       "latest": {
-        "videoId": "E-mYl2_xTj4",
-        "title": "የምሽት 2 ሰዓት አማርኛ ዜና ... ታኀሣሥ 19/2019 ዓ.ም |  ETV | EBC | EBCDOTSTREAM",
-        "published": "2026-12-28T17:00:21.000Z",
-        "duration": 2727,
+        "videoId": "qTK95nItLZY",
+        "title": "የምሽት 2 ሰዓት አማርኛ ዜና... ታኀሣሥ 20/2019 ዓ.ም |  ETV | EBC | EBCDOTSTREAM",
+        "published": "2026-12-29T16:59:02.000Z",
+        "duration": 3098,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
-      "observedLocal": "20:00",
+      "checked": "2026-12-29T21:32:32.509Z",
+      "observedLocal": "19:59",
       "history": [
-        {
-          "v": "CkEAwA_SrUo",
-          "lag": 0
-        },
         {
           "v": "PhDoCgzzacY",
           "lag": 1
@@ -1098,6 +1091,10 @@
         {
           "v": "E-mYl2_xTj4",
           "lag": 0
+        },
+        {
+          "v": "qTK95nItLZY",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -1105,20 +1102,16 @@
     },
     "sabc1": {
       "latest": {
-        "videoId": "JrinCNRV-UE",
-        "title": "Izindaba zesiZulu @19H00 l 28 December 2026",
-        "published": "2026-12-28T17:45:38.000Z",
-        "duration": 1425,
+        "videoId": "tGQ_Fp44c2s",
+        "title": "Iindaba zesiXhosa @19H00 | 29 December 2026",
+        "published": "2026-12-29T17:41:13.000Z",
+        "duration": 1352,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
-        {
-          "v": "hcPMaRaJKzk",
-          "lag": 53
-        },
         {
           "v": "56P3GwjerOc",
           "lag": 53
@@ -1154,6 +1147,10 @@
         {
           "v": "JrinCNRV-UE",
           "lag": 46
+        },
+        {
+          "v": "tGQ_Fp44c2s",
+          "lag": 41
         }
       ],
       "delivery": "posted",
@@ -1161,20 +1158,16 @@
     },
     "hrt": {
       "latest": {
-        "videoId": "MHh8LkmwYQs",
-        "title": "Dnevnik, 28. 12. 2026.",
-        "published": "2026-12-28T19:44:06.000Z",
-        "duration": 3191,
+        "videoId": "-GRsPHL6Ut8",
+        "title": "Dnevnik, 29. 12. 2026.",
+        "published": "2026-12-29T19:58:56.000Z",
+        "duration": 3193,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
-        {
-          "v": "uhRYz7eOtu0",
-          "lag": 91
-        },
         {
           "v": "Qq0EdA9nRfM",
           "lag": 92
@@ -1210,6 +1203,10 @@
         {
           "v": "MHh8LkmwYQs",
           "lag": 104
+        },
+        {
+          "v": "-GRsPHL6Ut8",
+          "lag": 119
         }
       ],
       "delivery": "posted",
@@ -1217,21 +1214,21 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "lcPezqUuKGA",
-        "title": "Эвакуация детей из Дудинки. Рауль Кастро приказал себя убить. Роналду выступил против войн",
-        "published": "2026-12-29T10:59:35.000Z",
-        "duration": 1705,
+        "videoId": "nRlBlfuZcg4",
+        "title": "Нападение США на Кубу: реакции. Ирина Волк — миллиардер. В Дагестане не хватает мест в больницах",
+        "published": "2026-12-29T14:59:53.000Z",
+        "duration": 4248,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
-      "observedLocal": "11:59",
+      "upcoming": {
+        "videoId": "QTlIkNMmhEU",
+        "title": "Утро на Дожде с Сергеем Кривохарченко. 30 декабря, 09:00 Мск",
+        "scheduledStart": "2026-12-30T06:00:00Z"
+      },
+      "checked": "2026-12-29T21:32:32.509Z",
+      "observedLocal": "15:59",
       "history": [
-        {
-          "v": "gLY4NKsHSNY",
-          "lag": 1260
-        },
         {
           "v": "jT6BEmSTBSM",
           "lag": 1019
@@ -1267,6 +1264,10 @@
         {
           "v": "lcPezqUuKGA",
           "lag": 1020
+        },
+        {
+          "v": "nRlBlfuZcg4",
+          "lag": 1260
         }
       ],
       "delivery": "posted",
@@ -1274,21 +1275,17 @@
     },
     "tvp": {
       "latest": {
-        "videoId": "18bonT31f44",
-        "title": "USA uderzyły w Kubę | 19.30 | 28.12.2026",
-        "published": "2026-12-28T18:26:42.000Z",
-        "duration": 1669,
+        "videoId": "8yBYEg2smX8",
+        "title": "Rząd przedłużył pakiet CPN | 19.30 | 29.12.2026",
+        "published": "2026-12-29T18:18:26.000Z",
+        "duration": 1751,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
-      "observedLocal": "19:26",
+      "checked": "2026-12-29T21:32:32.509Z",
+      "observedLocal": "19:18",
       "history": [
-        {
-          "v": "BmIX9_bhsIw",
-          "lag": -12
-        },
         {
           "v": "XGIcc5zK-NA",
           "lag": -8
@@ -1324,6 +1321,10 @@
         {
           "v": "18bonT31f44",
           "lag": -3
+        },
+        {
+          "v": "8yBYEg2smX8",
+          "lag": -12
         }
       ],
       "delivery": "live",
@@ -1333,7 +1334,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-29T13:57:19.412Z"
+        "checked": "2026-12-29T21:32:32.509Z"
       },
       "history": []
     },
@@ -1346,7 +1347,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1356,26 +1357,22 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-29T13:57:19.412Z"
+        "checked": "2026-12-29T21:32:32.509Z"
       },
       "history": []
     },
     "tagesschau": {
       "latest": {
-        "videoId": "zArKbILJF8A",
-        "title": "tagesschau 20:00 Uhr, 28.12.2026",
-        "published": "2026-12-28T19:29:08.000Z",
-        "duration": 909,
+        "videoId": "qXwjFRhwGIY",
+        "title": "tagesschau 20:00 Uhr, 29.12.2026",
+        "published": "2026-12-29T19:28:29.000Z",
+        "duration": 944,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
-        {
-          "v": "t_GoYy7oSVQ",
-          "lag": 34
-        },
         {
           "v": "5wng0FyLCAQ",
           "lag": 29
@@ -1411,6 +1408,10 @@
         {
           "v": "zArKbILJF8A",
           "lag": 29
+        },
+        {
+          "v": "qXwjFRhwGIY",
+          "lag": 28
         }
       ],
       "delivery": "posted",
@@ -1418,25 +1419,17 @@
     },
     "france2": {
       "latest": {
-        "videoId": "yAhSQ5qX3H4",
-        "title": "Le journal de 20h de France Télévisions - 28 décembre 2026",
-        "published": "2026-12-28T18:57:23.000Z",
-        "duration": 3484,
+        "videoId": "C6Od5vZ7_IE",
+        "title": "Le journal de 20h de France Télévisions - 29 décembre 2026",
+        "published": "2026-12-29T18:57:46.000Z",
+        "duration": 3466,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "C6Od5vZ7_IE",
-        "title": "Le journal de 20h de France Télévisions - 29 décembre 2026",
-        "scheduledStart": "2026-12-29T18:57:00Z"
-      },
-      "checked": "2026-12-29T13:57:19.412Z",
+      "upcoming": null,
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "19:57",
       "history": [
-        {
-          "v": "ZUrygwsJNH0",
-          "lag": -3
-        },
         {
           "v": "7CWKikLpzGU",
           "lag": -3
@@ -1472,6 +1465,10 @@
         {
           "v": "yAhSQ5qX3H4",
           "lag": -3
+        },
+        {
+          "v": "C6Od5vZ7_IE",
+          "lag": -2
         }
       ],
       "delivery": "live",
@@ -1479,20 +1476,16 @@
     },
     "la7": {
       "latest": {
-        "videoId": "shfoN3SOa4A",
-        "title": "Edizione delle ore 20.00 del 28/12/2026",
-        "published": "2026-12-28T19:56:10.000Z",
-        "duration": 1816,
+        "videoId": "S-l1xvvokS4",
+        "title": "Edizione delle ore 20.00 del 29/12/2026",
+        "published": "2026-12-29T20:04:23.000Z",
+        "duration": 1790,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
-        {
-          "v": "JX4PBt-UPAg",
-          "lag": 61
-        },
         {
           "v": "7cJyZqj-QIc",
           "lag": 70
@@ -1528,6 +1521,10 @@
         {
           "v": "shfoN3SOa4A",
           "lag": 56
+        },
+        {
+          "v": "S-l1xvvokS4",
+          "lag": 64
         }
       ],
       "delivery": "posted",
@@ -1537,7 +1534,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-29T13:57:19.412Z"
+        "checked": "2026-12-29T21:32:32.509Z"
       },
       "history": []
     },
@@ -1545,27 +1542,23 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-29T13:57:19.412Z"
+        "checked": "2026-12-29T21:32:32.509Z"
       },
       "history": []
     },
     "tv3gh": {
       "latest": {
-        "videoId": "AhioFjIkap8",
-        "title": "LIVE: News360; CHRAJ Orders Deputy CocoBod CEO To Declare Atlas Links || 28-12-2026",
-        "published": "2026-12-28T19:02:05.000Z",
-        "duration": 3563,
+        "videoId": "qTm5BnSw1nM",
+        "title": "LIVE: News360; NSS Allowance Increased To GHC 1,200 || 29-12-2026",
+        "published": "2026-12-29T19:00:53.000Z",
+        "duration": 3614,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
-      "observedLocal": "19:02",
+      "checked": "2026-12-29T21:32:32.509Z",
+      "observedLocal": "19:00",
       "history": [
-        {
-          "v": "OQszN9bsgC4",
-          "lag": 1
-        },
         {
           "v": "XmuVUxZTX4I",
           "lag": -116
@@ -1601,6 +1594,10 @@
         {
           "v": "AhioFjIkap8",
           "lag": 2
+        },
+        {
+          "v": "qTm5BnSw1nM",
+          "lag": 1
         }
       ],
       "delivery": "live",
@@ -1616,7 +1613,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "5x-4Q4x695M",
@@ -1664,21 +1661,17 @@
     },
     "rtssn": {
       "latest": {
-        "videoId": "_VN4-0zOHzc",
-        "title": "LE JOURNAL TELEVISE DE 20H - LUNDI 28 DECEMBRE 2026",
-        "published": "2026-12-28T20:00:24.000Z",
-        "duration": 2751,
+        "videoId": "U6s4RE2kC98",
+        "title": "LE JOURNAL TELEVISE DE 20H - MARDI 29 DECEMBRE 2026",
+        "published": "2026-12-29T20:00:00.000Z",
+        "duration": 3328,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "20:00",
       "history": [
-        {
-          "v": "i1YTeq9ZMzY",
-          "lag": 0
-        },
         {
           "v": "2fDVNRQAjzc",
           "lag": 1
@@ -1714,6 +1707,10 @@
         {
           "v": "_VN4-0zOHzc",
           "lag": 0
+        },
+        {
+          "v": "U6s4RE2kC98",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -1727,15 +1724,15 @@
         "duration": 3800,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "bPr34LNpiNM",
+        "title": "News At 10",
+        "start": "2026-12-29T20:59:09Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "21:58",
       "history": [
-        {
-          "v": "TBZmcCDY7xg",
-          "lag": 80
-        },
         {
           "v": "uvt7e7vQnt8",
           "lag": -1
@@ -1771,6 +1768,10 @@
         {
           "v": "WDV2p2_dtSo",
           "lag": -1
+        },
+        {
+          "v": "bPr34LNpiNM",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -1786,7 +1787,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1843,7 +1844,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "stale": true,
       "history": [
         {
@@ -1901,7 +1902,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "p-38l_bNVxg",
@@ -1957,7 +1958,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "ZugiaSBR84k",
@@ -2013,7 +2014,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T13:57:19.412Z",
+      "checked": "2026-12-29T21:32:32.509Z",
       "history": [
         {
           "v": "X1NZ-l0UUKw",
@@ -2073,8 +2074,8 @@
         "title": "EN VIVO: Las noticias de la noche, martes 29 de diciembre de 2026 | Noticias Telemundo",
         "scheduledStart": "2026-12-30T04:00:00Z"
       },
-      "checked": "2026-12-29T13:57:19.412Z",
-      "observedLocal": "22:59",
+      "checked": "2026-12-29T21:32:32.509Z",
+      "stale": true,
       "history": [
         {
           "v": "rPslaPBogy4",
@@ -2129,13 +2130,9 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "kiYbA4udsDo",
-        "title": "TELENOCHE ¡EN VIVO!",
-        "scheduledStart": "2026-12-29T23:00:00Z"
-      },
-      "checked": "2026-12-29T13:57:19.412Z",
-      "observedLocal": "19:59",
+      "upcoming": null,
+      "checked": "2026-12-29T21:32:32.509Z",
+      "stale": true,
       "history": [
         {
           "v": "urJwGkWkiYs",
@@ -2178,6 +2175,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     }
