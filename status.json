@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T04:56:20.094Z",
-  "lastFull": "2026-12-29T04:56:20.094Z",
+  "generated": "2026-12-29T13:57:19.412Z",
+  "lastFull": "2026-12-29T13:57:19.412Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "TQfO-y4LcPg",
@@ -118,21 +118,17 @@
     },
     "nmas": {
       "latest": {
-        "videoId": "wKSrcm01qGQ",
-        "title": "Mala calidad del aire en CDMX, Guadalajara y Tijuana | En Punto - 25 de diciembre 2026",
-        "published": "2026-12-26T04:29:23.000Z",
-        "duration": 2346,
+        "videoId": "x2YrF6NvVzE",
+        "title": "EN VIVO: Protestas por el ataque de Estados Unidos a Cuba | En Punto - 28 de Diciembre 2026",
+        "published": "2026-12-29T04:28:51.000Z",
+        "duration": 2230,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
-      "stale": true,
+      "checked": "2026-12-29T13:57:19.412Z",
+      "observedLocal": "22:28",
       "history": [
-        {
-          "v": "ve6tJLo2LgA",
-          "lag": -2
-        },
         {
           "v": "le9GcElIzmo",
           "lag": -2
@@ -168,29 +164,27 @@
         {
           "v": "wKSrcm01qGQ",
           "lag": -1
+        },
+        {
+          "v": "x2YrF6NvVzE",
+          "lag": -1
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "kompas": {
       "latest": {
-        "videoId": "kx1DIEsjR0I",
-        "title": "Dasco dan Raffi Ahmad Kawal Sidang Kasus Perundungan Siswi SMA Malang | KOMPAS PETANG",
-        "published": "2026-12-28T12:30:17.000Z",
-        "duration": 4285,
+        "videoId": "Bi8synmb60c",
+        "title": "Konser Hari ke-3 BTS, \"Army\" Padati Kawasan GBK | KOMPAS PETANG",
+        "published": "2026-12-29T13:00:27.000Z",
+        "duration": 4403,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
-      "stale": true,
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
-        {
-          "v": "5GxtKFap5zE",
-          "lag": 121
-        },
         {
           "v": "znXQCZeEh8E",
           "lag": 136
@@ -226,6 +220,10 @@
         {
           "v": "kx1DIEsjR0I",
           "lag": 150
+        },
+        {
+          "v": "Bi8synmb60c",
+          "lag": 180
         }
       ],
       "delivery": "posted",
@@ -233,20 +231,16 @@
     },
     "tvb": {
       "latest": {
-        "videoId": "UL1O3ZTABFI",
-        "title": "無綫TVB六點半新聞報道｜特朗普稱美軍襲古巴破壞哈瓦那軍事設施 哈瓦那譴責發動侵略｜烏克蘭指首次用自家研製彈道導彈攻擊俄羅斯軍工目標｜塞爾維亞學生名單候選人勝出總統選舉 分析指選舉競爭性低令投票率低迷",
-        "published": "2026-12-28T10:45:04.000Z",
-        "duration": 2153,
+        "videoId": "hFHzpbfYWuM",
+        "title": "無綫TVB六點半新聞報道｜據報港鐵擬發行熊貓債 集資約150億元人民幣｜普京承認導彈技術故障誤入芬蘭領空 與芬蘭總統通電話解釋並承諾徹查｜澳洲塔州民眾抗議三文魚養殖業獲准用抗生素 當局指不影響人類健康",
+        "published": "2026-12-29T10:53:48.000Z",
+        "duration": 2504,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
-        {
-          "v": "rRBkL_uFp4E",
-          "lag": 127
-        },
         {
           "v": "lCrrifQ6rog",
           "lag": 15
@@ -282,28 +276,28 @@
         {
           "v": "UL1O3ZTABFI",
           "lag": 15
+        },
+        {
+          "v": "hFHzpbfYWuM",
+          "lag": 24
         }
       ],
       "delivery": "posted",
-      "readyAfter": 35
+      "readyAfter": 30
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "q9rhf-6qKXk",
-        "title": "TV Patrol Playback North America | December 28, 2026",
-        "published": "2026-12-29T01:30:06.000Z",
-        "duration": 3007,
+        "videoId": "eopG2mVIzhw",
+        "title": "TV Patrol Playback | December 29, 2026",
+        "published": "2026-12-29T12:30:08.000Z",
+        "duration": 3497,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-29T13:57:19.412Z",
+      "observedLocal": "20:30",
       "history": [
-        {
-          "v": "FIDZ3muHn-0",
-          "lag": 720
-        },
         {
           "v": "bPSpPLpNh9c",
           "lag": null
@@ -339,6 +333,10 @@
         {
           "v": "q9rhf-6qKXk",
           "lag": 900
+        },
+        {
+          "v": "eopG2mVIzhw",
+          "lag": 120
         }
       ],
       "delivery": "posted",
@@ -354,7 +352,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "ap2mqwGFK6U",
@@ -402,20 +400,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "ERpMEu5Ukz8",
-        "title": "20261228 公視晚間新聞 完整版（無網路版權內容除外）｜美防長：出動F 35空襲古巴 摧毀4無人機武器倉庫",
-        "published": "2026-12-28T12:27:32.000Z",
-        "duration": 3078,
+        "videoId": "Kb7HjumUfAw",
+        "title": "20261229 公視晚間新聞 完整版（無網路版權內容除外）｜聯合國秘書長譴責美國違國際法 歐美、印度民眾上街聲援古巴",
+        "published": "2026-12-29T12:26:59.000Z",
+        "duration": 3418,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
-        {
-          "v": "Foa2oJuepLI",
-          "lag": 55
-        },
         {
           "v": "aGtlkKGXbq0",
           "lag": 58
@@ -451,6 +445,10 @@
         {
           "v": "ERpMEu5Ukz8",
           "lag": 88
+        },
+        {
+          "v": "Kb7HjumUfAw",
+          "lag": 87
         }
       ],
       "delivery": "posted",
@@ -458,21 +456,17 @@
     },
     "thaipbs": {
       "latest": {
-        "videoId": "SPyxUoVt3SE",
-        "title": "ข่าวค่ำ | 28 ธ.ค. 69",
-        "published": "2026-12-28T11:01:02.000Z",
-        "duration": 8888,
+        "videoId": "AFO60q0yzlA",
+        "title": "🔴 [Live] ข่าวค่ำ | 29 ธ.ค. 69",
+        "published": "2026-12-29T10:57:31.000Z",
+        "duration": 9223,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
-      "observedLocal": "18:01",
+      "checked": "2026-12-29T13:57:19.412Z",
+      "observedLocal": "17:57",
       "history": [
-        {
-          "v": "jCAODryRML0",
-          "lag": 93
-        },
         {
           "v": "Sonlosm8nSI",
           "lag": -1
@@ -508,6 +502,10 @@
         {
           "v": "SPyxUoVt3SE",
           "lag": 1
+        },
+        {
+          "v": "AFO60q0yzlA",
+          "lag": -2
         }
       ],
       "delivery": "live",
@@ -515,21 +513,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "bcv3Q_weSMI",
-        "title": "[풀영상] 뉴스9 : 트럼프 “미군, 쿠바 정밀 타격”…쿠바 “끝까지 대응할 것” – 2026년 12월 28일(월) / KBS",
-        "published": "2026-12-28T11:57:40.000Z",
-        "duration": 2796,
+        "videoId": "i0Hhj9pyRPc",
+        "title": "[풀영상] 뉴스9 : 트럼프 “보복하면 압도적 반격”…쿠바, “미국과 단교” – 2026년 12월 29일(화) / KBS",
+        "published": "2026-12-29T11:58:04.000Z",
+        "duration": 3660,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
-      "stale": true,
+      "checked": "2026-12-29T13:57:19.412Z",
+      "observedLocal": "20:58",
       "history": [
-        {
-          "v": "V4Az0Tp04i8",
-          "lag": -2
-        },
         {
           "v": "D3GDNfNt_Z8",
           "lag": -2
@@ -565,29 +559,28 @@
         {
           "v": "bcv3Q_weSMI",
           "lag": -2
+        },
+        {
+          "v": "i0Hhj9pyRPc",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "Ljfuws-l9oY",
-        "title": "Lima Beradik OKU Antara Terperangkap Dalam Banjir Pantai Timur | Buletin Utama, 28 Disember 2026",
-        "published": "2026-12-28T11:57:22.000Z",
-        "duration": 3801,
+        "videoId": "LVFAIbSp0qs",
+        "title": "Kabinet Kekal Dengan Satu Timbalan Perdana Menteri | Buletin Utama, 29 Disember 2026",
+        "published": "2026-12-29T11:54:51.000Z",
+        "duration": 3579,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
-      "observedLocal": "19:57",
+      "checked": "2026-12-29T13:57:19.412Z",
+      "observedLocal": "19:54",
       "history": [
-        {
-          "v": "MKk9H-oURI8",
-          "lag": -4
-        },
         {
           "v": "Q1FMZUO_1-c",
           "lag": -3
@@ -623,6 +616,10 @@
         {
           "v": "Ljfuws-l9oY",
           "lag": -3
+        },
+        {
+          "v": "LVFAIbSp0qs",
+          "lag": -5
         }
       ],
       "delivery": "live",
@@ -636,14 +633,14 @@
         "duration": 1143,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "VNyr6wmQoBk",
+        "title": "TOLOnews- 6pm News - 28 Dec 2026 | تحرک‌های تازه در روابط دیپلوماتیک کابل و دوشنبه",
+        "start": "2026-12-29T13:30:28Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
-        {
-          "v": "Ehb5mVwKWaw",
-          "lag": 53
-        },
         {
           "v": "_jAsY4YXGYQ",
           "lag": 56
@@ -679,6 +676,10 @@
         {
           "v": "5dx95JATkHs",
           "lag": 50
+        },
+        {
+          "v": "VNyr6wmQoBk",
+          "lag": 0
         }
       ],
       "delivery": "posted",
@@ -694,7 +695,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -751,7 +752,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "stale": true,
       "history": [
         {
@@ -809,7 +810,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "stale": true,
       "history": [
         {
@@ -861,7 +862,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-29T04:56:20.094Z"
+        "checked": "2026-12-29T13:57:19.412Z"
       },
       "history": []
     },
@@ -875,7 +876,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "stale": true,
       "history": [
         {
@@ -933,7 +934,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "stale": true,
       "history": [
         {
@@ -991,7 +992,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "lJ4pmJTujak",
@@ -1041,7 +1042,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-29T04:56:20.094Z"
+        "checked": "2026-12-29T13:57:19.412Z"
       },
       "history": []
     },
@@ -1055,7 +1056,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1112,7 +1113,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "hcPMaRaJKzk",
@@ -1168,7 +1169,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "uhRYz7eOtu0",
@@ -1216,20 +1217,17 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "H_JboIn_CeM",
-        "title": "Михалков против пьяного Пушкина. Зачем родился Слуцкий. Барановская возмущается GTA VI",
-        "published": "2026-12-29T03:00:31.000Z",
-        "duration": 1625,
+        "videoId": "lcPezqUuKGA",
+        "title": "Эвакуация детей из Дудинки. Рауль Кастро приказал себя убить. Роналду выступил против войн",
+        "published": "2026-12-29T10:59:35.000Z",
+        "duration": 1705,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
+      "observedLocal": "11:59",
       "history": [
-        {
-          "v": "_oa8PuNH1nk",
-          "lag": 720
-        },
         {
           "v": "gLY4NKsHSNY",
           "lag": 1260
@@ -1265,6 +1263,10 @@
         {
           "v": "H_JboIn_CeM",
           "lag": 541
+        },
+        {
+          "v": "lcPezqUuKGA",
+          "lag": 1020
         }
       ],
       "delivery": "posted",
@@ -1280,7 +1282,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "19:26",
       "history": [
         {
@@ -1331,7 +1333,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-29T04:56:20.094Z"
+        "checked": "2026-12-29T13:57:19.412Z"
       },
       "history": []
     },
@@ -1344,7 +1346,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1354,7 +1356,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-29T04:56:20.094Z"
+        "checked": "2026-12-29T13:57:19.412Z"
       },
       "history": []
     },
@@ -1368,7 +1370,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "t_GoYy7oSVQ",
@@ -1419,12 +1421,16 @@
         "videoId": "yAhSQ5qX3H4",
         "title": "Le journal de 20h de France Télévisions - 28 décembre 2026",
         "published": "2026-12-28T18:57:23.000Z",
-        "duration": 3505,
+        "duration": 3484,
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "upcoming": {
+        "videoId": "C6Od5vZ7_IE",
+        "title": "Le journal de 20h de France Télévisions - 29 décembre 2026",
+        "scheduledStart": "2026-12-29T18:57:00Z"
+      },
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1481,7 +1487,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "JX4PBt-UPAg",
@@ -1531,7 +1537,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-29T04:56:20.094Z"
+        "checked": "2026-12-29T13:57:19.412Z"
       },
       "history": []
     },
@@ -1539,7 +1545,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-29T04:56:20.094Z"
+        "checked": "2026-12-29T13:57:19.412Z"
       },
       "history": []
     },
@@ -1553,7 +1559,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "19:02",
       "history": [
         {
@@ -1610,7 +1616,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "5x-4Q4x695M",
@@ -1666,7 +1672,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1723,7 +1729,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "21:58",
       "history": [
         {
@@ -1780,7 +1786,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1837,7 +1843,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "stale": true,
       "history": [
         {
@@ -1895,7 +1901,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "p-38l_bNVxg",
@@ -1951,7 +1957,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "ZugiaSBR84k",
@@ -2007,7 +2013,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "history": [
         {
           "v": "X1NZ-l0UUKw",
@@ -2062,8 +2068,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-29T04:56:20.094Z",
+      "upcoming": {
+        "videoId": "i36FXwWbiCw",
+        "title": "EN VIVO: Las noticias de la noche, martes 29 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2026-12-30T04:00:00Z"
+      },
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2124,7 +2134,7 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-29T23:00:00Z"
       },
-      "checked": "2026-12-29T04:56:20.094Z",
+      "checked": "2026-12-29T13:57:19.412Z",
       "observedLocal": "19:59",
       "history": [
         {
