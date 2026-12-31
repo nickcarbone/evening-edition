@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T07:19:52.607Z",
-  "lastFull": "2026-12-31T07:19:52.607Z",
+  "generated": "2026-12-31T15:43:47.057Z",
+  "lastFull": "2026-12-31T15:43:47.057Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -8,12 +8,12 @@
         "videoId": "AmIoKmmGTdY",
         "title": "JORNAL DA CULTURA | Tragédia em Angra, decisão sobre Bolsonaro e apagões no Rio | 30/12/2026",
         "published": "2026-12-30T23:55:11.000Z",
-        "duration": 3919,
+        "duration": 3011,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "ZbmKtPT238g",
@@ -126,7 +126,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -175,21 +175,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "Bi8synmb60c",
-        "title": "Konser Hari ke-3 BTS, \"Army\" Padati Kawasan GBK | KOMPAS PETANG",
-        "published": "2026-12-29T13:00:27.000Z",
-        "duration": 4403,
+        "videoId": "1-aJiJBLkhI",
+        "title": "Polisi Tangkap Ledi Bandar Narkoba Pemilik Aset Rp 28 M di Air Itam | KOMPAS PETANG",
+        "published": "2026-12-31T11:47:19.000Z",
+        "duration": 4271,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
-      "stale": true,
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
-        {
-          "v": "znXQCZeEh8E",
-          "lag": 136
-        },
         {
           "v": "HhFffE5Tkgo",
           "lag": 128
@@ -225,28 +220,27 @@
         {
           "v": "Bi8synmb60c",
           "lag": 180
+        },
+        {
+          "v": "1-aJiJBLkhI",
+          "lag": 107
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 180
     },
     "tvb": {
       "latest": {
-        "videoId": "08SAQ3tW4pE",
-        "title": "無綫TVB六點半新聞報道｜新加坡博彩公司近50萬人資料外洩 影響經實體投注站驗證身份客戶｜中國多間支付機構銀企結算戶口據報遭黑客入侵 有資金被盜用｜兩架台灣F-16戰機美國機場跑道碰撞起火｜TVB",
-        "published": "2026-12-30T10:45:26.000Z",
-        "duration": 2022,
+        "videoId": "jCr1zLGT4Mo",
+        "title": "無綫TVB六點半新聞報道｜日本新潟市三車相撞 四名香港遊客三死一傷｜特朗普簽署法案禁中國汽車進入美國市場 北京強烈不滿斥美違背市場經濟規律｜除夕倒數2027｜紐約時報廣場測試新年倒數巨型水晶球｜TVB",
+        "published": "2026-12-31T10:50:57.000Z",
+        "duration": 2071,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
-        {
-          "v": "jpxdmQeIZcA",
-          "lag": 33
-        },
         {
           "v": "dVy5DDuf95E",
           "lag": 19
@@ -282,6 +276,10 @@
         {
           "v": "08SAQ3tW4pE",
           "lag": 15
+        },
+        {
+          "v": "jCr1zLGT4Mo",
+          "lag": 21
         }
       ],
       "delivery": "posted",
@@ -289,21 +287,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "VfoYQDSV8QM",
-        "title": "TV Patrol Playback North America | December 30, 2026",
-        "published": "2026-12-31T01:30:11.000Z",
-        "duration": 4246,
+        "videoId": "ENA3Iim-cLQ",
+        "title": "TV Patrol Playback | December 31, 2026",
+        "published": "2026-12-31T12:30:09.000Z",
+        "duration": 4524,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
-      "observedLocal": "09:30",
+      "checked": "2026-12-31T15:43:47.057Z",
+      "observedLocal": "20:30",
       "history": [
-        {
-          "v": "s6TKUMDTt7o",
-          "lag": -11
-        },
         {
           "v": "SRI7aRnKVR8",
           "lag": 720
@@ -339,6 +333,10 @@
         {
           "v": "VfoYQDSV8QM",
           "lag": 900
+        },
+        {
+          "v": "ENA3Iim-cLQ",
+          "lag": 120
         }
       ],
       "delivery": "posted",
@@ -354,7 +352,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
+      "stale": true,
       "history": [
         {
           "v": "4mpXZLh4AUE",
@@ -397,25 +396,22 @@
           "lag": 992
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 1005
     },
     "pts": {
       "latest": {
-        "videoId": "3DFdza4xrp4",
-        "title": "20261230 公視晚間新聞 完整版（無網路版權內容除外）｜美公布《2026中國軍力報告》 示警中對台動武方針未變",
-        "published": "2026-12-30T12:29:09.000Z",
-        "duration": 3249,
+        "videoId": "waM-MaZ9MT4",
+        "title": "20261231 公視晚間新聞 完整版（無網路版權內容除外）｜0至18歲津貼元旦上路 成年至少可領108萬元",
+        "published": "2026-12-31T12:34:25.000Z",
+        "duration": 3218,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
-        {
-          "v": "qNqZ79Xykg4",
-          "lag": 109
-        },
         {
           "v": "PJ7AtWeMHoY",
           "lag": 99
@@ -451,28 +447,28 @@
         {
           "v": "3DFdza4xrp4",
           "lag": 89
+        },
+        {
+          "v": "waM-MaZ9MT4",
+          "lag": 94
         }
       ],
       "delivery": "posted",
-      "readyAfter": 100
+      "readyAfter": 95
     },
     "thaipbs": {
       "latest": {
-        "videoId": "pI2tvQ4wM3Q",
-        "title": "ข่าวค่ำ | 30 ธ.ค. 69",
-        "published": "2026-12-30T11:00:45.000Z",
-        "duration": 8935,
+        "videoId": "lPPRe7iNOXE",
+        "title": "ข่าวค่ำ | 31 ธ.ค. 69",
+        "published": "2026-12-31T11:00:04.000Z",
+        "duration": 8947,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "18:00",
       "history": [
-        {
-          "v": "XGTgrinUdr0",
-          "lag": -3
-        },
         {
           "v": "JQJq7XVyGJM",
           "lag": 1
@@ -508,6 +504,10 @@
         {
           "v": "pI2tvQ4wM3Q",
           "lag": 1
+        },
+        {
+          "v": "lPPRe7iNOXE",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -515,21 +515,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "gaq4a-72aJM",
-        "title": "[풀영상] 뉴스9 : ‘탄핵심판’ 첫 재판 뒤 난타전…“회피와 은폐 전략”·“국회가 입증하라” – 2026년 12월 30일(수) / KBS",
-        "published": "2026-12-30T11:57:39.000Z",
-        "duration": 2851,
+        "videoId": "OI-eQjxS3vk",
+        "title": "[풀영상] 특집 뉴스9 : ‘아듀 2026’ 한파에도 인파 몰린 보신각…“새해에는 행복한 일만” – 2026년 12월 31일(목) / KBS",
+        "published": "2026-12-31T11:57:48.000Z",
+        "duration": 2811,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
-      "stale": true,
+      "checked": "2026-12-31T15:43:47.057Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "v1kE6o4rhrU",
-          "lag": -2
-        },
         {
           "v": "jwcOYkD99Qc",
           "lag": -2
@@ -565,6 +561,10 @@
         {
           "v": "gaq4a-72aJM",
           "lag": -2
+        },
+        {
+          "v": "OI-eQjxS3vk",
+          "lag": -2
         }
       ],
       "delivery": "live",
@@ -572,21 +572,17 @@
     },
     "tv3my": {
       "latest": {
-        "videoId": "ctaQgghPSTM",
-        "title": "Emas Bernilai RM608 Juta Disyaki Diseludup Ke Malaysia Sejak 2020 | Buletin Utama, 30 Disember 2026",
-        "published": "2026-12-30T11:55:26.000Z",
-        "duration": 3891,
+        "videoId": "ewCyNNIKvYc",
+        "title": "23 Maut Bas Persiaran Bawa Pelancong Terbabas Di Turkiye | Buletin Utama, 31 Disember 2026",
+        "published": "2026-12-31T11:55:46.000Z",
+        "duration": 3885,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "19:55",
       "history": [
-        {
-          "v": "nyiB7g6iT3M",
-          "lag": -4
-        },
         {
           "v": "jeNdZV5BvVc",
           "lag": -2
@@ -622,6 +618,10 @@
         {
           "v": "ctaQgghPSTM",
           "lag": -5
+        },
+        {
+          "v": "ewCyNNIKvYc",
+          "lag": -4
         }
       ],
       "delivery": "live",
@@ -629,20 +629,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "SYe9FSy_slw",
-        "title": "TOLOnews- 6pm News - 30 Dec 2026 | متقی: خواهان روابط نیک با جهان هستیم",
-        "published": "2026-12-30T14:45:53.000Z",
-        "duration": 1209,
+        "videoId": "rVD4M83erX4",
+        "title": "TOLOnews – 6 PM News – 31 December 2026 | افغانستان در سال ۲۰۲۶؛ چالش‌ها و دستاوردها",
+        "published": "2026-12-31T14:40:52.000Z",
+        "duration": 1418,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
-        {
-          "v": "ob97qQa_0DA",
-          "lag": 50
-        },
         {
           "v": "bLyDNPeLWQE",
           "lag": 63
@@ -678,28 +674,28 @@
         {
           "v": "SYe9FSy_slw",
           "lag": 76
+        },
+        {
+          "v": "rVD4M83erX4",
+          "lag": 71
         }
       ],
       "delivery": "posted",
-      "readyAfter": 60
+      "readyAfter": 65
     },
     "btv": {
       "latest": {
-        "videoId": "_fSLlw8mvq0",
-        "title": "রাত ৮টার সংবাদ  তারিখ:  ৩০ ডিসেম্বর, ২০২৬",
-        "published": "2026-12-30T13:59:28.000Z",
-        "duration": 2346,
+        "videoId": "RpgaZaGX4hU",
+        "title": "রাত ৮টার সংবাদ",
+        "published": "2026-12-31T13:59:32.000Z",
+        "duration": 2482,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "19:59",
       "history": [
-        {
-          "v": "kmj9-cyl5wo",
-          "lag": 52
-        },
         {
           "v": "WsJM8M2qO4w",
           "lag": 0
@@ -735,6 +731,10 @@
         {
           "v": "_fSLlw8mvq0",
           "lag": -1
+        },
+        {
+          "v": "RpgaZaGX4hU",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -750,7 +750,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
+      "stale": true,
       "history": [
         {
           "v": "wqlPRNMGZA0",
@@ -793,6 +794,7 @@
           "lag": 345
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 100
     },
@@ -806,7 +808,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "stale": true,
       "history": [
         {
@@ -856,9 +858,9 @@
     },
     "trt": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-31T07:19:52.607Z"
+        "checked": "2026-12-31T15:43:47.057Z"
       },
       "history": []
     },
@@ -872,7 +874,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "stale": true,
       "history": [
         {
@@ -930,7 +932,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "stale": true,
       "history": [
         {
@@ -988,7 +990,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "YTHwrwjKz0Y",
@@ -1038,7 +1040,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-31T07:19:52.607Z"
+        "checked": "2026-12-31T15:43:47.057Z"
       },
       "history": []
     },
@@ -1052,7 +1054,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1109,7 +1111,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "murAFiJIr0s",
@@ -1165,7 +1167,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "xKZIhQfnr0E",
@@ -1213,24 +1215,21 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "_HaJHJRT-Vw",
-        "title": "Наки, Шульман, Макашенец, Плющев, Шихман, Лазарева, Шым — Кто? Где? Куда? Новогодняя игра",
-        "published": "2026-12-31T04:00:07.000Z",
-        "duration": 2533,
+        "videoId": "d8-Ydg6rnQ8",
+        "title": "Туристы застряли в пещере. Число жертв во Льгове растет. В Дудинке раздают еду. Обмен 700 на 700",
+        "published": "2026-12-31T10:59:17.000Z",
+        "duration": 1688,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "TqpT2CKBMNY",
+        "title": "Отравления икрой. Что Путин сказал в поздравлении. Песни Сердючки пропали. Аварии ЖКХ на Новый год",
+        "start": "2026-12-31T14:59:20Z"
+      },
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
+      "observedLocal": "11:59",
       "history": [
-        {
-          "v": "_DJbdzlCHeE",
-          "lag": null
-        },
-        {
-          "v": "OmfRG5dDSf0",
-          "lag": null
-        },
         {
           "v": "WIw8yfNFTLk",
           "lag": null
@@ -1262,6 +1261,14 @@
         {
           "v": "_HaJHJRT-Vw",
           "lag": 600
+        },
+        {
+          "v": "TqpT2CKBMNY",
+          "lag": 1259
+        },
+        {
+          "v": "d8-Ydg6rnQ8",
+          "lag": 1019
         }
       ],
       "delivery": "posted",
@@ -1277,7 +1284,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "19:18",
       "history": [
         {
@@ -1328,7 +1335,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-31T07:19:52.607Z"
+        "checked": "2026-12-31T15:43:47.057Z"
       },
       "history": []
     },
@@ -1341,7 +1348,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1351,7 +1358,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-31T07:19:52.607Z"
+        "checked": "2026-12-31T15:43:47.057Z"
       },
       "history": []
     },
@@ -1365,7 +1372,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "B2FLFNZD3PQ",
@@ -1422,11 +1429,11 @@
       "live": null,
       "upcoming": {
         "videoId": "nDeeL6yji6Q",
-        "title": "Le journal de 20h de France Télévisions - 31 Dec 2026",
+        "title": "Le journal de 20h de France Télévisions - 31 décembre 2026",
         "scheduledStart": "2026-12-31T18:57:00Z"
       },
-      "checked": "2026-12-31T07:19:52.607Z",
-      "observedLocal": "19:57",
+      "checked": "2026-12-31T15:43:47.057Z",
+      "stale": true,
       "history": [
         {
           "v": "ZQGS8wm4dII",
@@ -1482,7 +1489,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "lD7i6RBCuIc",
@@ -1532,15 +1539,15 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-31T07:19:52.607Z"
+        "checked": "2026-12-31T15:43:47.057Z"
       },
       "history": []
     },
     "dr": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-31T07:19:52.607Z"
+        "checked": "2026-12-31T15:43:47.057Z"
       },
       "history": []
     },
@@ -1554,7 +1561,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1611,7 +1618,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "hhpXiFzQu0o",
@@ -1667,7 +1674,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "stale": true,
       "history": [
         {
@@ -1725,7 +1732,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "21:58",
       "history": [
         {
@@ -1782,7 +1789,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1839,7 +1846,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "stale": true,
       "history": [
         {
@@ -1897,7 +1904,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "SMVFCaMMrBs",
@@ -1953,7 +1960,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "bu6dUQllQB8",
@@ -2009,7 +2016,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "checked": "2026-12-31T15:43:47.057Z",
       "history": [
         {
           "v": "LcV8KUNlb5M",
@@ -2064,8 +2071,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-31T07:19:52.607Z",
+      "upcoming": {
+        "videoId": "NRefgQeiuwI",
+        "title": "EN VIVO: Las noticias de la noche, jueves 31 de diciembre de 2026 | Noticias Telemundo",
+        "scheduledStart": "2027-01-01T04:00:00Z"
+      },
+      "checked": "2026-12-31T15:43:47.057Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2126,8 +2137,8 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-31T23:00:00Z"
       },
-      "checked": "2026-12-31T07:19:52.607Z",
-      "observedLocal": "19:59",
+      "checked": "2026-12-31T15:43:47.057Z",
+      "stale": true,
       "history": [
         {
           "v": "cwHXkf1ogpM",
