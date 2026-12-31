@@ -1,23 +1,19 @@
 {
-  "generated": "2026-12-31T00:00:19.061Z",
-  "lastFull": "2026-12-31T00:00:19.061Z",
+  "generated": "2026-12-31T07:19:52.607Z",
+  "lastFull": "2026-12-31T07:19:52.607Z",
   "country": "US",
   "bulletins": {
     "cultura": {
       "latest": {
-        "videoId": "c79KyDJuITk",
-        "title": "JORNAL DA CULTURA | ONU condena ataques dos EUA a Cuba e desemprego cai no Brasil | 29/12/2026",
-        "published": "2026-12-29T23:55:11.000Z",
-        "duration": 2997,
-        "embeddable": true
-      },
-      "live": {
         "videoId": "AmIoKmmGTdY",
         "title": "JORNAL DA CULTURA | Tragédia em Angra, decisão sobre Bolsonaro e apagões no Rio | 30/12/2026",
-        "start": "2026-12-30T23:55:11Z"
+        "published": "2026-12-30T23:55:11.000Z",
+        "duration": 3919,
+        "embeddable": true
       },
+      "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -66,20 +62,16 @@
     },
     "caracol": {
       "latest": {
-        "videoId": "wSozlIVmKoc",
-        "title": "Noticias Caracol | Emisión central (29 de diciembre de 2026)",
-        "published": "2026-12-30T02:00:20.000Z",
-        "duration": 1892,
+        "videoId": "dbkug_k9c5w",
+        "title": "Noticias Caracol | Emisión central (30 de diciembre de 2026)",
+        "published": "2026-12-31T01:54:03.000Z",
+        "duration": 1929,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
-        {
-          "v": "E8gflxI6VW8",
-          "lag": 79
-        },
         {
           "v": "ZbmKtPT238g",
           "lag": 143
@@ -115,6 +107,10 @@
         {
           "v": "wSozlIVmKoc",
           "lag": 120
+        },
+        {
+          "v": "dbkug_k9c5w",
+          "lag": 114
         }
       ],
       "delivery": "posted",
@@ -122,21 +118,17 @@
     },
     "nmas": {
       "latest": {
-        "videoId": "6JkadLbQiDw",
-        "title": "EN VIVO: ONU condena ataque de Estados Unidos a Cuba | En Punto - 29 de Diciembre 2026",
-        "published": "2026-12-30T04:28:12.000Z",
-        "duration": 2242,
+        "videoId": "bqaPsYDG_ro",
+        "title": "EN VIVO: Aumentan los casos de influenza en el país | En Punto - 30 de Diciembre 2026",
+        "published": "2026-12-31T04:28:37.000Z",
+        "duration": 2228,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "22:28",
       "history": [
-        {
-          "v": "jTePz3pWL4Q",
-          "lag": -2
-        },
         {
           "v": "4G6EhhI-QtM",
           "lag": -2
@@ -172,6 +164,10 @@
         {
           "v": "6JkadLbQiDw",
           "lag": -2
+        },
+        {
+          "v": "bqaPsYDG_ro",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -187,7 +183,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "stale": true,
       "history": [
         {
@@ -231,6 +227,7 @@
           "lag": 180
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 180
     },
@@ -244,7 +241,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "jpxdmQeIZcA",
@@ -292,21 +289,17 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "0ZewRRs6Mx0",
+        "videoId": "VfoYQDSV8QM",
         "title": "TV Patrol Playback North America | December 30, 2026",
-        "published": "2026-12-30T22:30:08.000Z",
+        "published": "2026-12-31T01:30:11.000Z",
         "duration": 4246,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
-      "observedLocal": "06:30",
+      "checked": "2026-12-31T07:19:52.607Z",
+      "observedLocal": "09:30",
       "history": [
-        {
-          "v": "p6VxWm_rsgQ",
-          "lag": null
-        },
         {
           "v": "s6TKUMDTt7o",
           "lag": -11
@@ -342,27 +335,27 @@
         {
           "v": "0ZewRRs6Mx0",
           "lag": 720
+        },
+        {
+          "v": "VfoYQDSV8QM",
+          "lag": 900
         }
       ],
       "delivery": "posted",
-      "readyAfter": 720
+      "readyAfter": 900
     },
     "cctv": {
       "latest": {
-        "videoId": "EL5ZaTp9l4Q",
-        "title": "【我们的2026】于细微处暖民生 | CCTV「新闻联播」20261229",
-        "published": "2026-12-30T03:01:20.000Z",
-        "duration": 1800,
+        "videoId": "QtO3PbhIlFI",
+        "title": "国家主席习近平将发表二〇二七年新年贺词 | CCTV「新闻联播」20261230",
+        "published": "2026-12-31T03:32:23.000Z",
+        "duration": 1796,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
-        {
-          "v": "4OrcFmD3ZKM",
-          "lag": 945
-        },
         {
           "v": "4mpXZLh4AUE",
           "lag": 948
@@ -398,6 +391,10 @@
         {
           "v": "EL5ZaTp9l4Q",
           "lag": 961
+        },
+        {
+          "v": "QtO3PbhIlFI",
+          "lag": 992
         }
       ],
       "delivery": "posted",
@@ -413,7 +410,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "qNqZ79Xykg4",
@@ -469,7 +466,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "18:00",
       "history": [
         {
@@ -526,8 +523,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
-      "observedLocal": "20:57",
+      "checked": "2026-12-31T07:19:52.607Z",
+      "stale": true,
       "history": [
         {
           "v": "v1kE6o4rhrU",
@@ -583,7 +580,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -640,7 +637,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "ob97qQa_0DA",
@@ -691,12 +688,12 @@
         "videoId": "_fSLlw8mvq0",
         "title": "রাত ৮টার সংবাদ  তারিখ:  ৩০ ডিসেম্বর, ২০২৬",
         "published": "2026-12-30T13:59:28.000Z",
-        "duration": 2349,
+        "duration": 2346,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -753,7 +750,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "wqlPRNMGZA0",
@@ -809,8 +806,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
-      "observedLocal": "21:49",
+      "checked": "2026-12-31T07:19:52.607Z",
+      "stale": true,
       "history": [
         {
           "v": "0DcPmwncO08",
@@ -853,6 +850,7 @@
           "lag": 50
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 65
     },
@@ -860,7 +858,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-31T00:00:19.061Z"
+        "checked": "2026-12-31T07:19:52.607Z"
       },
       "history": []
     },
@@ -874,7 +872,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "stale": true,
       "history": [
         {
@@ -932,7 +930,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "stale": true,
       "history": [
         {
@@ -990,7 +988,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "YTHwrwjKz0Y",
@@ -1038,9 +1036,9 @@
     },
     "kan": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2026-12-31T00:00:19.061Z"
+        "checked": "2026-12-31T07:19:52.607Z"
       },
       "history": []
     },
@@ -1054,7 +1052,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1111,7 +1109,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "murAFiJIr0s",
@@ -1167,7 +1165,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "xKZIhQfnr0E",
@@ -1215,21 +1213,16 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "cApwd66DXS0",
-        "title": "В Киеве обрушился дом. Кремль угрожал Маску. Набиуллина против платежной системы Путина",
-        "published": "2026-12-30T15:00:38.000Z",
-        "duration": 3680,
+        "videoId": "_HaJHJRT-Vw",
+        "title": "Наки, Шульман, Макашенец, Плющев, Шихман, Лазарева, Шым — Кто? Где? Куда? Новогодняя игра",
+        "published": "2026-12-31T04:00:07.000Z",
+        "duration": 2533,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
-      "observedLocal": "16:00",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
-        {
-          "v": "KIA0Yq4oWzc",
-          "lag": 1260
-        },
         {
           "v": "_DJbdzlCHeE",
           "lag": null
@@ -1265,6 +1258,10 @@
         {
           "v": "cApwd66DXS0",
           "lag": 1261
+        },
+        {
+          "v": "_HaJHJRT-Vw",
+          "lag": 600
         }
       ],
       "delivery": "posted",
@@ -1280,7 +1277,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "19:18",
       "history": [
         {
@@ -1331,7 +1328,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-31T00:00:19.061Z"
+        "checked": "2026-12-31T07:19:52.607Z"
       },
       "history": []
     },
@@ -1344,7 +1341,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1354,7 +1351,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-31T00:00:19.061Z"
+        "checked": "2026-12-31T07:19:52.607Z"
       },
       "history": []
     },
@@ -1368,7 +1365,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "B2FLFNZD3PQ",
@@ -1423,8 +1420,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "upcoming": {
+        "videoId": "nDeeL6yji6Q",
+        "title": "Le journal de 20h de France Télévisions - 31 Dec 2026",
+        "scheduledStart": "2026-12-31T18:57:00Z"
+      },
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1481,7 +1482,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "lD7i6RBCuIc",
@@ -1531,7 +1532,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2026-12-31T00:00:19.061Z"
+        "checked": "2026-12-31T07:19:52.607Z"
       },
       "history": []
     },
@@ -1539,7 +1540,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2026-12-31T00:00:19.061Z"
+        "checked": "2026-12-31T07:19:52.607Z"
       },
       "history": []
     },
@@ -1553,7 +1554,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1610,7 +1611,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
         {
           "v": "hhpXiFzQu0o",
@@ -1666,8 +1667,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
-      "observedLocal": "20:00",
+      "checked": "2026-12-31T07:19:52.607Z",
+      "stale": true,
       "history": [
         {
           "v": "2fDVNRQAjzc",
@@ -1710,6 +1711,7 @@
           "lag": 0
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1723,7 +1725,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "21:58",
       "history": [
         {
@@ -1772,21 +1774,17 @@
     },
     "global": {
       "latest": {
-        "videoId": "jeWxo6E39_M",
-        "title": "Global National: Dec. 29, 2026 | New images of Havana strikes as UN condemns US attack on Cuba",
-        "published": "2026-12-30T03:00:11.000Z",
-        "duration": 1326,
+        "videoId": "teObtA-ugE8",
+        "title": "Global National: Dec. 30, 2026 | Russia, Ukraine swap prisoners ahead of New Year ceasefire",
+        "published": "2026-12-31T03:00:09.000Z",
+        "duration": 1314,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "observedLocal": "22:00",
       "history": [
-        {
-          "v": "qPLv3pGJOns",
-          "lag": 270
-        },
         {
           "v": "07W3EJWK3OA",
           "lag": 270
@@ -1822,6 +1820,10 @@
         {
           "v": "jeWxo6E39_M",
           "lag": 270
+        },
+        {
+          "v": "teObtA-ugE8",
+          "lag": 270
         }
       ],
       "delivery": "posted",
@@ -1837,7 +1839,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "stale": true,
       "history": [
         {
@@ -1887,20 +1889,16 @@
     },
     "pbs": {
       "latest": {
-        "videoId": "3QEt_pWOyzQ",
-        "title": "PBS News Hour full episode, Dec. 29, 2026",
-        "published": "2026-12-30T00:10:23.000Z",
-        "duration": 3480,
+        "videoId": "X03G0IzRiNA",
+        "title": "PBS News Hour full episode, Dec. 30, 2026",
+        "published": "2026-12-31T00:21:14.000Z",
+        "duration": 3407,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
-        {
-          "v": "9hYejBWf-uc",
-          "lag": 81
-        },
         {
           "v": "SMVFCaMMrBs",
           "lag": 81
@@ -1936,6 +1934,10 @@
         {
           "v": "3QEt_pWOyzQ",
           "lag": 70
+        },
+        {
+          "v": "X03G0IzRiNA",
+          "lag": 81
         }
       ],
       "delivery": "posted",
@@ -1943,20 +1945,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "NZDnAnAgRec",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 29",
-        "published": "2026-12-30T02:51:30.000Z",
-        "duration": 998,
+        "videoId": "Q-lKFLmTrAI",
+        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 30",
+        "published": "2026-12-31T02:54:35.000Z",
+        "duration": 1314,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
-        {
-          "v": "8WePPLclp9U",
-          "lag": 89
-        },
         {
           "v": "bu6dUQllQB8",
           "lag": 257
@@ -1992,6 +1990,10 @@
         {
           "v": "NZDnAnAgRec",
           "lag": 202
+        },
+        {
+          "v": "Q-lKFLmTrAI",
+          "lag": 205
         }
       ],
       "delivery": "posted",
@@ -1999,21 +2001,16 @@
     },
     "abc": {
       "latest": {
-        "videoId": "_T0o0MpqqYI",
-        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 29, 2026",
-        "published": "2026-12-30T02:30:36.000Z",
-        "duration": 1172,
+        "videoId": "wiZH-LVSH00",
+        "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 30, 2026",
+        "published": "2026-12-31T03:00:38.000Z",
+        "duration": 1165,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2026-12-31T00:00:19.061Z",
-      "stale": true,
+      "checked": "2026-12-31T07:19:52.607Z",
       "history": [
-        {
-          "v": "y69ErDKUrR8",
-          "lag": 210
-        },
         {
           "v": "LcV8KUNlb5M",
           "lag": 210
@@ -2049,33 +2046,28 @@
         {
           "v": "_T0o0MpqqYI",
           "lag": 181
+        },
+        {
+          "v": "wiZH-LVSH00",
+          "lag": 211
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 230
     },
     "telemundo": {
       "latest": {
-        "videoId": "i36FXwWbiCw",
-        "title": "Las noticias de la noche, martes 29 de diciembre de 2026 | Noticias Telemundo",
-        "published": "2026-12-30T03:59:19.000Z",
-        "duration": 1550,
+        "videoId": "6LeiBAWI8os",
+        "title": "Las noticias de la noche, miércoles 30 de diciembre de 2026 | Noticias Telemundo",
+        "published": "2026-12-31T03:59:12.000Z",
+        "duration": 1558,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "6LeiBAWI8os",
-        "title": "EN VIVO: Las noticias de la noche, miércoles 30 de diciembre de 2026 | Noticias Telemundo",
-        "scheduledStart": "2026-12-31T04:00:00Z"
-      },
-      "checked": "2026-12-31T00:00:19.061Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2026-12-31T07:19:52.607Z",
+      "observedLocal": "22:59",
       "history": [
-        {
-          "v": "JUNvx_Drag8",
-          "lag": 269
-        },
         {
           "v": "7-HM-l1k-Ek",
           "lag": 269
@@ -2111,6 +2103,10 @@
         {
           "v": "i36FXwWbiCw",
           "lag": 269
+        },
+        {
+          "v": "6LeiBAWI8os",
+          "lag": 269
         }
       ],
       "delivery": "posted",
@@ -2118,24 +2114,20 @@
     },
     "telenoche": {
       "latest": {
-        "videoId": "kiYbA4udsDo",
-        "title": "¿QUÉ PASÓ CON FACUNDO? LLEVA CASI DOS DÍAS DESAPARECIDO TRAS CAER AL RÍO - TELENOCHE 29/12/26",
-        "published": "2026-12-29T22:59:32.000Z",
-        "duration": 3773,
+        "videoId": "ih9hrlaChko",
+        "title": "PARECÍA NIEVE, PERO ERA GRANIZO: la impresionante tormenta que azotó Córdoba | TELENOCHE 30/12/26",
+        "published": "2026-12-30T22:59:30.000Z",
+        "duration": 3632,
         "embeddable": true
       },
-      "live": {
-        "videoId": "ih9hrlaChko",
-        "title": "TELENOCHE ¡EN VIVO!",
-        "start": "2026-12-30T22:59:30Z"
-      },
+      "live": null,
       "upcoming": {
         "videoId": "Bh5G5j_AFug",
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2026-12-31T23:00:00Z"
       },
-      "checked": "2026-12-31T00:00:19.061Z",
-      "stale": true,
+      "checked": "2026-12-31T07:19:52.607Z",
+      "observedLocal": "19:59",
       "history": [
         {
           "v": "cwHXkf1ogpM",
