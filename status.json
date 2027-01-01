@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T03:13:49.286Z",
-  "lastFull": "2027-01-01T03:13:49.286Z",
+  "generated": "2027-01-01T11:49:59.856Z",
+  "lastFull": "2027-01-01T11:49:59.856Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -13,7 +13,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -70,7 +70,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "ZbmKtPT238g",
@@ -118,21 +118,17 @@
     },
     "nmas": {
       "latest": {
-        "videoId": "bqaPsYDG_ro",
-        "title": "EN VIVO: Aumentan los casos de influenza en el país | En Punto - 30 de Diciembre 2026",
-        "published": "2026-12-31T04:28:37.000Z",
-        "duration": 2228,
+        "videoId": "BWGwLQbff9k",
+        "title": "EN VIVO: Así recibieron el Año Nuevo 2027 en Times Square | En Punto - 31 de Diciembre 2026",
+        "published": "2027-01-01T04:28:36.000Z",
+        "duration": 2100,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
-      "stale": true,
+      "checked": "2027-01-01T11:49:59.856Z",
+      "observedLocal": "22:28",
       "history": [
-        {
-          "v": "4G6EhhI-QtM",
-          "lag": -2
-        },
         {
           "v": "7Ax10Xx_mqA",
           "lag": -2
@@ -168,9 +164,12 @@
         {
           "v": "bqaPsYDG_ro",
           "lag": -1
+        },
+        {
+          "v": "BWGwLQbff9k",
+          "lag": -1
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -184,7 +183,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "stale": true,
       "history": [
         {
@@ -228,25 +227,22 @@
           "lag": 107
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 180
     },
     "tvb": {
       "latest": {
-        "videoId": "jCr1zLGT4Mo",
-        "title": "無綫TVB六點半新聞報道｜日本新潟市三車相撞 四名香港遊客三死一傷｜特朗普簽署法案禁中國汽車進入美國市場 北京強烈不滿斥美違背市場經濟規律｜除夕倒數2027｜紐約時報廣場測試新年倒數巨型水晶球｜TVB",
-        "published": "2026-12-31T10:50:57.000Z",
-        "duration": 2071,
+        "videoId": "jzlU_bXj4QI",
+        "title": "無綫TVB六點半新聞報道｜除夕倒數2027｜全球各地有活動 慶祝踏入2027年｜日本多地舉行送馬迎羊生肖交接儀式｜俄羅斯烏克蘭互指違反新年停火 停火生效前利戈夫遭烏軍空襲至少19死｜20270101",
+        "published": "2027-01-01T10:47:11.000Z",
+        "duration": 2236,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
-        {
-          "v": "dVy5DDuf95E",
-          "lag": 19
-        },
         {
           "v": "mg8pNwiRSSc",
           "lag": 23
@@ -282,6 +278,10 @@
         {
           "v": "jCr1zLGT4Mo",
           "lag": 21
+        },
+        {
+          "v": "jzlU_bXj4QI",
+          "lag": 17
         }
       ],
       "delivery": "posted",
@@ -295,15 +295,15 @@
         "duration": 4524,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "-NphsPRSTJU",
+        "title": "LIVE: TV Patrol Livestream | January 1, 2027 Full Episode",
+        "start": "2027-01-01T10:19:31Z"
+      },
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "09:30",
       "history": [
-        {
-          "v": "BjmHerjxRRA",
-          "lag": 123
-        },
         {
           "v": "q9rhf-6qKXk",
           "lag": 900
@@ -339,6 +339,10 @@
         {
           "v": "L4V077mlv0s",
           "lag": 900
+        },
+        {
+          "v": "-NphsPRSTJU",
+          "lag": -10
         }
       ],
       "delivery": "posted",
@@ -346,21 +350,16 @@
     },
     "cctv": {
       "latest": {
-        "videoId": "QtO3PbhIlFI",
-        "title": "国家主席习近平将发表二〇二七年新年贺词 | CCTV「新闻联播」20261230",
-        "published": "2026-12-31T03:32:23.000Z",
-        "duration": 1796,
+        "videoId": "s7s6nKv1t7k",
+        "title": "国家主席习近平发表二〇二七年新年贺词 | CCTV「新闻联播」20261231",
+        "published": "2027-01-01T07:28:28.000Z",
+        "duration": 2700,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
-      "stale": true,
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
-        {
-          "v": "4mpXZLh4AUE",
-          "lag": 948
-        },
         {
           "v": "F-kdn0L18bg",
           "lag": 956
@@ -396,11 +395,14 @@
         {
           "v": "QtO3PbhIlFI",
           "lag": 992
+        },
+        {
+          "v": "s7s6nKv1t7k",
+          "lag": 1228
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 1005
+      "readyAfter": 1170
     },
     "pts": {
       "latest": {
@@ -412,7 +414,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "PJ7AtWeMHoY",
@@ -466,15 +468,15 @@
         "duration": 8947,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "oXmPJBCTneg",
+        "title": "🔴 [Live] ข่าวค่ำ | 1 ม.ค. 70",
+        "start": "2027-01-01T10:57:07Z"
+      },
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "18:00",
       "history": [
-        {
-          "v": "JQJq7XVyGJM",
-          "lag": 1
-        },
         {
           "v": "kPDCCk9uOM0",
           "lag": 0
@@ -510,6 +512,10 @@
         {
           "v": "lPPRe7iNOXE",
           "lag": 0
+        },
+        {
+          "v": "oXmPJBCTneg",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -524,9 +530,13 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
-      "observedLocal": "20:57",
+      "upcoming": {
+        "videoId": "EtbJeTxKh3M",
+        "title": "[🔴LIVE] 특집 뉴스9 : KBS 신년 여론조사…‘국정 운영·조희대 탄핵·한준호 임명’ 민심은? – 1월 1일(금) / KBS",
+        "scheduledStart": "2027-01-01T12:00:00Z"
+      },
+      "checked": "2027-01-01T11:49:59.856Z",
+      "stale": true,
       "history": [
         {
           "v": "jwcOYkD99Qc",
@@ -581,8 +591,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "upcoming": {
+        "videoId": "nRafGWNtcZU",
+        "title": "Buletin Utama, 1 Januari 2027",
+        "scheduledStart": "2027-01-01T12:00:00Z"
+      },
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -639,7 +653,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "bLyDNPeLWQE",
@@ -695,7 +709,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -752,7 +766,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
+      "stale": true,
       "history": [
         {
           "v": "0GiMSGvXVZM",
@@ -795,6 +810,7 @@
           "lag": 155
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 155
     },
@@ -808,7 +824,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "stale": true,
       "history": [
         {
@@ -860,7 +876,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2027-01-01T03:13:49.286Z"
+        "checked": "2027-01-01T11:49:59.856Z"
       },
       "history": []
     },
@@ -874,7 +890,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "stale": true,
       "history": [
         {
@@ -932,7 +948,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "stale": true,
       "history": [
         {
@@ -990,7 +1006,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "mYyYGChTdes",
@@ -1040,7 +1056,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T03:13:49.286Z"
+        "checked": "2027-01-01T11:49:59.856Z"
       },
       "history": []
     },
@@ -1054,7 +1070,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1111,7 +1127,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "8xduowHewSQ",
@@ -1167,7 +1183,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "I-TybUJtNfY",
@@ -1215,21 +1231,16 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "TqpT2CKBMNY",
-        "title": "Отравления икрой. Что Путин сказал в поздравлении. Песни Сердючки пропали. Аварии ЖКХ на Новый год",
-        "published": "2026-12-31T14:59:20.000Z",
-        "duration": 4461,
+        "videoId": "1R_iA4SifLQ",
+        "title": "«Я оптимист, который любит Россию». Звягинцев — о Путине, 40 днях в коме, «Минотавре» и «Оскаре»",
+        "published": "2027-01-01T04:00:10.000Z",
+        "duration": 3536,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
-      "observedLocal": "15:59",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
-        {
-          "v": "WIw8yfNFTLk",
-          "lag": null
-        },
         {
           "v": "KFcwgjNOQo0",
           "lag": null
@@ -1265,6 +1276,10 @@
         {
           "v": "d8-Ydg6rnQ8",
           "lag": 1019
+        },
+        {
+          "v": "1R_iA4SifLQ",
+          "lag": 600
         }
       ],
       "delivery": "posted",
@@ -1280,7 +1295,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "19:21",
       "history": [
         {
@@ -1331,7 +1346,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T03:13:49.286Z"
+        "checked": "2027-01-01T11:49:59.856Z"
       },
       "history": []
     },
@@ -1344,7 +1359,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1354,7 +1369,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T03:13:49.286Z"
+        "checked": "2027-01-01T11:49:59.856Z"
       },
       "history": []
     },
@@ -1368,7 +1383,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "B2FLFNZD3PQ",
@@ -1423,8 +1438,12 @@
         "embeddable": true
       },
       "live": null,
-      "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "upcoming": {
+        "videoId": "JARBP10eoVw",
+        "title": "Le journal de 20h de France Télévisions - 1er janvier 2027",
+        "scheduledStart": "2027-01-01T18:57:00Z"
+      },
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1481,7 +1500,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "IySGb6hjwMI",
@@ -1531,7 +1550,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T03:13:49.286Z"
+        "checked": "2027-01-01T11:49:59.856Z"
       },
       "history": []
     },
@@ -1539,7 +1558,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2027-01-01T03:13:49.286Z"
+        "checked": "2027-01-01T11:49:59.856Z"
       },
       "history": []
     },
@@ -1553,7 +1572,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "19:00",
       "history": [
         {
@@ -1610,7 +1629,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "ujjF6N6jxA8",
@@ -1666,7 +1685,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "20:34",
       "history": [
         {
@@ -1723,7 +1742,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1772,19 +1791,15 @@
     },
     "global": {
       "latest": {
-        "videoId": "teObtA-ugE8",
-        "title": "Global National: Dec. 30, 2026 | Russia, Ukraine swap prisoners ahead of New Year ceasefire",
-        "published": "2026-12-31T03:00:09.000Z",
-        "duration": 1314,
-        "embeddable": true
-      },
-      "live": {
         "videoId": "JriJzaSDHVs",
         "title": "Global National: Dec. 31, 2026 | Trump slaps 35% tariff on Canadian autos, adds new copper duties",
-        "start": "2027-01-01T03:00:08Z"
+        "published": "2027-01-01T03:00:08.000Z",
+        "duration": 1289,
+        "embeddable": true
       },
+      "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1841,7 +1856,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "stale": true,
       "history": [
         {
@@ -1899,7 +1914,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "y9Sr5tSjj3Y",
@@ -1947,20 +1962,16 @@
     },
     "nbc": {
       "latest": {
-        "videoId": "Q-lKFLmTrAI",
-        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 30",
-        "published": "2026-12-31T02:54:35.000Z",
+        "videoId": "hl3FQyFFCvI",
+        "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 31",
+        "published": "2027-01-01T03:25:23.000Z",
         "duration": 1314,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
-        {
-          "v": "bu6dUQllQB8",
-          "lag": 257
-        },
         {
           "v": "hMEZ7oY1UFk",
           "lag": 209
@@ -1996,6 +2007,10 @@
         {
           "v": "Q-lKFLmTrAI",
           "lag": 205
+        },
+        {
+          "v": "hl3FQyFFCvI",
+          "lag": 235
         }
       ],
       "delivery": "posted",
@@ -2011,7 +2026,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "history": [
         {
           "v": "XdBqb9DonU8",
@@ -2059,25 +2074,17 @@
     },
     "telemundo": {
       "latest": {
-        "videoId": "6LeiBAWI8os",
-        "title": "Las noticias de la noche, miércoles 30 de diciembre de 2026 | Noticias Telemundo",
-        "published": "2026-12-31T03:59:12.000Z",
-        "duration": 1558,
+        "videoId": "NRefgQeiuwI",
+        "title": "EN VIVO: Las noticias de la noche, jueves 31 de diciembre de 2026 | Noticias Telemundo",
+        "published": "2027-01-01T03:59:13.000Z",
+        "duration": 1857,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "NRefgQeiuwI",
-        "title": "EN VIVO: Las noticias de la noche, jueves 31 de diciembre de 2026 | Noticias Telemundo",
-        "scheduledStart": "2027-01-01T04:00:00Z"
-      },
-      "checked": "2027-01-01T03:13:49.286Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2027-01-01T11:49:59.856Z",
+      "observedLocal": "22:59",
       "history": [
-        {
-          "v": "7-HM-l1k-Ek",
-          "lag": 269
-        },
         {
           "v": "2MZwjLQVpFQ",
           "lag": 269
@@ -2113,6 +2120,10 @@
         {
           "v": "6LeiBAWI8os",
           "lag": 269
+        },
+        {
+          "v": "NRefgQeiuwI",
+          "lag": 269
         }
       ],
       "delivery": "posted",
@@ -2132,7 +2143,7 @@
         "title": "TELENOCHE ¡EN VIVO!",
         "scheduledStart": "2027-01-01T23:00:00Z"
       },
-      "checked": "2027-01-01T03:13:49.286Z",
+      "checked": "2027-01-01T11:49:59.856Z",
       "observedLocal": "20:01",
       "history": [
         {
