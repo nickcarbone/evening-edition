@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T08:30:16.587Z",
-  "lastFull": "2027-01-02T08:30:16.587Z",
+  "generated": "2027-01-02T15:50:14.182Z",
+  "lastFull": "2027-01-02T15:50:14.182Z",
   "country": "US",
   "bulletins": {
     "cultura": {
@@ -8,7 +8,7 @@
         "videoId": "yysto4RYzv4",
         "title": "JORNAL DA CULTURA | Lula sanciona LDO 2027, mudanças no STF e apoio à democracia | 01/01/2027",
         "published": "2027-01-01T23:55:11.000Z",
-        "duration": 3927,
+        "duration": 3156,
         "embeddable": true
       },
       "live": null,
@@ -17,7 +17,7 @@
         "title": "JORNAL DA CULTURA | 02/01/2027",
         "scheduledStart": "2027-01-03T00:00:00Z"
       },
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "20:55",
       "history": [
         {
@@ -74,7 +74,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "Sr_8ME_s68w",
@@ -130,7 +130,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "22:28",
       "history": [
         {
@@ -179,21 +179,16 @@
     },
     "kompas": {
       "latest": {
-        "videoId": "1Xq9emm-uaU",
-        "title": "Gugat Hak Pensiun Gibran, Pemohon Bantah Operasi Politik | KOMPAS PETANG",
-        "published": "2027-01-01T12:45:05.000Z",
-        "duration": 4409,
+        "videoId": "2EAycvtS_c0",
+        "title": "Makar Listyo Cs Bakal Seret Dalang Besar? | KOMPAS PETANG",
+        "published": "2027-01-02T13:15:11.000Z",
+        "duration": 6151,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
-      "stale": true,
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
-        {
-          "v": "x55eH8ze4uA",
-          "lag": 121
-        },
         {
           "v": "qO-tFcFd1eA",
           "lag": 195
@@ -229,28 +224,27 @@
         {
           "v": "1Xq9emm-uaU",
           "lag": 165
+        },
+        {
+          "v": "2EAycvtS_c0",
+          "lag": 195
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "posted",
-      "readyAfter": 180
+      "readyAfter": 195
     },
     "tvb": {
       "latest": {
-        "videoId": "jzlU_bXj4QI",
-        "title": "無綫TVB六點半新聞報道｜除夕倒數2027｜全球各地有活動 慶祝踏入2027年｜日本多地舉行送馬迎羊生肖交接儀式｜俄羅斯烏克蘭互指違反新年停火 停火生效前利戈夫遭烏軍空襲至少19死｜20270101",
-        "published": "2027-01-01T10:47:11.000Z",
-        "duration": 2236,
+        "videoId": "SbWn7TkWliY",
+        "title": "無綫TVB六點半新聞報道｜美軍首用「炸彈之母」襲伊朗　威力如小型核彈　為心理戰而設 | 學者料戰爭持續較長時間　貨運業界憂再推高油價｜美歐多地受風暴吹襲　加州多區有山泥傾瀉及嚴重水浸 20270102",
+        "published": "2027-01-02T12:10:29.000Z",
+        "duration": 2183,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
-        {
-          "v": "mg8pNwiRSSc",
-          "lag": 23
-        },
         {
           "v": "FPVdl8zXylo",
           "lag": 19
@@ -286,6 +280,10 @@
         {
           "v": "jzlU_bXj4QI",
           "lag": 17
+        },
+        {
+          "v": "SbWn7TkWliY",
+          "lag": 100
         }
       ],
       "delivery": "posted",
@@ -301,8 +299,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
-      "observedLocal": "09:30",
+      "checked": "2027-01-02T15:50:14.182Z",
+      "stale": true,
       "history": [
         {
           "v": "vM88X8DbIxU",
@@ -345,6 +343,7 @@
           "lag": 720
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 900
     },
@@ -358,7 +357,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "F-kdn0L18bg",
@@ -406,20 +405,16 @@
     },
     "pts": {
       "latest": {
-        "videoId": "CKju6Z1EisY",
-        "title": "20270101 公視晚間新聞 完整版（無網路版權內容除外）｜賴總統首公開表態 符合死刑判決要件就會依法執行",
-        "published": "2027-01-01T13:03:35.000Z",
-        "duration": 3258,
+        "videoId": "IGavrJ1sEo0",
+        "title": "20270102 公視晚間新聞 完整版（無網路版權內容除外）｜蕭美琴結束訪奧地利返抵國門 擔任副總統以來第三度密訪歐洲",
+        "published": "2027-01-02T12:03:38.000Z",
+        "duration": 1786,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
-        {
-          "v": "6N6aCXVG1ak",
-          "lag": 99
-        },
         {
           "v": "pTw2YTFZh98",
           "lag": 88
@@ -455,28 +450,28 @@
         {
           "v": "CKju6Z1EisY",
           "lag": 124
+        },
+        {
+          "v": "IGavrJ1sEo0",
+          "lag": 64
         }
       ],
       "delivery": "posted",
-      "readyAfter": 95
+      "readyAfter": 90
     },
     "thaipbs": {
       "latest": {
-        "videoId": "oXmPJBCTneg",
-        "title": "ข่าวค่ำ | 1 ม.ค. 70",
-        "published": "2027-01-01T10:57:07.000Z",
-        "duration": 8848,
+        "videoId": "RSNFZtp-y-E",
+        "title": "🔴 [Live] ข่าวค่ำ | 2 ม.ค. 70",
+        "published": "2027-01-02T10:59:23.000Z",
+        "duration": 8233,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
-      "observedLocal": "17:57",
+      "checked": "2027-01-02T15:50:14.182Z",
+      "observedLocal": "17:59",
       "history": [
-        {
-          "v": "kPDCCk9uOM0",
-          "lag": 0
-        },
         {
           "v": "SLuouXT1NCk",
           "lag": 1
@@ -512,6 +507,10 @@
         {
           "v": "oXmPJBCTneg",
           "lag": -3
+        },
+        {
+          "v": "RSNFZtp-y-E",
+          "lag": -1
         }
       ],
       "delivery": "live",
@@ -519,21 +518,17 @@
     },
     "kbs": {
       "latest": {
-        "videoId": "EtbJeTxKh3M",
-        "title": "[풀영상] 특집 뉴스9 : KBS 신년 여론조사…‘국정 운영·조희대 탄핵·한준호 임명’ 민심은? – 2027년 1월 1일(금) / KBS",
-        "published": "2027-01-01T11:57:41.000Z",
-        "duration": 2768,
+        "videoId": "CnaDzLe6v30",
+        "title": "[풀영상] 특집 뉴스9 : 미국·이스라엘, 이란에 공습 재개…트럼프 “보기 드문 규모” – 2027년 1월 2일(토) / KBS",
+        "published": "2027-01-02T11:57:40.000Z",
+        "duration": 1697,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
-      "stale": true,
+      "checked": "2027-01-02T15:50:14.182Z",
+      "observedLocal": "20:57",
       "history": [
-        {
-          "v": "LWzXqko8vNk",
-          "lag": -2
-        },
         {
           "v": "OmTEqZ74Bk4",
           "lag": -3
@@ -569,29 +564,28 @@
         {
           "v": "EtbJeTxKh3M",
           "lag": -2
+        },
+        {
+          "v": "CnaDzLe6v30",
+          "lag": -2
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
     "tv3my": {
       "latest": {
-        "videoId": "ewCyNNIKvYc",
-        "title": "23 Maut Bas Persiaran Bawa Pelancong Terbabas Di Turkiye | Buletin Utama, 31 Disember 2026",
-        "published": "2026-12-31T11:55:46.000Z",
-        "duration": 3885,
+        "videoId": "UWgXMtBNhiQ",
+        "title": "AS, Israel Serang Iran, ‘Ibu Segala Bom’ Digugurkan | Buletin Utama, 2 Januari 2027",
+        "published": "2027-01-02T11:57:11.000Z",
+        "duration": 3597,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
-      "stale": true,
+      "checked": "2027-01-02T15:50:14.182Z",
+      "observedLocal": "19:57",
       "history": [
-        {
-          "v": "jeNdZV5BvVc",
-          "lag": -2
-        },
         {
           "v": "o7h2is45MYg",
           "lag": -5
@@ -627,6 +621,10 @@
         {
           "v": "ewCyNNIKvYc",
           "lag": -4
+        },
+        {
+          "v": "UWgXMtBNhiQ",
+          "lag": -3
         }
       ],
       "delivery": "live",
@@ -634,20 +632,16 @@
     },
     "tolo": {
       "latest": {
-        "videoId": "lqNB4qyzec8",
-        "title": "TOLOnews- 6pm News - 01 Jan 2027 | اوزبیکستان: ثبات پایدار آسیای مرکزی در گرو حل مسایل افغانستان است",
-        "published": "2027-01-01T14:26:38.000Z",
-        "duration": 1108,
+        "videoId": "c86nUal9c6Y",
+        "title": "TOLOnews- 6pm News - 02 Jan 2027 |  ازسرگیری جنگ در ایران و نگرانی‌ها از پیامدهای آن بر افغانستان",
+        "published": "2027-01-02T15:21:47.000Z",
+        "duration": 1156,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
-        {
-          "v": "9Q7pVsP8lqY",
-          "lag": 60
-        },
         {
           "v": "GDEOZwxUfEc",
           "lag": 50
@@ -683,28 +677,28 @@
         {
           "v": "lqNB4qyzec8",
           "lag": 57
+        },
+        {
+          "v": "c86nUal9c6Y",
+          "lag": 112
         }
       ],
       "delivery": "posted",
-      "readyAfter": 60
+      "readyAfter": 75
     },
     "btv": {
       "latest": {
-        "videoId": "BKWTqL3DWJg",
-        "title": "রাত ৮টার সংবাদ  ০১ জানুয়ারী ২০২৭",
-        "published": "2027-01-01T13:59:32.000Z",
-        "duration": 1641,
+        "videoId": "PZEqPX2k5Xc",
+        "title": "রাত ৮টার সংবাদ",
+        "published": "2027-01-02T13:59:30.000Z",
+        "duration": 2125,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "19:59",
       "history": [
-        {
-          "v": "0SA8nNhXamU",
-          "lag": 0
-        },
         {
           "v": "i1loiyq_TTY",
           "lag": 0
@@ -740,6 +734,10 @@
         {
           "v": "BKWTqL3DWJg",
           "lag": 0
+        },
+        {
+          "v": "PZEqPX2k5Xc",
+          "lag": 0
         }
       ],
       "delivery": "live",
@@ -747,20 +745,16 @@
     },
     "kz24": {
       "latest": {
-        "videoId": "-a3CPyBIy80",
-        "title": "01 қаңтар 2027 жыл - 19:00 жаңалықтар топтамасы",
-        "published": "2027-01-01T15:39:49.000Z",
-        "duration": 1809,
+        "videoId": "fdcEKt1Ocbg",
+        "title": "02 қаңтар 2027 жыл - 19:00 жаңалықтар топтамасы",
+        "published": "2027-01-02T14:46:05.000Z",
+        "duration": 1758,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
-        {
-          "v": "SZDomRy1EQs",
-          "lag": 100
-        },
         {
           "v": "ZqO9zxc9cus",
           "lag": 162
@@ -796,6 +790,10 @@
         {
           "v": "-a3CPyBIy80",
           "lag": 100
+        },
+        {
+          "v": "fdcEKt1Ocbg",
+          "lag": 46
         }
       ],
       "delivery": "posted",
@@ -811,7 +809,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "stale": true,
       "history": [
         {
@@ -861,9 +859,9 @@
     },
     "trt": {
       "stream": {
-        "ok": false,
+        "ok": true,
         "cors": true,
-        "checked": "2027-01-02T08:30:16.587Z"
+        "checked": "2027-01-02T15:50:14.182Z"
       },
       "history": []
     },
@@ -877,7 +875,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "stale": true,
       "history": [
         {
@@ -935,7 +933,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "stale": true,
       "history": [
         {
@@ -993,7 +991,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "47oVw6fXnQI",
@@ -1043,7 +1041,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-02T08:30:16.587Z"
+        "checked": "2027-01-02T15:50:14.182Z"
       },
       "history": []
     },
@@ -1057,8 +1055,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
-      "observedLocal": "20:00",
+      "checked": "2027-01-02T15:50:14.182Z",
+      "stale": true,
       "history": [
         {
           "v": "dFlbbrKP2Ss",
@@ -1101,6 +1099,7 @@
           "lag": 1
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1114,7 +1113,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "qUioEfXsg5Y",
@@ -1170,7 +1169,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "nZDdb2jlOc4",
@@ -1218,24 +1217,21 @@
     },
     "dozhd": {
       "latest": {
-        "videoId": "rwgaGGgIR4U",
-        "title": "Эрнст. Как «Первый» потерял Урганта и присягнул Путину",
-        "published": "2027-01-02T04:00:26.000Z",
-        "duration": 4300,
+        "videoId": "928NoqHxRac",
+        "title": "Новая война с Ираном началась. Авиаколлапс на Ближнем Востоке. С Россией не хотят играть в хоккей",
+        "published": "2027-01-02T10:59:48.000Z",
+        "duration": 2184,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "UE11mROTwn4",
+        "title": "«Купол» над Крымским мостом. Иран атакует базы США. Трампу грозит импичмент.",
+        "start": "2027-01-02T15:00:00Z"
+      },
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
+      "observedLocal": "11:59",
       "history": [
-        {
-          "v": "H_JboIn_CeM",
-          "lag": 541
-        },
-        {
-          "v": "lcPezqUuKGA",
-          "lag": 1020
-        },
         {
           "v": "nRlBlfuZcg4",
           "lag": 1260
@@ -1267,6 +1263,14 @@
         {
           "v": "rwgaGGgIR4U",
           "lag": 600
+        },
+        {
+          "v": "UE11mROTwn4",
+          "lag": 1260
+        },
+        {
+          "v": "928NoqHxRac",
+          "lag": 1020
         }
       ],
       "delivery": "posted",
@@ -1282,7 +1286,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "19:17",
       "history": [
         {
@@ -1333,7 +1337,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-02T08:30:16.587Z"
+        "checked": "2027-01-02T15:50:14.182Z"
       },
       "history": []
     },
@@ -1346,7 +1350,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1356,7 +1360,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-02T08:30:16.587Z"
+        "checked": "2027-01-02T15:50:14.182Z"
       },
       "history": []
     },
@@ -1370,7 +1374,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "aTEs6fluwhs",
@@ -1430,7 +1434,7 @@
         "title": "Le journal de 20h de France Télévisions - 2 janvier 2027",
         "scheduledStart": "2027-01-02T18:57:00Z"
       },
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1487,7 +1491,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "sgreb2ocgDk",
@@ -1537,15 +1541,15 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-02T08:30:16.587Z"
+        "checked": "2027-01-02T15:50:14.182Z"
       },
       "history": []
     },
     "dr": {
       "stream": {
-        "ok": true,
+        "ok": false,
         "cors": true,
-        "checked": "2027-01-02T08:30:16.587Z"
+        "checked": "2027-01-02T15:50:14.182Z"
       },
       "history": []
     },
@@ -1559,7 +1563,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1616,7 +1620,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "ujjF6N6jxA8",
@@ -1672,7 +1676,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -1729,7 +1733,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "21:59",
       "history": [
         {
@@ -1786,7 +1790,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1843,7 +1847,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "stale": true,
       "history": [
         {
@@ -1901,7 +1905,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "R5boX9nyiIA",
@@ -1957,7 +1961,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "xdcixV5vw9w",
@@ -2013,7 +2017,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "history": [
         {
           "v": "XdBqb9DonU8",
@@ -2069,7 +2073,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "22:59",
       "history": [
         {
@@ -2119,14 +2123,14 @@
     "telenoche": {
       "latest": {
         "videoId": "8fjM5Ypq6TQ",
-        "title": "Ciberataque a Prisma Medios de Pago, la procesadora de tarjetas de crédito | Telenoche 01/01/27",
+        "title": "Ciberataque a Prisma Medios de Pago, la procesadora de tarjetas de crédito | TELENOCHE 01/01/27",
         "published": "2027-01-01T23:01:00.000Z",
-        "duration": 3715,
+        "duration": 3526,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-02T08:30:16.587Z",
+      "checked": "2027-01-02T15:50:14.182Z",
       "observedLocal": "20:01",
       "history": [
         {
