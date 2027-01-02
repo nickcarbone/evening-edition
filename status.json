@@ -1,28 +1,25 @@
 {
-  "generated": "2027-01-01T20:29:17.476Z",
-  "lastFull": "2027-01-01T20:29:17.476Z",
+  "generated": "2027-01-02T01:39:17.453Z",
+  "lastFull": "2027-01-02T01:39:17.453Z",
   "country": "US",
   "bulletins": {
     "cultura": {
       "latest": {
-        "videoId": "ae8_gGdFMpE",
-        "title": "JORNAL DA CULTURA | Perspectivas 2027: economia, geopolítica, Congresso e Judiciário | 31/12/2026",
-        "published": "2027-01-01T17:27:21.000Z",
-        "duration": 3533,
+        "videoId": "yysto4RYzv4",
+        "title": "JORNAL DA CULTURA | Lula sanciona LDO 2027, mudanças no STF e apoio à democracia | 01/01/2027",
+        "published": "2027-01-01T23:55:11.000Z",
+        "duration": 3927,
         "embeddable": true
       },
       "live": null,
       "upcoming": {
-        "videoId": "yysto4RYzv4",
-        "title": "JORNAL DA CULTURA | 01/01/2027",
-        "scheduledStart": "2027-01-02T00:00:00Z"
+        "videoId": "2Qo3pG3Rotc",
+        "title": "JORNAL DA CULTURA | 02/01/2027",
+        "scheduledStart": "2027-01-03T00:00:00Z"
       },
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
+      "observedLocal": "20:55",
       "history": [
-        {
-          "v": "RU4ROCe8qY0",
-          "lag": -5
-        },
         {
           "v": "p2AtFdiUGy0",
           "lag": -5
@@ -58,6 +55,10 @@
         {
           "v": "ae8_gGdFMpE",
           "lag": 1047
+        },
+        {
+          "v": "yysto4RYzv4",
+          "lag": -5
         }
       ],
       "delivery": "live",
@@ -73,7 +74,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "ZbmKtPT238g",
@@ -129,8 +130,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
-      "observedLocal": "22:28",
+      "checked": "2027-01-02T01:39:17.453Z",
+      "stale": true,
       "history": [
         {
           "v": "7Ax10Xx_mqA",
@@ -173,6 +174,7 @@
           "lag": -1
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -186,7 +188,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "x55eH8ze4uA",
@@ -242,7 +244,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "mg8pNwiRSSc",
@@ -290,25 +292,21 @@
     },
     "tvpatrol": {
       "latest": {
-        "videoId": "MsvYv6sVzL4",
-        "title": "TV Patrol Playback | January 1, 2027",
-        "published": "2027-01-01T12:30:07.000Z",
+        "videoId": "cA7UsTBY-o8",
+        "title": "TV Patrol Playback North America | January 1, 2027",
+        "published": "2027-01-01T22:30:07.000Z",
         "duration": 3864,
         "embeddable": true
       },
-      "live": null,
+      "live": {
+        "videoId": "GJGjzHSRdrs",
+        "title": "TV Patrol Playback North America | January 1, 2027",
+        "start": "2027-01-02T01:30:11Z"
+      },
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
-      "observedLocal": "20:30",
+      "checked": "2027-01-02T01:39:17.453Z",
+      "observedLocal": "06:30",
       "history": [
-        {
-          "v": "eopG2mVIzhw",
-          "lag": 120
-        },
-        {
-          "v": "uTayXGce7Jg",
-          "lag": 900
-        },
         {
           "v": "vM88X8DbIxU",
           "lag": 720
@@ -340,6 +338,14 @@
         {
           "v": "MsvYv6sVzL4",
           "lag": 120
+        },
+        {
+          "v": "GJGjzHSRdrs",
+          "lag": 900
+        },
+        {
+          "v": "cA7UsTBY-o8",
+          "lag": 720
         }
       ],
       "delivery": "posted",
@@ -355,7 +361,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "F-kdn0L18bg",
@@ -411,7 +417,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "6N6aCXVG1ak",
@@ -467,7 +473,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "17:57",
       "history": [
         {
@@ -524,7 +530,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "20:57",
       "history": [
         {
@@ -581,7 +587,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "19:55",
       "history": [
         {
@@ -638,7 +644,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "9Q7pVsP8lqY",
@@ -694,7 +700,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "19:59",
       "history": [
         {
@@ -751,7 +757,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "SZDomRy1EQs",
@@ -807,8 +813,8 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
-      "observedLocal": "21:47",
+      "checked": "2027-01-02T01:39:17.453Z",
+      "stale": true,
       "history": [
         {
           "v": "EV3TnI2g4So",
@@ -851,6 +857,7 @@
           "lag": 48
         }
       ],
+      "error": "no uploads matched the title pattern",
       "delivery": "posted",
       "readyAfter": 60
     },
@@ -858,7 +865,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T20:29:17.476Z"
+        "checked": "2027-01-02T01:39:17.453Z"
       },
       "history": []
     },
@@ -872,7 +879,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "stale": true,
       "history": [
         {
@@ -930,7 +937,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "stale": true,
       "history": [
         {
@@ -980,20 +987,16 @@
     },
     "novas": {
       "latest": {
-        "videoId": "WE2ppC3DzLQ",
-        "title": "DNEVNIK - CELA EMISIJA - 29.12.2026.",
-        "published": "2026-12-31T20:57:02.000Z",
-        "duration": 3170,
+        "videoId": "d3g38v9zPZE",
+        "title": "DNEVNIK - CELA EMISIJA - 01.01.2027.",
+        "published": "2027-01-01T20:57:52.000Z",
+        "duration": 2849,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
-        {
-          "v": "mYyYGChTdes",
-          "lag": 178
-        },
         {
           "v": "47oVw6fXnQI",
           "lag": 186
@@ -1029,16 +1032,20 @@
         {
           "v": "WE2ppC3DzLQ",
           "lag": 207
+        },
+        {
+          "v": "d3g38v9zPZE",
+          "lag": 208
         }
       ],
       "delivery": "posted",
-      "readyAfter": 205
+      "readyAfter": 210
     },
     "kan": {
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T20:29:17.476Z"
+        "checked": "2027-01-02T01:39:17.453Z"
       },
       "history": []
     },
@@ -1052,7 +1059,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "20:00",
       "history": [
         {
@@ -1109,7 +1116,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "qUioEfXsg5Y",
@@ -1165,7 +1172,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "nZDdb2jlOc4",
@@ -1221,7 +1228,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "KFcwgjNOQo0",
@@ -1277,7 +1284,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "19:17",
       "history": [
         {
@@ -1328,7 +1335,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T20:29:17.476Z"
+        "checked": "2027-01-02T01:39:17.453Z"
       },
       "history": []
     },
@@ -1341,7 +1348,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "stale": true,
       "history": [],
       "delivery": "posted",
@@ -1351,7 +1358,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T20:29:17.476Z"
+        "checked": "2027-01-02T01:39:17.453Z"
       },
       "history": []
     },
@@ -1365,7 +1372,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "aTEs6fluwhs",
@@ -1421,7 +1428,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "19:57",
       "history": [
         {
@@ -1478,7 +1485,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "sgreb2ocgDk",
@@ -1528,7 +1535,7 @@
       "stream": {
         "ok": true,
         "cors": true,
-        "checked": "2027-01-01T20:29:17.476Z"
+        "checked": "2027-01-02T01:39:17.453Z"
       },
       "history": []
     },
@@ -1536,7 +1543,7 @@
       "stream": {
         "ok": false,
         "cors": true,
-        "checked": "2027-01-01T20:29:17.476Z"
+        "checked": "2027-01-02T01:39:17.453Z"
       },
       "history": []
     },
@@ -1550,7 +1557,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "19:01",
       "history": [
         {
@@ -1607,7 +1614,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "ujjF6N6jxA8",
@@ -1655,20 +1662,16 @@
     },
     "rtssn": {
       "latest": {
-        "videoId": "PY-ynztRq_Q",
-        "title": "JOURNAL TELEVISE DE 20H - JEUDI 31 DECEMBRE 2026",
-        "published": "2026-12-31T20:34:13.000Z",
-        "duration": 2167,
-        "embeddable": true
-      },
-      "live": {
         "videoId": "ZLVmfxLBQlk",
         "title": "JOURNAL TELEVISE DE 20H - VENDREDI 01 JANVIER 2027",
-        "start": "2027-01-01T19:59:41Z"
+        "published": "2027-01-01T19:59:41.000Z",
+        "duration": 2590,
+        "embeddable": true
       },
+      "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
-      "observedLocal": "20:34",
+      "checked": "2027-01-02T01:39:17.453Z",
+      "observedLocal": "19:59",
       "history": [
         {
           "v": "WoohtMJ-iiE",
@@ -1716,21 +1719,17 @@
     },
     "channels": {
       "latest": {
-        "videoId": "5VCtqaslTcg",
+        "videoId": "Pc6Qd-qeVuQ",
         "title": "News At 10",
-        "published": "2026-12-31T21:00:26.000Z",
-        "duration": 3690,
+        "published": "2027-01-01T20:59:51.000Z",
+        "duration": 3660,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
-      "stale": true,
+      "checked": "2027-01-02T01:39:17.453Z",
+      "observedLocal": "21:59",
       "history": [
-        {
-          "v": "UwoLD3mtlIo",
-          "lag": -2
-        },
         {
           "v": "d1NMG6b0oqw",
           "lag": 0
@@ -1766,9 +1765,12 @@
         {
           "v": "5VCtqaslTcg",
           "lag": 0
+        },
+        {
+          "v": "Pc6Qd-qeVuQ",
+          "lag": 0
         }
       ],
-      "error": "no uploads matched the title pattern",
       "delivery": "live",
       "readyAfter": 0
     },
@@ -1782,7 +1784,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "observedLocal": "22:00",
       "history": [
         {
@@ -1839,7 +1841,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "stale": true,
       "history": [
         {
@@ -1889,20 +1891,16 @@
     },
     "pbs": {
       "latest": {
-        "videoId": "MoYZgpRffQI",
-        "title": "PBS News Hour full episode, Dec. 31, 2026",
-        "published": "2027-01-01T00:11:52.000Z",
+        "videoId": "bhOXpjzb2mg",
+        "title": "PBS News Hour full episode, Jan. 1, 2027",
+        "published": "2027-01-02T00:12:55.000Z",
         "duration": 3480,
         "embeddable": true
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
-        {
-          "v": "y9Sr5tSjj3Y",
-          "lag": 82
-        },
         {
           "v": "R5boX9nyiIA",
           "lag": 82
@@ -1938,6 +1936,10 @@
         {
           "v": "MoYZgpRffQI",
           "lag": 72
+        },
+        {
+          "v": "bhOXpjzb2mg",
+          "lag": 73
         }
       ],
       "delivery": "posted",
@@ -1953,7 +1955,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "hMEZ7oY1UFk",
@@ -2009,7 +2011,7 @@
       },
       "live": null,
       "upcoming": null,
-      "checked": "2027-01-01T20:29:17.476Z",
+      "checked": "2027-01-02T01:39:17.453Z",
       "history": [
         {
           "v": "XdBqb9DonU8",
@@ -2069,8 +2071,8 @@
         "title": "EN VIVO: Las noticias de la noche, viernes 1 de diciembre de 2027 | Noticias Telemundo",
         "scheduledStart": "2027-01-02T04:00:00Z"
       },
-      "checked": "2027-01-01T20:29:17.476Z",
-      "observedLocal": "22:59",
+      "checked": "2027-01-02T01:39:17.453Z",
+      "stale": true,
       "history": [
         {
           "v": "2MZwjLQVpFQ",
@@ -2118,25 +2120,17 @@
     },
     "telenoche": {
       "latest": {
-        "videoId": "Bh5G5j_AFug",
-        "title": "Animales sin hogar por las inundaciones: piden adopciones y hogares de tránsito | TELENOCHE 31/12/26",
-        "published": "2026-12-31T23:01:11.000Z",
-        "duration": 3529,
+        "videoId": "8fjM5Ypq6TQ",
+        "title": "Ciberataque a Prisma Medios de Pago, la procesadora de tarjetas de crédito | Telenoche 01/01/27",
+        "published": "2027-01-01T23:01:00.000Z",
+        "duration": 3715,
         "embeddable": true
       },
       "live": null,
-      "upcoming": {
-        "videoId": "8fjM5Ypq6TQ",
-        "title": "TELENOCHE ¡EN VIVO!",
-        "scheduledStart": "2027-01-01T23:00:00Z"
-      },
-      "checked": "2027-01-01T20:29:17.476Z",
-      "stale": true,
+      "upcoming": null,
+      "checked": "2027-01-02T01:39:17.453Z",
+      "observedLocal": "20:01",
       "history": [
-        {
-          "v": "Z6h-vcYfKHw",
-          "lag": -1
-        },
         {
           "v": "nie3dqN0Qhs",
           "lag": -1
@@ -2171,6 +2165,10 @@
         },
         {
           "v": "Bh5G5j_AFug",
+          "lag": 1
+        },
+        {
+          "v": "8fjM5Ypq6TQ",
           "lag": 1
         }
       ],
